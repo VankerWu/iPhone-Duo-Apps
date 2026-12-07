@@ -1,180 +1,226 @@
 # 本轮抓取报告
-2026-12-07T02:06:16+00:00
+2026-12-07T11:56:46+00:00
 
 新增收录、版本更新和适配线索分开统计；不代表本站实测。
 
 ## 国区扫描范围
-候选池 13215 个 ID；本轮计划检查 604 个；分类榜单成功 28/28。
+候选池 13248 个 ID；本轮计划检查 605 个；分类榜单成功 28/28。
 候选池不等于适配数量，未完成的部分后续轮询。
 其中游戏子分类榜单成功 12/12。
 
 ## 美区扫描范围
-候选池 20036 个 ID；本轮计划检查 600 个；分类榜单成功 28/28。
+候选池 20107 个 ID；本轮计划检查 600 个；分类榜单成功 28/28。
 候选池不等于适配数量，未完成的部分后续轮询。
 其中游戏子分类榜单成功 12/12。
-Lookup 返回 590/600 个条目；网页解析 30/30。
+Lookup 返回 593/600 个条目；网页解析 30/30。
 各地区的版本说明独立保存；美区声明不代表国区已适配。
 本轮部分计划目标未返回资料或来源未完成；保留候选继续轮询，不据此推断已下架或已适配。
 
-## 新增 App（7）
-- 音乐剪辑 - 音频铃声制作 · 音效编辑混音软件〔国区〕｜5.89
-- pedidose2026〔美区〕｜2.3(17)
-- PolarPop: Retro Film & Map〔美区〕｜1.1.0
-- Simple Blackjack Trainer〔美区〕｜1.2
-- WBTRK Studio: Synth & Sampler〔美区〕｜3.3.7
-- GoldPH - Daily Gold Prices〔美区〕｜1.2.1
-- Military Retirement〔美区〕｜2026.14
+## 新增 App（11）
+- 哈灵麻将-本地休闲棋牌〔国区〕｜6.24
+- 和风天气〔国区〕｜3.6.0
+- 悦拜-全网购物领优惠券返利省钱助手〔国区〕｜5.1.9
+- 翻译鸥 - AI智能同传翻译、视频翻译、图片翻译工具〔国区〕｜1.12.1
+- 金攒攒〔国区〕｜3.6.1
+- Seasons Flow〔美区〕｜1.2
+- The Farmer Was Replaced〔美区〕｜1.1.34
+- DuoCamera - 2Camera MultiCam〔美区〕｜2.4.0
+- SmartFolder〔美区〕｜2.3
+- SOLO MUSE〔美区〕｜1.2.9
+- Prayer Matters: Bible Journal〔美区〕｜1.2.2
 
-## 已有 App 版本更新（20）
-- 淘宝〔国区〕｜10.69.16 → 10.70.0
-- 爱日历〔国区〕｜2.8.0 → 2.9.0
-- 极光预报〔国区〕｜6.6.0 → 6.7.0
-- 共话〔国区〕｜1.3 → 1.4
-- PicSlicer〔国区〕｜7.3.0 → 7.4.0
-- Phone Buddy Phone Lost Alert〔国区〕｜7.9.0 → 7.9.1
-- 全民找茬 - 正版唯美画风〔国区〕｜2.2.3 → 2.2.4
-- iLehra〔国区〕｜10.2.2 → 10.2.3
-- Feelca〔国区〕｜3.3.5 → 3.4.0
-- Timely: AI时间日程管理＆计划清单＆专注番茄钟〔国区〕｜3.0.7 → 3.0.8
-- Words Ultra〔美区〕｜1.19 → 1.21
-- PromoCut: AI Video Editor〔美区〕｜1.18.4 → 1.18.6
-- Natchez Trace: An Ancient Road〔美区〕｜1.5 → 1.6
-- Headroom: 远程桌面〔国区〕｜1.5.3 → 1.5.4
-- 折叠屏壁纸 - Foldable Wallpaper〔国区〕｜1.0.9 → 1.0.10
-- Jackpot Dance: Casino Slots〔美区〕｜1.2.0 → 1.2.1
-- SmartLess: Quiet Phone〔美区〕｜1.6 → 1.7
-- FloatWatch - 灵动岛 · 悬浮窗盯盘〔国区〕｜4.1.3 → 4.1.4
-- VoltIQ - Lithionics Monitor〔美区〕｜2.0.1 → 2.1.0
-- 班主任工作台〔国区〕｜3.5 → 3.6
+## 已有 App 版本更新（44）
+- 支付宝〔国区〕｜12.12.60 → 12.12.62
+- 美团〔国区〕｜12.70.401 → 12.70.403
+- 网易云音乐〔国区〕｜9.6.40 → 9.6.41
+- 百度网盘〔国区〕｜13.38.5 → 13.39.0
+- TapTap - 发现好游戏〔国区〕｜5.58.2 → 5.59.0
+- Placify - 地点收藏、旅行计划、行程记录、专属地图〔国区〕｜2.1.2 → 2.1.3
+- Auday - Watch全天AI录音〔国区〕｜1.2.0 → 1.2.1
+- 豆包〔国区〕｜16.0.0 → 16.1.0
+- Originals for Netflix〔国区〕｜2026.16 → 2026.17
+- 手表播放器〔国区〕｜6.2.1 → 6.3.0
+- 什么值得买〔国区〕｜11.2.5 → 11.2.7
+- 斗鱼〔国区〕｜8.261 → 8.262
+- ColorfulCam〔国区〕｜1.9.52 → 1.9.53
+- ima - 腾讯AI知识管家〔国区〕｜2.6.21 → 2.6.22
+- 飓风相机 - 实时电影感拍摄〔国区〕｜2.0.8 → 2.0.9
+- 斗地主经典版-单机游戏欢乐版棋牌残局闯关〔国区〕｜9.0.12 → 9.0.13
+- 圆周旅迹—旅游出行AI助手智能规划,复制行程攻略地图路线记录〔国区〕｜5.20 → 5.21
+- Microsoft Word〔国区〕｜2.116.3 → 2.117
+- Microsoft Excel〔国区〕｜2.116.2 → 2.117
+- Microsoft PowerPoint〔国区〕｜2.116.2 → 2.117
+- 扫描全能王-手机扫描仪 & PDF图片转文字〔国区〕｜7.30.6 → 7.31.0
+- 极限任务-AI规划｜NFC实景任务｜EVM量化进度〔国区〕｜6.4.0 → 7.1.0
+- EasyTier〔美区〕｜1.2.3 → 1.2.4
+- Phantom Words〔美区〕｜1.4 → 1.5.1
+- 2AM CAM〔美区〕｜2.4.8 → 2.4.10
+- StationWX〔美区〕｜3.0 → 3.1
+- 宝宝生活记录和育儿日记 - Piyo日志〔国区〕｜9.7.3 → 9.8.0
+- 宠物照护与用药管理〔国区〕｜2.5 → 2.6
+- TrayMinder〔国区〕｜16.3.3 → 16.3.4
+- 醒目视力表〔国区〕｜4.0.1 → 4.0.5
+- VIXO: AI Video Generator〔美区〕｜2.2.4 → 2.2.5
+- 迅雷浏览器-主打纯净极简浏览〔国区〕｜2.21.1 → 2.21.2
+- UltraPod：复古音乐播放器·随身听〔国区〕｜3.1.2 → 3.2.0
+- yoi - ins风修图工具&实况动态照片&智能抠图〔国区〕｜1.17 → 1.19
+- 腾讯文档〔国区〕｜3.13.1 → 3.13.2
+- MDScan + OCR〔国区〕｜4.0.9 → 4.0.10
+- visualOS: Infinite Canvas〔美区〕｜1.7.1 → 1.7.3
+- JAM Legio〔美区〕｜1.5.0 → 1.5.1
+- 坛子〔国区〕｜3.7 → 3.8
+- 鼾声分析器 : 记录你的鼾声 (SnoreLab)〔国区〕｜6.6.1 → 6.6.2
+- 金十数据-一个交易工具〔国区〕｜6.54.2 → 6.55.0
+- 千本笔记官方版 - 手写笔记，PDF标注，白板〔国区〕｜3.51.0 → 3.52.1
+- KiCAD PCB Viewer〔国区〕｜1.4.5 → 1.4.6
+- 翻译-AI翻译软件:出国英语语音拍照翻译官大全〔国区〕｜5.26 → 5.27
 
-## 新增或变化的适配线索（25）
-- Draw on Endless Paper〔国区〕｜5.1.3
-  证据版本：5.1.3；Flow 5 来了，并已为 iPhone Duo 做好准备。装进口袋的无限笔记本。 但这次更新远不止 iPhone Duo。这是我们有史以来最大的一次更新，几乎花了今年一整年的时间打造，加入了大家呼声最高的功能：模板、完整的 PDF 支持、搜索、文本标签等等。 - iPhone Duo：在外屏上随手画草图，展开后即可获得更大的空间，并会根据你的握持方式自动适配 - 模板：可将任意 PDF 或图片导入为模板，包括带链接的多页计划本，还可将任意笔记本存储为模板 - 搜索：查找你手写或手绘的任何内容，以及照片和 PDF 中的文本。私密，且完全在设备上处理。 - 文本标签：真正可编辑的文本…
-  https://apps.apple.com/cn/app/draw-on-endless-paper/id1271361459?uo=4
-- Retroman: 红白机、游戏机与游戏机升级版模拟器〔国区〕｜5.4.3
-  证据版本：5.4.2；• 新增对 iPhone Duo 的支持
-  https://apps.apple.com/cn/app/id6502994389
-- 时光小屋® -宝宝成长相册〔美区〕｜8.7.5
-  证据版本：8.6.9；This update - Added support for iPhone Duo - Fix known issues - Optimize user experience Thanks for using TimeHut
-  https://apps.apple.com/us/app/id565951606
-- 云书阁-小说漫画阅读器〔美区〕｜2.0.3
-  证据版本：2.0.3；重磅更新！ 更好的原生支持 iPhone Duo！ 专业的小说阅读器！专业的漫画阅读器！专业听书！专业看短剧！ 本次更新： - 新增书脊模式，带来不一样的书架体验 - 优化各个分类之间切换流畅性 - 修复部分已知问题 - 优化性能表现，降低功耗
-  https://apps.apple.com/us/app/%E4%BA%91%E4%B9%A6%E9%98%81-%E5%B0%8F%E8%AF%B4%E6%BC%AB%E7%94%BB%E9%98%85%E8%AF%BB%E5%99%A8/id6776104544?uo=4
-- FlexiAlarm: 智能闹钟〔国区〕｜4.2.2
-  证据版本：4.2.2；两种唤醒方式，现已适配 iPhone Duo。 • 灵活的 iPhone 闹钟：按星期、每隔几周或指定日期设置，适合轮班与多变的排班，无需 Watch。 • 全新 Duo 布局：并排查看闹钟与日历，界面随屏幕展开、折叠和旋转自动调整。 • iPhone Duo 床头时钟模式：可调亮度的时钟、下一次闹钟、倒计时，以及独立的 iPhone 与 Watch 状态。 • 日程变更更清晰：查看已跳过或移动的日期、撤销更改，并确认下一次闹钟。 • 在资料库中保存模板、流程和计时器组，也可使用仅 iPhone 模式。 • 日历日程闹钟、普通闹钟与日历闹钟的独立默认声音，以及渐强播放。 • 全…
-  https://apps.apple.com/cn/app/id6502886443
-- Birdify for Twitter / X〔美区〕｜1.3.0
-  证据版本：1.3.0；- Updated to support the new X design changes - Support for iPhone Duo - Support for removing the new URL parameters when copying links - Bug fixes and improvements
-  https://apps.apple.com/us/app/birdify-for-twitter-x/id6778374483?uo=4
-- Words Ultra〔美区〕｜1.21
-  证据版本：1.21；…over time against your friends - In Leaderboards > Quick and Classic vs Friends: new multiplayer game stats - iPhone Duo: Words Ultra is fully updated and optimised for iPhone Duo
-  https://apps.apple.com/us/app/words-ultra/id6780172808?uo=4
-- 万能指令-快捷指令库捷径大全〔国区〕｜1.3.2
-  证据版本：1.3.2；本次更新： - 新增 iPad 支持，适配大屏及横竖屏使用体验 - 新增 iPhone Duo 适配 - 完善配置查询功能，新增 iPad mini（A20 Pro）机型识别，优化 iPhone Duo 双屏、双电池等硬件信息展示 - 优化界面交互，修复部分已知问题
-  https://apps.apple.com/cn/app/id6503070246
-- Minesweeper Classic: Puzzles〔国区〕｜3.1
-  证据版本：3.1；Bug fixes and Improvements. Optimized for iPhone DUO, IPad.
-  https://apps.apple.com/cn/app/minesweeper-classic-puzzles/id1410833669?uo=4
-- Jackpot Dance: Casino Slots〔美区〕｜1.2.1
-  证据版本：1.2.1；New games are here! • Christmas-themed UI • Supports iPhone Duo • Added fresh slot titles to the lobby • Refreshed the UI and improved game animations • Improved loading, performance, and stability • Fixed bugs for a smoother, more reliable experience Update now and see what’s new.
-  https://apps.apple.com/us/app/jackpot-dance-casino-slots/id6773175514?uo=4
-- Teleprompter.com〔国区〕｜13.2.6
-  证据版本：13.3.0；13.2 版本新功能 富文本 按照你的方式排版脚本。为关键词添加粗体、斜体、下划线和描边效果，突出重点内容，而且格式设置会同步到你使用的每一台设备。 iPhone Duo Teleprompter.com 现已全面支持 iPhone Duo，可自动适配各种屏幕尺寸与折叠状态。 Director Mode 使用主后置摄像头录制，这是你手机上画质最好的摄像头，同时将脚本显示在紧挨镜头的外屏上。双眼始终注视镜头，轻松拍出最佳画面。 支持与帮助 有疑问或需要帮助？请发送邮件至 support@teleprompter.com，或直接在 App 内联系我们的支持团队。 立即更新至 13.2 版本。
-  https://apps.apple.com/cn/app/%E6%8F%90%E8%AF%8D%E5%99%A8/id1420515755?uo=4
-- 幻唐志：逍遥外传〔国区〕｜5.0.60
-  证据版本：5.0.60；【风云再起】冬季福利活动11月20日陆续开启，风云宝箱、洗宠福利、成就月、冬日赐福等你来体验！ 【iPhone Duo 全新适配】Duo铺满内屏，不再黑边，开合不丢战斗进度，横竖屏随心切换无卡顿。 【重磅内容】 「风云宝箱」完成每日与每周任务即可攒下储备宝箱，每周最多存入9个，下周一可自选4个领取，神兽之灵、高级兽诀、山水玄机图都在其中。累计开启10个，还能获得门派半价转换券！ 「洗宠福利」11月23日开启。洗练携带等级达到角色当前最大携带等级减10的宠物可累计次数，达标即可解锁血脉源石、通灵符等奖励，整个活动共可获得两张通灵符！ 「限时抽奖」11月20日至12月18日开启，设有巨龙坐骑、全新武器皮肤、全新宠物皮肤三款奖池，抽到道具即可兑换对应外观，…
-  https://apps.apple.com/cn/app/%E5%B9%BB%E5%94%90%E5%BF%97-%E9%80%8D%E9%81%A5%E5%A4%96%E4%BC%A0/id1282917929?uo=4
-- 计算器Plus - 科学语音记录云同步计算器〔国区〕｜2.0.0
-  证据版本：2.0.0；…生 SwiftUI 重写，适配 iOS 26 新设计 · 新增科学计算器：三角函数、对数、幂运算、阶乘，支持 DEG/RAD 切换 · 新增 iCloud 记录同步：开通 VIP（¥22 一次买断）后，iPhone / iPhone Duo / iPad 记录自动同步；免费版本地记录功能完整保留 · 新增一键清空记录，二次确认防误删 · 新增按键字体大小调节，字号越小按键越紧凑，记录区更大 · 适配 iPhone Duo 折叠屏与 iPad，大屏双栏布局 · 老用户升级后历史记录与个性化设置自动迁移，不丢数据 · 修复已知问题，计算精度与稳定性提升
-  https://apps.apple.com/cn/app/id6503069386
-- Moon Phase - Lunar Widgets〔美区〕｜1.0.1
-  证据版本：1.0.1；…free for 3 days or choose the yearly plan. Today's moon stays free. Also new: layouts redesigned for iPad and iPhone Duo.
-  https://apps.apple.com/us/app/moon-phase-lunar-widgets/id6776188893?uo=4
-- VideoTrim: 视频无损裁剪与分割〔美区〕｜1.2.1
-  证据版本：1.2.1；Tested iPhone Duo compatibility and confirmed that it works properly.
-  https://apps.apple.com/us/app/videotrim-no-quality-loss/id6778358498?uo=4
-- Ringtones Maker - the ring app〔国区〕｜2.0.0
-  证据版本：2.0.0；完美适配了iPhone DUO； 优化了体验，提高了稳定性；
-  https://apps.apple.com/cn/app/%E6%89%8B%E6%9C%BA%E9%93%83%E5%A3%B0%E5%88%B6%E4%BD%9C-%E9%93%83%E5%A3%B0%E8%AE%BE%E7%BD%AE%E5%8A%A9%E6%89%8B%E5%A4%A7%E5%85%A8/id1358107315?uo=4
-- Harmonize Trainer〔美区〕｜2.0.2
-  证据版本：2.0.2；…e your trophies and streak - A profile with your stats and vocal range - iCloud backup - Support for iPad and iPhone Duo - Steadier listening and many fixes
-  https://apps.apple.com/us/app/harmonize-trainer/id6781284983?uo=4
-- Portable Komari〔美区〕｜1.1.0
-  证据版本：1.1.0；What's new in 1.1.0: - iPhone Duo compatibility.
-  https://apps.apple.com/us/app/portable-komari/id6787046968?uo=4
-- 音乐剪辑 - 音频铃声制作 · 音效编辑混音软件〔国区〕｜5.89
-  证据版本：5.89；性能改进和错误修复，适配iPhone Duo.
-  https://apps.apple.com/cn/app/%E9%9F%B3%E4%B9%90%E5%89%AA%E8%BE%91-%E9%9F%B3%E9%A2%91%E9%93%83%E5%A3%B0%E5%88%B6%E4%BD%9C-%E9%9F%B3%E6%95%88%E7%BC%96%E8%BE%91%E6%B7%B7%E9%9F%B3%E8%BD%AF%E4%BB%B6/id1345937284?uo=4
-- pedidose2026〔美区〕｜2.3(17)
-  证据版本：2.3(17)；iPhone Duo Support: Fully optimized for the iPhone Duo! Multitask seamlessly with patient profiles on one screen and the dose calculator on the other. • Deep Ocean Dark Mode: A beautiful new dark theme for late-night shifts.
-  https://apps.apple.com/us/app/pedidose2026/id6774080514?uo=4
-- PolarPop: Retro Film & Map〔美区〕｜1.1.0
-  证据版本：1.1.0；1.Added support for iPhone Duo. 2.Two skeuomorphic menu styles now available for iPhone. 3.New dynamic film animation effects.
-  https://apps.apple.com/us/app/polarpop-retro-film-map/id6776255464?uo=4
-- Simple Blackjack Trainer〔美区〕｜1.2
-  证据版本：1.2；-Added support for iPhone Duo and iPad
-  https://apps.apple.com/us/app/simple-blackjack-trainer/id6777799691?uo=4
-- WBTRK Studio: Synth & Sampler〔美区〕｜3.3.7
-  证据版本：3.3.7；- bug fixes - iPhone Duo support - plugin missing note fix
-  https://apps.apple.com/us/app/wbtrk-studio-synth-sampler/id6779159104?uo=4
-- GoldPH - Daily Gold Prices〔美区〕｜1.2.1
-  证据版本：1.2.1；• iPhone Duo support • Rate GoldPH from Settings
-  https://apps.apple.com/us/app/goldph-daily-gold-prices/id6786634018?uo=4
-- Military Retirement〔美区〕｜2026.14
-  证据版本：2026.11；• Updated design • Initial iPhone Duo support • Bug fixes
-  https://apps.apple.com/us/app/id563082328
+## 新增或变化的适配线索（20）
+- Cardiogram - HR Monitor〔国区〕｜11.8
+  证据版本：11.8；…you can run it for hours without cluttering your history. Better folding & tablet support Fully optimized for iPhone Duo with smooth layout and rotation handling. Plus, improved typography and scaling across iPad screens. Refinements & stability Sessions now ask to save only when under 1 minute. We also resolved background watch crashes, improved Live Activity accuracy, and fixed workout…
+  https://apps.apple.com/cn/app/cardiogram-hr-monitor/id1437386558?uo=4
+- 时间规划局 - 倒计时与提醒事项〔国区〕｜6.0.2
+  证据版本：6.0.2；时间规划局6.0.2版本正式上线 1. 全面适配 iPhone Duo 折叠屏，内外屏协同交互，解锁折叠设备全新使用体验； 2. 全面支持 Apple Watch，界面清爽简约，多款表盘复杂功能随心搭配，关键信息在表盘一键速览； 3. 焕新全部桌面、锁屏小组件：锁屏小组件提供 5 种样式可选，桌面小组件配备 7–9 种风格； 4. 重磅升级小工具箱，统一优化全部工具视觉表现，涵盖 CPU 面板、整点报时、全屏时钟、番茄时钟、灵动岛、年龄计算器、悬浮窗、魔法拼图、Live Photo、计时器、计步器、照片墙、日期计算器等； 5. 事件与年龄计算器新增时间里程碑，时间节点信息一目了然； 6. 优化桌面日历相…
+  https://apps.apple.com/cn/app/%E6%97%B6%E9%97%B4%E8%A7%84%E5%88%92%E5%B1%80-%E5%80%92%E8%AE%A1%E6%97%B6%E4%B8%8E%E6%8F%90%E9%86%92%E4%BA%8B%E9%A1%B9/id1439723850?uo=4
+- Gear 浏览器 - AI 智能翻译&独家支持扩展与油猴脚本〔国区〕｜7.5.3
+  证据版本：7.5.3；- 适配 iPhone Duo，并修复 macOS 上的使用体验问题。 - 简化页面信息界面。 - 改进本地化翻译。 - 修复控制台视图的相关问题。 - 整理内部代码。 我们会持续更新，为您带来最佳浏览体验。您在 App Store 上的评分，就是对我们最大的鼓励。
+  https://apps.apple.com/cn/app/gear-%E6%B5%8F%E8%A7%88%E5%99%A8-%E6%94%AF%E6%8C%81-web-%E6%89%A9%E5%B1%95%E4%B8%8E%E6%B2%B9%E7%8C%B4%E8%84%9A%E6%9C%AC/id1458962238?uo=4
+- VIXO: AI Video Generator〔美区〕｜2.2.5
+  证据版本：2.2.5；Bug fixes and improvements;Improved compatibility with iPhone Duo.
+  https://apps.apple.com/us/app/vixo-ai-video-generator/id6789399947?uo=4
+- ZenFocus: Attention Trainer〔美区〕｜2.0.0
+  证据版本：2.0.0；Support iPhone Duo.
+  https://apps.apple.com/us/app/zenfocus-attention-trainer/id6791957749?uo=4
+- 3D ECG Leads〔国区〕｜2.1
+  证据版本：2.1；Optimized for iPhone Duo, with updated layouts for the cover and expanded displays. Refined button backgrounds, icon sizing, spacing and the bottom fade across iPhone and iPad. Minor UI bug fixes, including the Play control and AHA/IEC selector.
+  https://apps.apple.com/cn/app/3d-ecg-leads/id1447415829?uo=4
+- Payment & Expenses Reminder〔国区〕｜26.1
+  证据版本：26.1；…是好的！ • 已完成的付款现在可以移至底部——未完成的始终显示在顶部。可在「设置」→「显示」中配置。 • 新增「统计」屏幕：计划、周期和付款数量。 • 界面与本地化改进。 • 提升运行速度并修复了已知问题。 • 新增对 iPhone Duo 的支持。
+  https://apps.apple.com/cn/app/%E4%BB%98%E6%AC%BE%E5%8F%8A%E8%B4%B9%E7%94%A8%E6%8F%90%E9%86%92/id1456613778?uo=4
+- Coloring Watch〔国区〕｜7.3.0
+  证据版本：7.3.0；-iPhone 支持全屏显示图片 -新增对 iPhone DUO 的支持 -优化 iPhone 和 Apple Watch 上的性能 -更新订阅方案，现有用户将自动免费获得终身订阅
+  https://apps.apple.com/cn/app/coloring-watch/id1465582821?uo=4
+- NetNewsWire: RSS Reader〔国区〕｜7.3.1
+  证据版本：7.3.1；NetNewsWire 7.3.1 improves iPhone Duo support and fixes a bug importing themes while on the settings screen.
+  https://apps.apple.com/cn/app/netnewswire-rss-reader/id1480640210?uo=4
+- 哈灵麻将-本地休闲棋牌〔国区〕｜6.24
+  证据版本：6.24；…海红中、绥化麻将、血战麻将新增多项规则与功能。 · 马鞍山麻将建房新增【杠分】选项。 【大厅与活动】 · 祈福上新，贵族礼包升级。 · 金币场新版背包与装扮商城上线。 · 进入大厅加载速度提升。 【体验优化】 · 适配 iPhone Duo 与 iOS 27。 · 修复已知问题，提升稳定性。
+  https://apps.apple.com/cn/app/%E5%93%88%E7%81%B5%E9%BA%BB%E5%B0%86-%E6%9C%AC%E5%9C%B0%E4%BC%91%E9%97%B2%E6%A3%8B%E7%89%8C/id1426313974?uo=4
+- 和风天气〔国区〕｜3.6.0
+  证据版本：3.6.0；1.升级全新的应用构架 2.扩展全球空气质量和天气预警 3.适配iPhone Duo 注意：本次升级后，手表复杂表盘和桌面小组件可能需要重新添加
+  https://apps.apple.com/cn/app/%E5%92%8C%E9%A3%8E%E5%A4%A9%E6%B0%94/id1461458147?uo=4
+- 悦拜-全网购物领优惠券返利省钱助手〔国区〕｜5.1.9
+  证据版本：5.1.9；适配iphone duo 提升用户体验
+  https://apps.apple.com/cn/app/%E6%82%A6%E6%8B%9C-%E5%85%A8%E7%BD%91%E8%B4%AD%E7%89%A9%E9%A2%86%E4%BC%98%E6%83%A0%E5%88%B8%E8%BF%94%E5%88%A9%E7%9C%81%E9%92%B1%E5%8A%A9%E6%89%8B/id1467168365?uo=4
+- 翻译鸥 - AI智能同传翻译、视频翻译、图片翻译工具〔国区〕｜1.12.1
+  证据版本：1.11.5；1. 修复了 YouTube 视频翻译中的问题 2. 主要功能已适配iPhone Duo
+  https://apps.apple.com/cn/app/id6503579797
+- 金攒攒〔国区〕｜3.6.1
+  证据版本：3.6.0；1. 全面适配 iPhone duo 2. 扫一扫新增扫码登录功能 3. 修复已知问题
+  https://apps.apple.com/cn/app/id6504058072
+- Seasons Flow〔美区〕｜1.2
+  证据版本：1.2；Season Flow 1.2 — Now optimized for iPhone Duo. Enjoy a layout designed for both displays. Check your current season and countdown on the compact screen, or open iPhone Duo for a spacious view of seasonal progress and your timeline. Your seasons. More room to flow.
+  https://apps.apple.com/us/app/seasons-flow/id6788493544?uo=4
+- The Farmer Was Replaced〔美区〕｜1.1.34
+  证据版本：1.1.34；• Full support for iPhone Duo. • iPad multitasking: play in Stage Manager, Split View and Slide Over, and resize the window as you like. • Back up your saves with the Shortcuts app on iOS 16 and later. A new help page shows how to copy your latest save every time you leave the game. • Sizing now fo…
+  https://apps.apple.com/us/app/the-farmer-was-replaced/id6790322035?uo=4
+- DuoCamera - 2Camera MultiCam〔美区〕｜2.4.0
+  证据版本：2.4.0；Shoot portrait or landscape however it feels right—plus full support for the new iPhone Duo! - [New] Landscape Dual Shooting: Rotate your phone sideways and watch icons follow naturally—photos, Live Photos, and dual videos save right-side-up in landscape automatically. - [New] Built for iPhone Duo: Tailored side control rail and smart layout adaptation for se…
+  https://apps.apple.com/us/app/duocamera-2camera-multicam/id6791019225?uo=4
+- SmartFolder〔美区〕｜2.3
+  证据版本：2.3；support iPhone Duo
+  https://apps.apple.com/us/app/smartfolder/id6793352325?uo=4
+- SOLO MUSE〔美区〕｜1.2.9
+  证据版本：1.2.9；1. Adapted for iPhone Duo. 2. Fixed an issue where the avatar could not be saved properly.
+  https://apps.apple.com/us/app/solo-muse/id6794997442?uo=4
+- Prayer Matters: Bible Journal〔美区〕｜1.2.2
+  证据版本：1.2.2；Prayer Matters now adapts to both displays on iPhone Duo. Choose from four spaces on the cover or unfold for a wider view. In the Bible, tap a verse to highlight, underline, or add a note from the side toolbar.
+  https://apps.apple.com/us/app/prayer-matters-bible-journal/id6798304453?uo=4
 
 ## 地区商店资料变化（不等于新增 App 或已适配）
-- Notewise〔国区〕：4.2.8 → 4.2.9
-- 淘宝〔国区〕：10.69.16 → 10.70.0
-- 爱日历〔国区〕：2.8.0 → 2.9.0
-- 极光预报〔国区〕：6.6.0 → 6.7.0
-- SportVitals: Daily Readiness〔美区〕：2.7.6 → 2.8.2
-- 共话〔国区〕：1.3 → 1.4
-- PicSlicer〔国区〕：7.3.0 → 7.4.0
-- PicSlicer〔美区〕：6.18.0 → 7.4.0
-- Phone Buddy Phone Lost Alert〔国区〕：7.9.0 → 7.9.1
-- 全民找茬 - 正版唯美画风〔国区〕：2.2.3 → 2.2.4
-- Sleeve - 专辑播放器〔美区〕：2.3.2 → 3.0.2
-- 云书阁-小说漫画阅读器〔美区〕：1.5.0 → 2.0.3
-- iLehra〔国区〕：10.2.2 → 10.2.3
-- Feelca〔国区〕：3.3.5 → 3.4.0
-- WidgetClub:Widget, Theme, Icon〔国区〕：4.17.45 → 4.17.46
-- 畅译 - 录音转文字·手表录音笔·会议纪要〔美区〕：2.2.0 → 2.3.0
-- Birdify for Twitter / X〔美区〕：1.2.5 → 1.3.0
-- Timely: AI时间日程管理＆计划清单＆专注番茄钟〔国区〕：3.0.7 → 3.0.8
-- Words Ultra〔美区〕：1.19 → 1.21
-- PromoCut: AI Video Editor〔美区〕：1.18.4 → 1.18.6
-- Natchez Trace: An Ancient Road〔美区〕：1.5 → 1.6
-- Headroom: 远程桌面〔国区〕：1.5.3 → 1.5.4
-- 折叠屏壁纸 - Foldable Wallpaper〔国区〕：1.0.9 → 1.0.10
-- Jackpot Dance: Casino Slots〔美区〕：1.2.0 → 1.2.1
-- SmartLess: Quiet Phone〔美区〕：1.6 → 1.7
-- UltraPod：复古音乐播放器·随身听〔美区〕：3.0.6 → 3.1.2
-- FloatWatch - 灵动岛 · 悬浮窗盯盘〔国区〕：4.1.3 → 4.1.4
-- FloatWatch - 灵动岛 · 悬浮窗盯盘〔美区〕：4.0.4 → 4.1.4
-- Bookly: Book Tracker〔国区〕：1.19.5 → 1.19.6
-- VoltIQ - Lithionics Monitor〔美区〕：2.0.1 → 2.1.0
-- Moon Phase - Lunar Widgets〔美区〕：首次获取该地区资料
-- VideoTrim: 视频无损裁剪与分割〔美区〕：首次获取该地区资料
-- VideoTrans: 视频格式转换与压缩〔美区〕：首次获取该地区资料
-- 班主任工作台〔国区〕：3.5 → 3.6
-- 爱仓颉〔美区〕：首次获取该地区资料
-- Painto 画图板〔美区〕：首次获取该地区资料
-- Harmonize Trainer〔美区〕：首次获取该地区资料
-- Portable Komari〔美区〕：首次获取该地区资料
-- Worldwide Tip Calculator〔国区〕：首次获取该地区资料
+- 支付宝〔国区〕：12.12.60 → 12.12.62
+- 美团〔国区〕：12.70.401 → 12.70.403
+- 网易云音乐〔国区〕：9.6.40 → 9.6.41
+- 百度网盘〔国区〕：13.38.5 → 13.39.0
+- TapTap - 发现好游戏〔国区〕：5.58.2 → 5.59.0
+- Placify - 地点收藏、旅行计划、行程记录、专属地图〔国区〕：2.1.2 → 2.1.3
+- Auday - Watch全天AI录音〔国区〕：1.2.0 → 1.2.1
+- HealthFit〔国区〕：12.17.4 → 12.17.5
+- 豆包〔国区〕：16.0.0 → 16.1.0
+- Originals for Netflix〔国区〕：2026.16 → 2026.17
+- 手表播放器〔国区〕：6.2.1 → 6.3.0
+- 什么值得买〔国区〕：11.2.5 → 11.2.7
+- 斗鱼〔国区〕：8.261 → 8.262
+- T3 Code - Remote Claude & more〔美区〕：2.3.0 → 2.5.0
+- AirBuild: AI App Teammates〔美区〕：1.6 → 1.7
+- ColorfulCam〔国区〕：1.9.52 → 1.9.53
+- ima - 腾讯AI知识管家〔国区〕：2.6.21 → 2.6.22
+- 飓风相机 - 实时电影感拍摄〔国区〕：2.0.8 → 2.0.9
+- 无鸦睡眠 - 手表睡眠监测，睡觉记录及智能闹钟〔美区〕：1.0.3 → 1.0.4
+- 斗地主经典版-单机游戏欢乐版棋牌残局闯关〔国区〕：9.0.12 → 9.0.13
+- 圆周旅迹—旅游出行AI助手智能规划,复制行程攻略地图路线记录〔国区〕：5.20 → 5.21
+- Microsoft Word〔国区〕：2.116.3 → 2.117
+- Microsoft Excel〔国区〕：2.116.2 → 2.117
+- Microsoft PowerPoint〔国区〕：2.116.2 → 2.117
+- CanPhone-AI角色聊天与虚拟生活〔美区〕：1.6.2 → 2.0.3
+- 扫描全能王-手机扫描仪 & PDF图片转文字〔国区〕：7.30.6 → 7.31.0
+- 极限任务-AI规划｜NFC实景任务｜EVM量化进度〔国区〕：6.4.0 → 7.1.0
+- 苏打时钟：桌面时钟&翻页时钟&桌面小组件&计时器〔美区〕：1.2 → 1.2.2
+- 连续播放器 - 相册视频照片循环播放〔美区〕：1.13 → 1.15
+- 小微账单 - 离线收支记账〔美区〕：1.0.9 → 1.0.12
+- EasyTier〔美区〕：1.2.3 → 1.2.4
+- Phantom Words〔美区〕：1.4 → 1.5.1
+- 2AM CAM〔美区〕：2.4.8 → 2.4.10
+- StationWX〔美区〕：3.0 → 3.1
+- 宝宝生活记录和育儿日记 - Piyo日志〔国区〕：9.7.3 → 9.8.0
+- Firefox Fast & Private Browser〔国区〕：161.1 → 162.0
+- 宠物照护与用药管理〔国区〕：2.5 → 2.6
+- Headroom: 远程桌面〔美区〕：1.5.1 → 1.5.4
+- Hermes Conduit〔美区〕：2.4.1 → 2.5.1
+- POK PS2 3DS 模拟器：支持 Delta 皮肤〔美区〕：2.0.3 → 2.0.5
+- TrayMinder〔国区〕：16.3.3 → 16.3.4
+- 醒目视力表〔国区〕：4.0.1 → 4.0.5
+- VIXO: AI Video Generator〔美区〕：2.2.4 → 2.2.5
+- 迅雷浏览器-主打纯净极简浏览〔国区〕：2.21.1 → 2.21.2
+- UltraPod：复古音乐播放器·随身听〔国区〕：3.1.2 → 3.2.0
+- 流星雨：时间提醒与观星预报〔美区〕：1.0.15 → 1.0.16
+- tone - 让照片像印刷品〔美区〕：2.2 → 3.0
+- yoi - ins风修图工具&实况动态照片&智能抠图〔国区〕：1.17 → 1.19
+- yoi - ins风修图工具&实况动态照片&智能抠图〔美区〕：1.13 → 1.19
+- 腾讯文档〔国区〕：3.13.1 → 3.13.2
+- MDScan + OCR〔国区〕：4.0.9 → 4.0.10
+- visualOS: Infinite Canvas〔美区〕：1.7.1 → 1.7.3
+- Feelca Pop〔美区〕：首次获取该地区资料
+- ZenFocus: Attention Trainer〔美区〕：首次获取该地区资料
+- 班主任工作台〔美区〕：首次获取该地区资料
+- 胶片助手-胶片相机测光〔美区〕：首次获取该地区资料
+- JAM Legio〔美区〕：1.5.0 → 1.5.1
+- 坛子〔国区〕：3.7 → 3.8
+- 鼾声分析器 : 记录你的鼾声 (SnoreLab)〔国区〕：6.6.1 → 6.6.2
+- 金十数据-一个交易工具〔国区〕：6.54.2 → 6.55.0
+- 千本笔记官方版 - 手写笔记，PDF标注，白板〔国区〕：3.51.0 → 3.52.1
+- KiCAD PCB Viewer〔国区〕：1.4.5 → 1.4.6
+- Sequence：照片杂志与相册〔美区〕：首次获取该地区资料
+- 翻译-AI翻译软件:出国英语语音拍照翻译官大全〔国区〕：5.26 → 5.27
+- pedidose2026〔国区〕：首次获取该地区资料
+- WBTRK Studio: Synth & Sampler〔国区〕：首次获取该地区资料
+- GoldPH - Daily Gold Prices〔国区〕：首次获取该地区资料
+- Military Retirement〔国区〕：首次获取该地区资料
 
-## 新增软件（6）
-- 音乐剪辑 - 音频铃声制作 · 音效编辑混音软件｜音乐
-- pedidose2026｜医疗
-- PolarPop: Retro Film & Map｜摄影与录像
-- WBTRK Studio: Synth & Sampler｜音乐
-- GoldPH - Daily Gold Prices｜财务
-- Military Retirement｜财务
+## 新增软件（9）
+- 和风天气｜天气
+- 悦拜-全网购物领优惠券返利省钱助手｜购物
+- 翻译鸥 - AI智能同传翻译、视频翻译、图片翻译工具｜参考资料
+- 金攒攒｜工具
+- Seasons Flow｜天气
+- DuoCamera - 2Camera MultiCam｜摄影与录像
+- SmartFolder｜工具
+- SOLO MUSE｜生活
+- Prayer Matters: Bible Journal｜生活
 
-## 新增游戏（1）
-- Simple Blackjack Trainer｜游戏
+## 新增游戏（2）
+- 哈灵麻将-本地休闲棋牌｜游戏
+- The Farmer Was Replaced｜游戏
 
 ## 新增类型待同步（0）
 无。
