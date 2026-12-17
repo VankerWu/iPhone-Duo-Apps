@@ -3,6 +3,126 @@
   "description": "App Store 更新说明中自动发现的 iPhone Duo 适配线索。只是候选，不代表实测或官方确认。",
   "candidates": [
     {
+      "itunesId": 6842764002,
+      "name": "Regula：睡眠、HRV 与生理年龄",
+      "storefront": "cn",
+      "version": "1.2",
+      "releaseDate": "2026-12-12T13:50:49Z",
+      "evidenceType": "app_store_release_notes_mention",
+      "evidenceExcerpt": "…首发答谢礼免费领取。 - 新增 iPhone 主屏幕、锁定屏幕与 Apple Watch 智能叠放小组件。 - 新增 Apple Watch 恢复指数复杂功能。 - 支持自定义今天页与节律页的卡片排列与大小。 - 支持 iPhone Duo 两栏浏览。 - 支持设置个人头像。 改进 - 分析提醒更加及时。 - 睡眠时长更加准确。 - 今天页分组更加清晰。 - 补充情绪、梦话监测与午睡检测的科学文献。 - Apple Watch 版支持 watchOS 10 及以上。",
+      "appStoreUrl": "https://apps.apple.com/cn/app/regula-%E7%9D%A1%E7%9C%A0-hrv-%E4%B8%8E%E7%94%9F%E7%90%86%E5%B9%B4%E9%BE%84/id6842764002?uo=4",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/65/97/8a/65978ae9-b888-e7b8-0752-09e85ed39602/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "developer": "子辰 席",
+      "storeCategory": {
+        "source": "apple_lookup",
+        "storefront": "cn",
+        "primaryGenreId": 6013,
+        "primaryGenreName": "健康健美",
+        "genreIds": [
+          6013,
+          6012
+        ],
+        "genres": [
+          "健康健美",
+          "生活"
+        ],
+        "appType": "software"
+      },
+      "storeEvidence": {
+        "cn": {
+          "itunesId": 6842764002,
+          "name": "Regula：睡眠、HRV 与生理年龄",
+          "storefront": "cn",
+          "version": "1.2",
+          "releaseDate": "2026-12-12T13:50:49Z",
+          "evidenceType": "app_store_release_notes_mention",
+          "evidenceExcerpt": "…首发答谢礼免费领取。 - 新增 iPhone 主屏幕、锁定屏幕与 Apple Watch 智能叠放小组件。 - 新增 Apple Watch 恢复指数复杂功能。 - 支持自定义今天页与节律页的卡片排列与大小。 - 支持 iPhone Duo 两栏浏览。 - 支持设置个人头像。 改进 - 分析提醒更加及时。 - 睡眠时长更加准确。 - 今天页分组更加清晰。 - 补充情绪、梦话监测与午睡检测的科学文献。 - Apple Watch 版支持 watchOS 10 及以上。",
+          "appStoreUrl": "https://apps.apple.com/cn/app/regula-%E7%9D%A1%E7%9C%A0-hrv-%E4%B8%8E%E7%94%9F%E7%90%86%E5%B9%B4%E9%BE%84/id6842764002?uo=4",
+          "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/65/97/8a/65978ae9-b888-e7b8-0752-09e85ed39602/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+          "developer": "子辰 席",
+          "firstSeen": "2026-12-17T13:32:07+00:00",
+          "lastSeen": "2026-12-17T13:32:07+00:00",
+          "reviewStatus": "pending",
+          "storeCategory": {
+            "source": "apple_lookup",
+            "storefront": "cn",
+            "primaryGenreId": 6013,
+            "primaryGenreName": "健康健美",
+            "genreIds": [
+              6013,
+              6012
+            ],
+            "genres": [
+              "健康健美",
+              "生活"
+            ],
+            "appType": "software"
+          }
+        }
+      },
+      "firstSeen": "2026-12-17T13:32:07+00:00",
+      "lastSeen": "2026-12-17T13:32:07+00:00",
+      "reviewStatus": "pending"
+    },
+    {
+      "itunesId": 6838667405,
+      "name": "跳跃兔盒ּּ子ּ",
+      "storefront": "cn",
+      "version": "1.2",
+      "releaseDate": "2026-12-12T15:55:35Z",
+      "evidenceType": "app_store_release_notes_mention",
+      "evidenceExcerpt": "产品功能体验优化，适配iphone duo；",
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E8%B7%B3%E8%B7%83%E5%85%94%E7%9B%92-%E5%AD%90/id6838667405?uo=4",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9b/53/7f/9b537f12-aaf4-5b71-531d-72a5cfa8ba48/AppIcon-1x_U007epad-0-1-85-220-0.jpeg/512x512bb.jpg",
+      "developer": "建国 赵",
+      "storeCategory": {
+        "source": "apple_lookup",
+        "storefront": "cn",
+        "primaryGenreId": 6002,
+        "primaryGenreName": "工具",
+        "genreIds": [
+          6002
+        ],
+        "genres": [
+          "工具"
+        ],
+        "appType": "software"
+      },
+      "storeEvidence": {
+        "cn": {
+          "itunesId": 6838667405,
+          "name": "跳跃兔盒ּּ子ּ",
+          "storefront": "cn",
+          "version": "1.2",
+          "releaseDate": "2026-12-12T15:55:35Z",
+          "evidenceType": "app_store_release_notes_mention",
+          "evidenceExcerpt": "产品功能体验优化，适配iphone duo；",
+          "appStoreUrl": "https://apps.apple.com/cn/app/%E8%B7%B3%E8%B7%83%E5%85%94%E7%9B%92-%E5%AD%90/id6838667405?uo=4",
+          "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9b/53/7f/9b537f12-aaf4-5b71-531d-72a5cfa8ba48/AppIcon-1x_U007epad-0-1-85-220-0.jpeg/512x512bb.jpg",
+          "developer": "建国 赵",
+          "firstSeen": "2026-12-17T13:32:07+00:00",
+          "lastSeen": "2026-12-17T13:32:07+00:00",
+          "reviewStatus": "pending",
+          "storeCategory": {
+            "source": "apple_lookup",
+            "storefront": "cn",
+            "primaryGenreId": 6002,
+            "primaryGenreName": "工具",
+            "genreIds": [
+              6002
+            ],
+            "genres": [
+              "工具"
+            ],
+            "appType": "software"
+          }
+        }
+      },
+      "firstSeen": "2026-12-17T13:32:07+00:00",
+      "lastSeen": "2026-12-17T13:32:07+00:00",
+      "reviewStatus": "pending"
+    },
+    {
       "itunesId": 6838003668,
       "name": "Seamwork - Sewing Game",
       "storefront": "us",
@@ -66,6 +186,130 @@
       },
       "firstSeen": "2026-12-10T20:01:37+00:00",
       "lastSeen": "2026-12-10T20:01:37+00:00",
+      "reviewStatus": "pending"
+    },
+    {
+      "itunesId": 6836837368,
+      "name": "Hex：语音听写键盘",
+      "storefront": "cn",
+      "version": "1.0.6",
+      "releaseDate": "2026-12-08T06:28:22Z",
+      "evidenceType": "app_store_release_notes_mention",
+      "evidenceExcerpt": "…风”中选择蓝牙时支持更高质量的 AirPods 和蓝牙麦克风录音。 - 更新 Hex App 内的文本整理，Hex 按键更清晰，录音控制点击区域更大。 其他 - Hex App 跟随 iPhone 的文字大小；在展开的 iPhone Duo 上使用宽屏布局；设置状态移至顶部栏；新增“给 Hex 评分”。 - 所有新的实验室功能均可随时在 Hex › 实验室 中关闭。",
+      "appStoreUrl": "https://apps.apple.com/cn/app/hex-%E8%AF%AD%E9%9F%B3%E5%90%AC%E5%86%99%E9%94%AE%E7%9B%98/id6836837368?uo=4",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d1/ac/47/d1ac47c4-b8a6-a556-6ec9-99e1b7e19c32/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "developer": "Anomaly Innovations, Inc.",
+      "storeCategory": {
+        "source": "apple_lookup",
+        "storefront": "cn",
+        "primaryGenreId": 6007,
+        "primaryGenreName": "效率",
+        "genreIds": [
+          6007,
+          6002
+        ],
+        "genres": [
+          "效率",
+          "工具"
+        ],
+        "appType": "software"
+      },
+      "storeEvidence": {
+        "cn": {
+          "itunesId": 6836837368,
+          "name": "Hex：语音听写键盘",
+          "storefront": "cn",
+          "version": "1.0.6",
+          "releaseDate": "2026-12-08T06:28:22Z",
+          "evidenceType": "app_store_release_notes_mention",
+          "evidenceExcerpt": "…风”中选择蓝牙时支持更高质量的 AirPods 和蓝牙麦克风录音。 - 更新 Hex App 内的文本整理，Hex 按键更清晰，录音控制点击区域更大。 其他 - Hex App 跟随 iPhone 的文字大小；在展开的 iPhone Duo 上使用宽屏布局；设置状态移至顶部栏；新增“给 Hex 评分”。 - 所有新的实验室功能均可随时在 Hex › 实验室 中关闭。",
+          "appStoreUrl": "https://apps.apple.com/cn/app/hex-%E8%AF%AD%E9%9F%B3%E5%90%AC%E5%86%99%E9%94%AE%E7%9B%98/id6836837368?uo=4",
+          "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d1/ac/47/d1ac47c4-b8a6-a556-6ec9-99e1b7e19c32/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+          "developer": "Anomaly Innovations, Inc.",
+          "firstSeen": "2026-12-17T13:32:07+00:00",
+          "lastSeen": "2026-12-17T13:32:07+00:00",
+          "reviewStatus": "pending",
+          "storeCategory": {
+            "source": "apple_lookup",
+            "storefront": "cn",
+            "primaryGenreId": 6007,
+            "primaryGenreName": "效率",
+            "genreIds": [
+              6007,
+              6002
+            ],
+            "genres": [
+              "效率",
+              "工具"
+            ],
+            "appType": "software"
+          }
+        }
+      },
+      "firstSeen": "2026-12-17T13:32:07+00:00",
+      "lastSeen": "2026-12-17T13:32:07+00:00",
+      "reviewStatus": "pending"
+    },
+    {
+      "itunesId": 6835219852,
+      "name": "青空文库·日语阅读器",
+      "storefront": "cn",
+      "version": "1.2.0",
+      "releaseDate": "2026-12-15T15:05:40Z",
+      "evidenceType": "app_store_release_notes_mention",
+      "evidenceExcerpt": "…、3天后等间隔再次出现 - 可以搜索正在读的书。标有振假名的地方，也能按读音（如わがはい）找到 - 生词本支持搜索和按作品筛选，记住的词右滑即可标记为“已掌握” - 第一次使用时，可以先在真实页面上练习操作 - 优化了 iPhone Duo 展开时的画面，设置里可以选择左手布局",
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E9%9D%92%E7%A9%BA%E6%96%87%E5%BA%93-%E6%97%A5%E8%AF%AD%E9%98%85%E8%AF%BB%E5%99%A8/id6835219852?uo=4",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b9/1f/de/b91fde95-dd31-20ac-88a8-121f542d5216/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "developer": "Ryo Tsudukihashi",
+      "storeCategory": {
+        "source": "apple_lookup",
+        "storefront": "cn",
+        "primaryGenreId": 6018,
+        "primaryGenreName": "图书",
+        "genreIds": [
+          6018,
+          6017
+        ],
+        "genres": [
+          "图书",
+          "教育"
+        ],
+        "appType": "software"
+      },
+      "storeEvidence": {
+        "cn": {
+          "itunesId": 6835219852,
+          "name": "青空文库·日语阅读器",
+          "storefront": "cn",
+          "version": "1.2.0",
+          "releaseDate": "2026-12-15T15:05:40Z",
+          "evidenceType": "app_store_release_notes_mention",
+          "evidenceExcerpt": "…、3天后等间隔再次出现 - 可以搜索正在读的书。标有振假名的地方，也能按读音（如わがはい）找到 - 生词本支持搜索和按作品筛选，记住的词右滑即可标记为“已掌握” - 第一次使用时，可以先在真实页面上练习操作 - 优化了 iPhone Duo 展开时的画面，设置里可以选择左手布局",
+          "appStoreUrl": "https://apps.apple.com/cn/app/%E9%9D%92%E7%A9%BA%E6%96%87%E5%BA%93-%E6%97%A5%E8%AF%AD%E9%98%85%E8%AF%BB%E5%99%A8/id6835219852?uo=4",
+          "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b9/1f/de/b91fde95-dd31-20ac-88a8-121f542d5216/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+          "developer": "Ryo Tsudukihashi",
+          "firstSeen": "2026-12-17T13:32:07+00:00",
+          "lastSeen": "2026-12-17T13:32:07+00:00",
+          "reviewStatus": "pending",
+          "storeCategory": {
+            "source": "apple_lookup",
+            "storefront": "cn",
+            "primaryGenreId": 6018,
+            "primaryGenreName": "图书",
+            "genreIds": [
+              6018,
+              6017
+            ],
+            "genres": [
+              "图书",
+              "教育"
+            ],
+            "appType": "software"
+          }
+        }
+      },
+      "firstSeen": "2026-12-17T13:32:07+00:00",
+      "lastSeen": "2026-12-17T13:32:07+00:00",
       "reviewStatus": "pending"
     },
     {
@@ -442,8 +686,8 @@
           "appStoreUrl": "https://apps.apple.com/cn/app/chartme-family-chore-chart/id6831974894?uo=4",
           "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fe/a6/ba/fea6ba4b-dc9e-2b67-2690-3691d3bd9b50/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
           "developer": "32pixels, LLC",
-          "firstSeen": "2026-12-04T19:19:10+00:00",
-          "lastSeen": "2026-12-04T19:19:10+00:00",
+          "firstSeen": "2026-12-17T13:32:07+00:00",
+          "lastSeen": "2026-12-17T13:32:07+00:00",
           "reviewStatus": "pending",
           "storeCategory": {
             "source": "apple_lookup",
@@ -463,7 +707,7 @@
         }
       },
       "firstSeen": "2026-11-24T23:13:46+00:00",
-      "lastSeen": "2026-12-10T04:24:07+00:00",
+      "lastSeen": "2026-12-17T13:32:07+00:00",
       "reviewStatus": "pending"
     },
     {
@@ -504,8 +748,8 @@
           "appStoreUrl": "https://apps.apple.com/cn/app/%E6%89%8B%E6%9C%BA%E6%89%AB%E6%8F%8F%E7%8E%8B-%E5%85%A8%E8%83%BD%E6%89%8B%E6%9C%BA%E6%89%AB%E6%8F%8F%E4%BB%AA/id6830509796?uo=4",
           "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4f/c4/f8/4fc4f883-1120-737f-bcee-27ac97983222/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
           "developer": "上海烨鑫信息科技有限公司",
-          "firstSeen": "2026-12-04T19:19:10+00:00",
-          "lastSeen": "2026-12-04T19:19:10+00:00",
+          "firstSeen": "2026-12-17T13:32:07+00:00",
+          "lastSeen": "2026-12-17T13:32:07+00:00",
           "reviewStatus": "pending",
           "storeCategory": {
             "source": "apple_lookup",
@@ -555,7 +799,7 @@
         }
       },
       "firstSeen": "2026-12-04T10:23:07+00:00",
-      "lastSeen": "2026-12-10T04:24:07+00:00",
+      "lastSeen": "2026-12-17T13:32:07+00:00",
       "reviewStatus": "pending"
     },
     {
@@ -654,12 +898,12 @@
       "itunesId": 6829773919,
       "name": "Inkspread",
       "storefront": "cn",
-      "version": "1.1.3",
-      "releaseDate": "2026-12-03T20:02:48Z",
+      "version": "1.2.0",
+      "releaseDate": "2026-12-12T23:21:24Z",
       "evidenceType": "app_store_release_notes_mention",
-      "evidenceExcerpt": "改进笔记本保存和撤销，优化封面开合动画，并修复 iPhone Duo 和 iPad 上的布局与笔托问题。",
+      "evidenceExcerpt": "… 长按拖动即可调整书架上的笔记本顺序，也可以在页面总览里重新排列页面。 • 将书架小组件添加到主屏幕，点一下就能打开书架最前面三本中的任意一本。 • 新增五款笔记本封面。 • 改进笔记保存与 iCloud 同步，并优化 iPhone Duo 和 iPad 上的封面动画与绘图工具栏。",
       "appStoreUrl": "https://apps.apple.com/cn/app/inkspread/id6829773919?uo=4",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8e/c9/5c/8ec95c3d-2e34-6389-eaed-db77168568a8/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6c/e0/ad/6ce0adfb-098d-2147-84a0-2f2771bb3197/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
       "developer": "克立 丁",
       "storeCategory": {
         "source": "apple_lookup",
@@ -681,15 +925,15 @@
           "itunesId": 6829773919,
           "name": "Inkspread",
           "storefront": "cn",
-          "version": "1.1.3",
-          "releaseDate": "2026-12-03T20:02:48Z",
+          "version": "1.2.0",
+          "releaseDate": "2026-12-12T23:21:24Z",
           "evidenceType": "app_store_release_notes_mention",
-          "evidenceExcerpt": "改进笔记本保存和撤销，优化封面开合动画，并修复 iPhone Duo 和 iPad 上的布局与笔托问题。",
+          "evidenceExcerpt": "… 长按拖动即可调整书架上的笔记本顺序，也可以在页面总览里重新排列页面。 • 将书架小组件添加到主屏幕，点一下就能打开书架最前面三本中的任意一本。 • 新增五款笔记本封面。 • 改进笔记保存与 iCloud 同步，并优化 iPhone Duo 和 iPad 上的封面动画与绘图工具栏。",
           "appStoreUrl": "https://apps.apple.com/cn/app/inkspread/id6829773919?uo=4",
-          "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8e/c9/5c/8ec95c3d-2e34-6389-eaed-db77168568a8/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+          "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6c/e0/ad/6ce0adfb-098d-2147-84a0-2f2771bb3197/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
           "developer": "克立 丁",
-          "firstSeen": "2026-12-04T19:19:10+00:00",
-          "lastSeen": "2026-12-04T19:19:10+00:00",
+          "firstSeen": "2026-12-17T13:32:07+00:00",
+          "lastSeen": "2026-12-17T13:32:07+00:00",
           "reviewStatus": "pending",
           "storeCategory": {
             "source": "apple_lookup",
@@ -739,7 +983,7 @@
         }
       },
       "firstSeen": "2026-12-04T10:23:07+00:00",
-      "lastSeen": "2026-12-10T04:24:07+00:00",
+      "lastSeen": "2026-12-17T13:32:07+00:00",
       "reviewStatus": "pending"
     },
     {
@@ -846,8 +1090,8 @@
           "appStoreUrl": "https://apps.apple.com/cn/app/dechex-%E5%BC%80%E5%8F%91%E8%80%85%E8%AE%A1%E7%AE%97%E5%99%A8/id6829438656?uo=4",
           "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/90/03/32/90033298-df03-f02a-adc9-60d400a7c9ae/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
           "developer": "正川 江",
-          "firstSeen": "2026-12-04T10:23:07+00:00",
-          "lastSeen": "2026-12-04T10:23:07+00:00",
+          "firstSeen": "2026-12-17T13:32:07+00:00",
+          "lastSeen": "2026-12-17T13:32:07+00:00",
           "reviewStatus": "pending",
           "storeCategory": {
             "source": "apple_lookup",
@@ -867,7 +1111,7 @@
         }
       },
       "firstSeen": "2026-11-18T04:35:11+00:00",
-      "lastSeen": "2026-12-04T10:23:07+00:00",
+      "lastSeen": "2026-12-17T13:32:07+00:00",
       "reviewStatus": "pending"
     },
     {
@@ -31698,10 +31942,10 @@
       "name": "芥末50 - Project 50自律挑战｜50天爆改人生",
       "storefront": "cn",
       "version": "1.1.0",
-      "releaseDate": "2026-11-12T01:37:35Z",
-      "evidenceType": "app_store_release_notes_mention",
+      "releaseDate": "2026-11-12",
+      "evidenceType": "app_store_page_release_notes",
       "evidenceExcerpt": "版本更新： 1. 适配iPhone DUO。 2. 修复小组件跨天后仍显示前一天挑战进度的问题。 3. 为挑战归档页增加空状态提示，并在首页和设置中加入“更多应用”入口。 4. 补齐多语言文案。",
-      "appStoreUrl": "https://apps.apple.com/cn/app/%E8%8A%A5%E6%9C%AB50-project-50%E8%87%AA%E5%BE%8B%E6%8C%91%E6%88%98-50%E5%A4%A9%E7%88%86%E6%94%B9%E4%BA%BA%E7%94%9F/id6742366538?uo=4",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id6742366538",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/05/73/89/0573898f-f6e6-5c5d-9b39-87908ffd0312/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
       "developer": "Zebin Huang",
       "storeCategory": {
@@ -31723,14 +31967,14 @@
           "name": "芥末50 - Project 50自律挑战｜50天爆改人生",
           "storefront": "cn",
           "version": "1.1.0",
-          "releaseDate": "2026-11-12T01:37:35Z",
-          "evidenceType": "app_store_release_notes_mention",
+          "releaseDate": "2026-11-12",
+          "evidenceType": "app_store_page_release_notes",
           "evidenceExcerpt": "版本更新： 1. 适配iPhone DUO。 2. 修复小组件跨天后仍显示前一天挑战进度的问题。 3. 为挑战归档页增加空状态提示，并在首页和设置中加入“更多应用”入口。 4. 补齐多语言文案。",
-          "appStoreUrl": "https://apps.apple.com/cn/app/%E8%8A%A5%E6%9C%AB50-project-50%E8%87%AA%E5%BE%8B%E6%8C%91%E6%88%98-50%E5%A4%A9%E7%88%86%E6%94%B9%E4%BA%BA%E7%94%9F/id6742366538?uo=4",
+          "appStoreUrl": "https://apps.apple.com/cn/app/id6742366538",
           "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/05/73/89/0573898f-f6e6-5c5d-9b39-87908ffd0312/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
           "developer": "Zebin Huang",
-          "firstSeen": "2026-12-12T04:22:42+00:00",
-          "lastSeen": "2026-12-12T04:22:42+00:00",
+          "firstSeen": "2026-12-17T13:35:01+00:00",
+          "lastSeen": "2026-12-17T13:35:01+00:00",
           "reviewStatus": "pending",
           "storeCategory": {
             "source": "apple_lookup",
@@ -31776,69 +32020,69 @@
         }
       },
       "firstSeen": "2026-11-16T02:53:08+00:00",
-      "lastSeen": "2026-12-12T04:22:42+00:00",
+      "lastSeen": "2026-12-17T13:35:01+00:00",
       "reviewStatus": "pending"
     },
     {
       "itunesId": 6742344212,
-      "name": "六爻起卦",
+      "name": "六爻起卦：寻玄梅花易数与八字排盘",
       "storefront": "cn",
-      "version": "1.1.3",
-      "releaseDate": "2026-11-18T15:39:57Z",
-      "evidenceType": "app_store_release_notes_mention",
-      "evidenceExcerpt": "1. 适配 iPhone Duo 2. 完善六爻详盘，清晰呈现动爻、六亲、六神、世应及飞伏等信息 3. 丰富八字与紫微盘面，新增更多星曜、运限及流年流月细节 4. 完善感情与人际合盘，支持双向十神、干支关系与双方流年对照 5. 升级古籍阅读，加入白话解读、编者批注、学习图版及简繁阅读支持 6. 优化首页、输入、结果阅读与占事簿交互，改善滚动和显示体验",
-      "appStoreUrl": "https://apps.apple.com/cn/app/%E5%85%AD%E7%88%BB%E8%B5%B7%E5%8D%A6/id6742344212?uo=4",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c4/17/18/c41718e7-9343-2fdc-6e15-b793bd2f5410/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "version": "1.1.4",
+      "releaseDate": "2026-12-01",
+      "evidenceType": "app_store_page_release_notes",
+      "evidenceExcerpt": "…文、白话解读、编者批注和学习图版，并切换简体或繁体中文。 • 六爻详盘更清楚地标出动爻、六亲、六神、世应与飞伏。八字补充流年流月信息，紫微命盘补充星曜与运限细节。合盘可双向查看十神、干支关系，对照两人的流年。 • 适配 iPhone Duo，改善了首页、表单、结果页和占事簿的布局与滚动。 • 年付会员方案会显示比逐月付费节省的比例。修复了道人视频卡住的问题，改善了片段切换，并减小了视频与古籍插图的体积。",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id6742344212",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/49/93/ef/4993ef05-1abf-4535-de80-c4a8a9b3b308/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "developer": "在京 王",
       "storeCategory": {
         "source": "apple_lookup",
         "storefront": "cn",
-        "primaryGenreId": 6002,
-        "primaryGenreName": "工具",
+        "primaryGenreId": 6006,
+        "primaryGenreName": "参考资料",
         "genreIds": [
-          6002,
-          6006
+          6006,
+          6002
         ],
         "genres": [
-          "工具",
-          "参考资料"
+          "参考资料",
+          "工具"
         ],
         "appType": "software"
       },
       "storeEvidence": {
         "cn": {
           "itunesId": 6742344212,
-          "name": "六爻起卦",
+          "name": "六爻起卦：寻玄梅花易数与八字排盘",
           "storefront": "cn",
-          "version": "1.1.3",
-          "releaseDate": "2026-11-18T15:39:57Z",
-          "evidenceType": "app_store_release_notes_mention",
-          "evidenceExcerpt": "1. 适配 iPhone Duo 2. 完善六爻详盘，清晰呈现动爻、六亲、六神、世应及飞伏等信息 3. 丰富八字与紫微盘面，新增更多星曜、运限及流年流月细节 4. 完善感情与人际合盘，支持双向十神、干支关系与双方流年对照 5. 升级古籍阅读，加入白话解读、编者批注、学习图版及简繁阅读支持 6. 优化首页、输入、结果阅读与占事簿交互，改善滚动和显示体验",
-          "appStoreUrl": "https://apps.apple.com/cn/app/%E5%85%AD%E7%88%BB%E8%B5%B7%E5%8D%A6/id6742344212?uo=4",
-          "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c4/17/18/c41718e7-9343-2fdc-6e15-b793bd2f5410/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+          "version": "1.1.4",
+          "releaseDate": "2026-12-01",
+          "evidenceType": "app_store_page_release_notes",
+          "evidenceExcerpt": "…文、白话解读、编者批注和学习图版，并切换简体或繁体中文。 • 六爻详盘更清楚地标出动爻、六亲、六神、世应与飞伏。八字补充流年流月信息，紫微命盘补充星曜与运限细节。合盘可双向查看十神、干支关系，对照两人的流年。 • 适配 iPhone Duo，改善了首页、表单、结果页和占事簿的布局与滚动。 • 年付会员方案会显示比逐月付费节省的比例。修复了道人视频卡住的问题，改善了片段切换，并减小了视频与古籍插图的体积。",
+          "appStoreUrl": "https://apps.apple.com/cn/app/id6742344212",
+          "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/49/93/ef/4993ef05-1abf-4535-de80-c4a8a9b3b308/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
           "developer": "在京 王",
-          "firstSeen": "2026-11-29T19:27:06+00:00",
-          "lastSeen": "2026-11-29T19:27:06+00:00",
+          "firstSeen": "2026-12-17T13:35:01+00:00",
+          "lastSeen": "2026-12-17T13:35:01+00:00",
           "reviewStatus": "pending",
           "storeCategory": {
             "source": "apple_lookup",
             "storefront": "cn",
-            "primaryGenreId": 6002,
-            "primaryGenreName": "工具",
+            "primaryGenreId": 6006,
+            "primaryGenreName": "参考资料",
             "genreIds": [
-              6002,
-              6006
+              6006,
+              6002
             ],
             "genres": [
-              "工具",
-              "参考资料"
+              "参考资料",
+              "工具"
             ],
             "appType": "software"
           }
         }
       },
       "firstSeen": "2026-11-22T16:27:58+00:00",
-      "lastSeen": "2026-11-29T19:27:06+00:00",
+      "lastSeen": "2026-12-17T13:35:01+00:00",
       "reviewStatus": "pending"
     },
     {
@@ -31846,10 +32090,10 @@
       "name": "Gradiance",
       "storefront": "cn",
       "version": "2.0.1",
-      "releaseDate": "2026-11-03T13:28:11Z",
-      "evidenceType": "app_store_release_notes_mention",
+      "releaseDate": "2026-11-03",
+      "evidenceType": "app_store_page_release_notes",
       "evidenceExcerpt": "Added support for iPhone Duo. Minor bug fixes and improvements.",
-      "appStoreUrl": "https://apps.apple.com/cn/app/gradiance/id6741652166?uo=4",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id6741652166",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/78/2f/83/782f8333-8029-01fb-1c1c-c8a480c12122/Gradiance-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg",
       "developer": "YENCO.COM",
       "storeCategory": {
@@ -31899,14 +32143,14 @@
           "name": "Gradiance",
           "storefront": "cn",
           "version": "2.0.1",
-          "releaseDate": "2026-11-03T13:28:11Z",
-          "evidenceType": "app_store_release_notes_mention",
+          "releaseDate": "2026-11-03",
+          "evidenceType": "app_store_page_release_notes",
           "evidenceExcerpt": "Added support for iPhone Duo. Minor bug fixes and improvements.",
-          "appStoreUrl": "https://apps.apple.com/cn/app/gradiance/id6741652166?uo=4",
+          "appStoreUrl": "https://apps.apple.com/cn/app/id6741652166",
           "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/78/2f/83/782f8333-8029-01fb-1c1c-c8a480c12122/Gradiance-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg",
           "developer": "YENCO.COM",
-          "firstSeen": "2026-12-12T04:22:42+00:00",
-          "lastSeen": "2026-12-12T04:22:42+00:00",
+          "firstSeen": "2026-12-17T13:35:01+00:00",
+          "lastSeen": "2026-12-17T13:35:01+00:00",
           "reviewStatus": "pending",
           "storeCategory": {
             "source": "apple_lookup",
@@ -31924,7 +32168,7 @@
         }
       },
       "firstSeen": "2026-11-13T23:48:04+00:00",
-      "lastSeen": "2026-12-12T04:22:42+00:00",
+      "lastSeen": "2026-12-17T13:35:01+00:00",
       "reviewStatus": "pending"
     },
     {
@@ -31932,14 +32176,14 @@
       "name": "酒精度计算器：白酒降度·糖度换算",
       "storefront": "cn",
       "version": "2026.10.25",
-      "releaseDate": "2026-10-25T23:41:43Z",
-      "evidenceType": "app_store_release_notes_mention",
+      "releaseDate": "2026-10-25",
+      "evidenceType": "app_store_page_release_notes",
       "evidenceExcerpt": "适配 iPhone Duo：展开屏幕或与其他 App 并排使用时，界面会自动调整。另有稳定性改进。",
-      "appStoreUrl": "https://apps.apple.com/cn/app/%E9%85%92%E7%B2%BE%E5%BA%A6%E8%AE%A1%E7%AE%97%E5%99%A8-%E7%99%BD%E9%85%92%E9%99%8D%E5%BA%A6-%E7%B3%96%E5%BA%A6%E6%8D%A2%E7%AE%97/id6741576760?uo=4",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/93/ad/dc/93addc37-61d5-80f0-1974-35095f300f48/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id6741576760",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e2/7f/cd/e27fcd67-83a3-630a-5e5b-76745ef736b3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
       "developer": "晨阳 段",
       "firstSeen": "2026-10-27T12:25:52+00:00",
-      "lastSeen": "2026-11-29T19:27:06+00:00",
+      "lastSeen": "2026-12-17T13:35:01+00:00",
       "reviewStatus": "pending",
       "storeCategory": {
         "source": "apple_lookup",
@@ -31960,14 +32204,14 @@
           "name": "酒精度计算器：白酒降度·糖度换算",
           "storefront": "cn",
           "version": "2026.10.25",
-          "releaseDate": "2026-10-25T23:41:43Z",
-          "evidenceType": "app_store_release_notes_mention",
+          "releaseDate": "2026-10-25",
+          "evidenceType": "app_store_page_release_notes",
           "evidenceExcerpt": "适配 iPhone Duo：展开屏幕或与其他 App 并排使用时，界面会自动调整。另有稳定性改进。",
-          "appStoreUrl": "https://apps.apple.com/cn/app/%E9%85%92%E7%B2%BE%E5%BA%A6%E8%AE%A1%E7%AE%97%E5%99%A8-%E7%99%BD%E9%85%92%E9%99%8D%E5%BA%A6-%E7%B3%96%E5%BA%A6%E6%8D%A2%E7%AE%97/id6741576760?uo=4",
-          "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/93/ad/dc/93addc37-61d5-80f0-1974-35095f300f48/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+          "appStoreUrl": "https://apps.apple.com/cn/app/id6741576760",
+          "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e2/7f/cd/e27fcd67-83a3-630a-5e5b-76745ef736b3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
           "developer": "晨阳 段",
-          "firstSeen": "2026-11-29T19:27:06+00:00",
-          "lastSeen": "2026-11-29T19:27:06+00:00",
+          "firstSeen": "2026-12-17T13:35:01+00:00",
+          "lastSeen": "2026-12-17T13:35:01+00:00",
           "reviewStatus": "pending",
           "storeCategory": {
             "source": "apple_lookup",
@@ -32049,8 +32293,8 @@
           "appStoreUrl": "https://apps.apple.com/cn/app/id6741334696",
           "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b7/14/27/b7142734-629a-7236-22e2-c3fcf2e0555a/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
           "developer": "太宇 左",
-          "firstSeen": "2026-12-17T06:22:21+00:00",
-          "lastSeen": "2026-12-17T06:22:21+00:00",
+          "firstSeen": "2026-12-17T13:35:01+00:00",
+          "lastSeen": "2026-12-17T13:35:01+00:00",
           "reviewStatus": "pending",
           "storeCategory": {
             "source": "apple_lookup",
@@ -32068,7 +32312,7 @@
         }
       },
       "firstSeen": "2026-12-12T04:22:42+00:00",
-      "lastSeen": "2026-12-17T06:22:21+00:00",
+      "lastSeen": "2026-12-17T13:35:01+00:00",
       "reviewStatus": "pending"
     },
     {
@@ -32109,8 +32353,8 @@
           "appStoreUrl": "https://apps.apple.com/cn/app/id6741166769",
           "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/46/35/1b/46351b44-4af5-052f-8fdd-51910d1904db/MSGView-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
           "developer": "Matrix Logic Corporation",
-          "firstSeen": "2026-12-17T06:22:21+00:00",
-          "lastSeen": "2026-12-17T06:22:21+00:00",
+          "firstSeen": "2026-12-17T13:35:01+00:00",
+          "lastSeen": "2026-12-17T13:35:01+00:00",
           "reviewStatus": "pending",
           "storeCategory": {
             "source": "apple_lookup",
@@ -32160,7 +32404,7 @@
         }
       },
       "firstSeen": "2026-11-22T16:27:58+00:00",
-      "lastSeen": "2026-12-17T06:22:21+00:00",
+      "lastSeen": "2026-12-17T13:35:01+00:00",
       "reviewStatus": "pending"
     },
     {
@@ -32175,7 +32419,7 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0c/35/ab/0c35ab3a-ec17-c918-cb9a-e7f175ec850a/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
       "developer": "Infinite Feel Co., Ltd.",
       "firstSeen": "2026-10-27T12:25:52+00:00",
-      "lastSeen": "2026-12-17T06:22:21+00:00",
+      "lastSeen": "2026-12-17T13:35:01+00:00",
       "reviewStatus": "pending",
       "storeCategory": {
         "source": "apple_lookup",
@@ -32204,8 +32448,8 @@
           "appStoreUrl": "https://apps.apple.com/cn/app/id6741017695",
           "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0c/35/ab/0c35ab3a-ec17-c918-cb9a-e7f175ec850a/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
           "developer": "Infinite Feel Co., Ltd.",
-          "firstSeen": "2026-12-17T06:22:21+00:00",
-          "lastSeen": "2026-12-17T06:22:21+00:00",
+          "firstSeen": "2026-12-17T13:35:01+00:00",
+          "lastSeen": "2026-12-17T13:35:01+00:00",
           "reviewStatus": "pending",
           "storeCategory": {
             "source": "apple_lookup",
@@ -46649,7 +46893,7 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/32/7a/6a/327a6ae3-d79d-e7e9-9e2e-36c77729a7d0/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
       "developer": "Tencent Technology (Shenzhen) Company Limited",
       "firstSeen": "2026-10-27T05:16:33+00:00",
-      "lastSeen": "2026-12-17T06:22:21+00:00",
+      "lastSeen": "2026-12-17T13:35:01+00:00",
       "reviewStatus": "pending",
       "storeCategory": {
         "source": "apple_lookup",
@@ -46676,8 +46920,8 @@
           "appStoreUrl": "https://apps.apple.com/cn/app/id1618175312",
           "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/32/7a/6a/327a6ae3-d79d-e7e9-9e2e-36c77729a7d0/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
           "developer": "Tencent Technology (Shenzhen) Company Limited",
-          "firstSeen": "2026-12-17T06:22:21+00:00",
-          "lastSeen": "2026-12-17T06:22:21+00:00",
+          "firstSeen": "2026-12-17T13:35:01+00:00",
+          "lastSeen": "2026-12-17T13:35:01+00:00",
           "reviewStatus": "pending",
           "storeCategory": {
             "source": "apple_lookup",
@@ -62923,7 +63167,7 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/80/64/89/806489be-5792-e0f0-5d37-f44cae549aa3/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
       "developer": "Shenzhen CoolApk Internet Technology Co.,Ltd.",
       "firstSeen": "2026-10-29T05:59:35+00:00",
-      "lastSeen": "2026-12-17T06:22:21+00:00",
+      "lastSeen": "2026-12-17T13:35:01+00:00",
       "reviewStatus": "pending",
       "storeCategory": {
         "source": "apple_lookup",
@@ -62950,8 +63194,8 @@
           "appStoreUrl": "https://apps.apple.com/cn/app/id1422581869",
           "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/80/64/89/806489be-5792-e0f0-5d37-f44cae549aa3/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
           "developer": "Shenzhen CoolApk Internet Technology Co.,Ltd.",
-          "firstSeen": "2026-12-17T06:22:21+00:00",
-          "lastSeen": "2026-12-17T06:22:21+00:00",
+          "firstSeen": "2026-12-17T13:35:01+00:00",
+          "lastSeen": "2026-12-17T13:35:01+00:00",
           "reviewStatus": "pending",
           "storeCategory": {
             "source": "apple_lookup",
@@ -72555,6 +72799,68 @@
       }
     },
     {
+      "itunesId": 1067750892,
+      "name": "AA Big Book App",
+      "storefront": "us",
+      "version": "2.0.3",
+      "releaseDate": "2026-11-28T22:28:09Z",
+      "evidenceType": "app_store_release_notes_mention",
+      "evidenceExcerpt": "Made for iPhone Duo, and a better fit on every screen. • iPhone Duo support. Read folded on the outer screen, or unfold and Contents, Search results, Notes, and Bookmarks open right beside the page. • Book and laptop poses. Partly fold the device and the page and its companion panel split…",
+      "appStoreUrl": "https://apps.apple.com/us/app/aa-big-book-app/id1067750892?uo=4",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/05/25/3f/05253ffa-790b-15e9-e22c-2a4ca0d675de/AppIcon-0-0-1x_U007emarketing-0-5-85-220.png/512x512bb.jpg",
+      "developer": "Dean Huff",
+      "storeCategory": {
+        "source": "apple_lookup",
+        "storefront": "us",
+        "primaryGenreId": 6018,
+        "primaryGenreName": "图书",
+        "genreIds": [
+          6018,
+          6013
+        ],
+        "genres": [
+          "图书",
+          "健康健美"
+        ],
+        "appType": "software"
+      },
+      "storeEvidence": {
+        "us": {
+          "itunesId": 1067750892,
+          "name": "AA Big Book App",
+          "storefront": "us",
+          "version": "2.0.3",
+          "releaseDate": "2026-11-28T22:28:09Z",
+          "evidenceType": "app_store_release_notes_mention",
+          "evidenceExcerpt": "Made for iPhone Duo, and a better fit on every screen. • iPhone Duo support. Read folded on the outer screen, or unfold and Contents, Search results, Notes, and Bookmarks open right beside the page. • Book and laptop poses. Partly fold the device and the page and its companion panel split…",
+          "appStoreUrl": "https://apps.apple.com/us/app/aa-big-book-app/id1067750892?uo=4",
+          "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/05/25/3f/05253ffa-790b-15e9-e22c-2a4ca0d675de/AppIcon-0-0-1x_U007emarketing-0-5-85-220.png/512x512bb.jpg",
+          "developer": "Dean Huff",
+          "firstSeen": "2026-12-17T13:36:41+00:00",
+          "lastSeen": "2026-12-17T13:36:41+00:00",
+          "reviewStatus": "pending",
+          "storeCategory": {
+            "source": "apple_lookup",
+            "storefront": "us",
+            "primaryGenreId": 6018,
+            "primaryGenreName": "图书",
+            "genreIds": [
+              6018,
+              6013
+            ],
+            "genres": [
+              "图书",
+              "健康健美"
+            ],
+            "appType": "software"
+          }
+        }
+      },
+      "firstSeen": "2026-12-17T13:36:41+00:00",
+      "lastSeen": "2026-12-17T13:36:41+00:00",
+      "reviewStatus": "pending"
+    },
+    {
       "itunesId": 1067532514,
       "name": "iCity · 我的日记",
       "storefront": "cn",
@@ -72622,8 +72928,8 @@
           "appStoreUrl": "https://apps.apple.com/us/app/icity-%E6%88%91%E7%9A%84%E6%97%A5%E8%AE%B0/id1067532514?uo=4",
           "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f9/2c/f1/f92cf1e0-be83-d6c2-fd62-1029c4a60faf/AppIconDefault-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
           "developer": "iDaily Corp.",
-          "firstSeen": "2026-11-28T13:22:12+00:00",
-          "lastSeen": "2026-11-28T13:22:12+00:00",
+          "firstSeen": "2026-12-17T13:36:41+00:00",
+          "lastSeen": "2026-12-17T13:36:41+00:00",
           "reviewStatus": "pending",
           "storeCategory": {
             "source": "apple_lookup",
@@ -72643,7 +72949,7 @@
         }
       },
       "firstSeen": "2026-11-19T22:19:19+00:00",
-      "lastSeen": "2026-12-06T10:37:12+00:00",
+      "lastSeen": "2026-12-17T13:36:41+00:00",
       "reviewStatus": "pending"
     },
     {
@@ -72831,6 +73137,68 @@
       }
     },
     {
+      "itunesId": 1061859052,
+      "name": "intoLive - Live Wallpapers",
+      "storefront": "us",
+      "version": "4.5.0",
+      "releaseDate": "2026-12-16T17:44:19Z",
+      "evidenceType": "app_store_release_notes_mention",
+      "evidenceExcerpt": "…. - Choose a Key Photo to fine-tune where in the video your Lock Screen animation starts. - Added support for iPhone Duo. - Fixed bugs and improved usability. We’re continuously improving intoLive to provide a better editing experience and more reliable service. If you have any feedback or encounter any issues, please contact us anytime via [intoLive FAQ > Contact Us].",
+      "appStoreUrl": "https://apps.apple.com/us/app/intolive-live-wallpapers/id1061859052?uo=4",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cb/68/02/cb6802a7-17c7-787a-6605-49828924c38e/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "developer": "ImgBase, Inc.",
+      "storeCategory": {
+        "source": "apple_lookup",
+        "storefront": "us",
+        "primaryGenreId": 6008,
+        "primaryGenreName": "摄影与录像",
+        "genreIds": [
+          6008,
+          6002
+        ],
+        "genres": [
+          "摄影与录像",
+          "工具"
+        ],
+        "appType": "software"
+      },
+      "storeEvidence": {
+        "us": {
+          "itunesId": 1061859052,
+          "name": "intoLive - Live Wallpapers",
+          "storefront": "us",
+          "version": "4.5.0",
+          "releaseDate": "2026-12-16T17:44:19Z",
+          "evidenceType": "app_store_release_notes_mention",
+          "evidenceExcerpt": "…. - Choose a Key Photo to fine-tune where in the video your Lock Screen animation starts. - Added support for iPhone Duo. - Fixed bugs and improved usability. We’re continuously improving intoLive to provide a better editing experience and more reliable service. If you have any feedback or encounter any issues, please contact us anytime via [intoLive FAQ > Contact Us].",
+          "appStoreUrl": "https://apps.apple.com/us/app/intolive-live-wallpapers/id1061859052?uo=4",
+          "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cb/68/02/cb6802a7-17c7-787a-6605-49828924c38e/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+          "developer": "ImgBase, Inc.",
+          "firstSeen": "2026-12-17T13:36:41+00:00",
+          "lastSeen": "2026-12-17T13:36:41+00:00",
+          "reviewStatus": "pending",
+          "storeCategory": {
+            "source": "apple_lookup",
+            "storefront": "us",
+            "primaryGenreId": 6008,
+            "primaryGenreName": "摄影与录像",
+            "genreIds": [
+              6008,
+              6002
+            ],
+            "genres": [
+              "摄影与录像",
+              "工具"
+            ],
+            "appType": "software"
+          }
+        }
+      },
+      "firstSeen": "2026-12-17T13:36:41+00:00",
+      "lastSeen": "2026-12-17T13:36:41+00:00",
+      "reviewStatus": "pending"
+    },
+    {
       "itunesId": 1059218666,
       "name": "Litchi for DJI Drones",
       "storefront": "cn",
@@ -72868,8 +73236,8 @@
           "appStoreUrl": "https://apps.apple.com/us/app/litchi-for-dji-drones/id1059218666?uo=4",
           "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4d/a5/87/4da587a5-6653-ed0a-be76-6e4c8acc3dcd/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-85-220.png/512x512bb.jpg",
           "developer": "VC Technology Ltd",
-          "firstSeen": "2026-11-28T13:22:12+00:00",
-          "lastSeen": "2026-11-28T13:22:12+00:00",
+          "firstSeen": "2026-12-17T13:36:41+00:00",
+          "lastSeen": "2026-12-17T13:36:41+00:00",
           "reviewStatus": "pending",
           "storeCategory": {
             "source": "apple_lookup",
@@ -72919,7 +73287,7 @@
         }
       },
       "firstSeen": "2026-11-18T04:39:28+00:00",
-      "lastSeen": "2026-12-06T10:37:12+00:00",
+      "lastSeen": "2026-12-17T13:36:41+00:00",
       "reviewStatus": "pending"
     },
     {
@@ -72990,8 +73358,8 @@
           "appStoreUrl": "https://apps.apple.com/us/app/gear-speed-and-tire-size/id1048868556?uo=4",
           "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fa/5e/87/fa5e8706-932e-1d95-ae54-0734327a774c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
           "developer": "Scott Galaba",
-          "firstSeen": "2026-11-28T13:22:12+00:00",
-          "lastSeen": "2026-11-28T13:22:12+00:00",
+          "firstSeen": "2026-12-17T13:36:41+00:00",
+          "lastSeen": "2026-12-17T13:36:41+00:00",
           "reviewStatus": "pending",
           "storeCategory": {
             "source": "apple_lookup",
@@ -73011,7 +73379,7 @@
         }
       },
       "firstSeen": "2026-11-08T15:23:35+00:00",
-      "lastSeen": "2026-12-06T10:37:12+00:00",
+      "lastSeen": "2026-12-17T13:36:41+00:00",
       "reviewStatus": "pending"
     },
     {
@@ -73104,6 +73472,146 @@
       },
       "firstSeen": "2026-11-26T20:18:46+00:00",
       "lastSeen": "2026-11-26T20:18:46+00:00",
+      "reviewStatus": "pending"
+    },
+    {
+      "itunesId": 1042612318,
+      "name": "Ping Pong - Watch Retro Game",
+      "storefront": "us",
+      "version": "13.0",
+      "releaseDate": "2026-12-13T10:56:25Z",
+      "evidenceType": "app_store_release_notes_mention",
+      "evidenceExcerpt": "…ew level every day and compete with others on Game Center • Family Sharing for in-app purchases • Support for iPhone Duo • Enjoy the winter theme • Bug fixes",
+      "appStoreUrl": "https://apps.apple.com/us/app/ping-pong-watch-retro-game/id1042612318?uo=4",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/54/b0/83/54b083eb-7eab-523a-c33b-f8b43ba8c551/pong_glass_winter-0-0-1x_U007ephone-0-1-sRGB-85-220.png/512x512bb.jpg",
+      "developer": "Briegers GbR",
+      "storeCategory": {
+        "source": "apple_lookup",
+        "storefront": "us",
+        "primaryGenreId": 6014,
+        "primaryGenreName": "游戏",
+        "genreIds": [
+          6014,
+          6016,
+          7001,
+          7003
+        ],
+        "genres": [
+          "游戏",
+          "娱乐",
+          "动作",
+          "休闲"
+        ],
+        "appType": "game"
+      },
+      "storeEvidence": {
+        "us": {
+          "itunesId": 1042612318,
+          "name": "Ping Pong - Watch Retro Game",
+          "storefront": "us",
+          "version": "13.0",
+          "releaseDate": "2026-12-13T10:56:25Z",
+          "evidenceType": "app_store_release_notes_mention",
+          "evidenceExcerpt": "…ew level every day and compete with others on Game Center • Family Sharing for in-app purchases • Support for iPhone Duo • Enjoy the winter theme • Bug fixes",
+          "appStoreUrl": "https://apps.apple.com/us/app/ping-pong-watch-retro-game/id1042612318?uo=4",
+          "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/54/b0/83/54b083eb-7eab-523a-c33b-f8b43ba8c551/pong_glass_winter-0-0-1x_U007ephone-0-1-sRGB-85-220.png/512x512bb.jpg",
+          "developer": "Briegers GbR",
+          "firstSeen": "2026-12-17T13:36:41+00:00",
+          "lastSeen": "2026-12-17T13:36:41+00:00",
+          "reviewStatus": "pending",
+          "storeCategory": {
+            "source": "apple_lookup",
+            "storefront": "us",
+            "primaryGenreId": 6014,
+            "primaryGenreName": "游戏",
+            "genreIds": [
+              6014,
+              6016,
+              7001,
+              7003
+            ],
+            "genres": [
+              "游戏",
+              "娱乐",
+              "动作",
+              "休闲"
+            ],
+            "appType": "game"
+          }
+        }
+      },
+      "firstSeen": "2026-12-17T13:36:41+00:00",
+      "lastSeen": "2026-12-17T13:36:41+00:00",
+      "reviewStatus": "pending"
+    },
+    {
+      "itunesId": 1041680820,
+      "name": "Logicals Pro",
+      "storefront": "us",
+      "version": "9.0.1",
+      "releaseDate": "2026-12-06T01:56:04Z",
+      "evidenceType": "app_store_release_notes_mention",
+      "evidenceExcerpt": "…kes marked with a ring and an exclamation mark (iOS setting “Differentiate Without Color”) • NEW: Support for iPhone Duo • NEW: Adjustments for iOS 27 • Small improvements and bug fixes If you like the app, I would be very happy about a review from you. If you have any problems or suggestions for improvement, feel free to contact me by e-mail at support@logicals.app.",
+      "appStoreUrl": "https://apps.apple.com/us/app/logicals-pro/id1041680820?uo=4",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/80/20/70/802070c1-dd70-2eb6-c5a7-272c01b6f1b1/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+      "developer": "Christian Lueth",
+      "storeCategory": {
+        "source": "apple_lookup",
+        "storefront": "us",
+        "primaryGenreId": 6014,
+        "primaryGenreName": "游戏",
+        "genreIds": [
+          6014,
+          7018,
+          7019,
+          6016
+        ],
+        "genres": [
+          "游戏",
+          "益智问答",
+          "字谜",
+          "娱乐"
+        ],
+        "appType": "game"
+      },
+      "storeEvidence": {
+        "us": {
+          "itunesId": 1041680820,
+          "name": "Logicals Pro",
+          "storefront": "us",
+          "version": "9.0.1",
+          "releaseDate": "2026-12-06T01:56:04Z",
+          "evidenceType": "app_store_release_notes_mention",
+          "evidenceExcerpt": "…kes marked with a ring and an exclamation mark (iOS setting “Differentiate Without Color”) • NEW: Support for iPhone Duo • NEW: Adjustments for iOS 27 • Small improvements and bug fixes If you like the app, I would be very happy about a review from you. If you have any problems or suggestions for improvement, feel free to contact me by e-mail at support@logicals.app.",
+          "appStoreUrl": "https://apps.apple.com/us/app/logicals-pro/id1041680820?uo=4",
+          "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/80/20/70/802070c1-dd70-2eb6-c5a7-272c01b6f1b1/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+          "developer": "Christian Lueth",
+          "firstSeen": "2026-12-17T13:36:41+00:00",
+          "lastSeen": "2026-12-17T13:36:41+00:00",
+          "reviewStatus": "pending",
+          "storeCategory": {
+            "source": "apple_lookup",
+            "storefront": "us",
+            "primaryGenreId": 6014,
+            "primaryGenreName": "游戏",
+            "genreIds": [
+              6014,
+              7018,
+              7019,
+              6016
+            ],
+            "genres": [
+              "游戏",
+              "益智问答",
+              "字谜",
+              "娱乐"
+            ],
+            "appType": "game"
+          }
+        }
+      },
+      "firstSeen": "2026-12-17T13:36:41+00:00",
+      "lastSeen": "2026-12-17T13:36:41+00:00",
       "reviewStatus": "pending"
     },
     {
@@ -73312,10 +73820,38 @@
             ],
             "appType": "software"
           }
+        },
+        "us": {
+          "itunesId": 1039733201,
+          "name": "LIFE by THIX",
+          "storefront": "us",
+          "version": "2.0.0",
+          "releaseDate": "2026-11-27T18:22:14Z",
+          "evidenceType": "app_store_release_notes_mention",
+          "evidenceExcerpt": "- New glass material for organ models - Added ECMO and transcutaneous pacing - Added support for iPhone Duo - Added a toggle to hide auto diagnosis for a greater challenge - Simplified language switching with instant updates - Updated medical explainers - Added a heart block emergency scenario - Added several medications - Added a timer - Added tips for emergency procedures …",
+          "appStoreUrl": "https://apps.apple.com/us/app/life-by-thix/id1039733201?uo=4",
+          "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/30/a6/13/30a613aa-62d9-a6cd-3e98-ab295de02bad/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+          "developer": "THIX LLC",
+          "firstSeen": "2026-12-17T13:36:41+00:00",
+          "lastSeen": "2026-12-17T13:36:41+00:00",
+          "reviewStatus": "pending",
+          "storeCategory": {
+            "source": "apple_lookup",
+            "storefront": "us",
+            "primaryGenreId": 6017,
+            "primaryGenreName": "教育",
+            "genreIds": [
+              6017
+            ],
+            "genres": [
+              "教育"
+            ],
+            "appType": "software"
+          }
         }
       },
       "firstSeen": "2026-12-06T10:37:12+00:00",
-      "lastSeen": "2026-12-06T10:37:12+00:00",
+      "lastSeen": "2026-12-17T13:36:41+00:00",
       "reviewStatus": "pending"
     },
     {
@@ -73422,7 +73958,7 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/01/6b/3c/016b3cc0-ecee-8c53-922d-a00f44eca488/Icon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
       "developer": "Gaivoronski Andrei Vyacheslavovich, IP",
       "firstSeen": "2026-10-31T21:44:57+00:00",
-      "lastSeen": "2026-12-06T01:48:57+00:00",
+      "lastSeen": "2026-12-17T13:36:41+00:00",
       "reviewStatus": "pending",
       "storeCategory": {
         "source": "apple_lookup",
@@ -73481,8 +74017,8 @@
           "appStoreUrl": "https://apps.apple.com/us/app/walletapp/id1038175626?uo=4",
           "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/01/6b/3c/016b3cc0-ecee-8c53-922d-a00f44eca488/Icon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
           "developer": "Gaivoronski Andrei Vyacheslavovich, IP",
-          "firstSeen": "2026-11-28T04:06:11+00:00",
-          "lastSeen": "2026-11-28T04:06:11+00:00",
+          "firstSeen": "2026-12-17T13:36:41+00:00",
+          "lastSeen": "2026-12-17T13:36:41+00:00",
           "reviewStatus": "pending",
           "storeCategory": {
             "source": "apple_lookup",
@@ -73531,6 +74067,68 @@
         ],
         "appType": "software"
       }
+    },
+    {
+      "itunesId": 1035557188,
+      "name": "Kode QR",
+      "storefront": "us",
+      "version": "2.0.1",
+      "releaseDate": "2026-12-11T17:47:13Z",
+      "evidenceType": "app_store_release_notes_mention",
+      "evidenceExcerpt": "Support for iPhone Duo",
+      "appStoreUrl": "https://apps.apple.com/us/app/kode-qr/id1035557188?uo=4",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c2/5d/a9/c25da9c8-2662-72c8-286d-8c652fe7493b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "developer": "Marco Tini",
+      "storeCategory": {
+        "source": "apple_lookup",
+        "storefront": "us",
+        "primaryGenreId": 6024,
+        "primaryGenreName": "购物",
+        "genreIds": [
+          6024,
+          6002
+        ],
+        "genres": [
+          "购物",
+          "工具"
+        ],
+        "appType": "software"
+      },
+      "storeEvidence": {
+        "us": {
+          "itunesId": 1035557188,
+          "name": "Kode QR",
+          "storefront": "us",
+          "version": "2.0.1",
+          "releaseDate": "2026-12-11T17:47:13Z",
+          "evidenceType": "app_store_release_notes_mention",
+          "evidenceExcerpt": "Support for iPhone Duo",
+          "appStoreUrl": "https://apps.apple.com/us/app/kode-qr/id1035557188?uo=4",
+          "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c2/5d/a9/c25da9c8-2662-72c8-286d-8c652fe7493b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+          "developer": "Marco Tini",
+          "firstSeen": "2026-12-17T13:36:41+00:00",
+          "lastSeen": "2026-12-17T13:36:41+00:00",
+          "reviewStatus": "pending",
+          "storeCategory": {
+            "source": "apple_lookup",
+            "storefront": "us",
+            "primaryGenreId": 6024,
+            "primaryGenreName": "购物",
+            "genreIds": [
+              6024,
+              6002
+            ],
+            "genres": [
+              "购物",
+              "工具"
+            ],
+            "appType": "software"
+          }
+        }
+      },
+      "firstSeen": "2026-12-17T13:36:41+00:00",
+      "lastSeen": "2026-12-17T13:36:41+00:00",
+      "reviewStatus": "pending"
     },
     {
       "itunesId": 1033342465,
@@ -73722,8 +74320,8 @@
           "appStoreUrl": "https://apps.apple.com/us/app/playbacker-for-iphone/id1023664570?uo=4",
           "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/59/b1/1c/59b11c97-bf7c-0606-5163-61cd2112fc28/PBI_AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
           "developer": "INTEGRAL SOUND DESIGN",
-          "firstSeen": "2026-11-28T04:06:11+00:00",
-          "lastSeen": "2026-11-28T04:06:11+00:00",
+          "firstSeen": "2026-12-17T13:36:41+00:00",
+          "lastSeen": "2026-12-17T13:36:41+00:00",
           "reviewStatus": "pending",
           "storeCategory": {
             "source": "apple_lookup",
@@ -73769,7 +74367,7 @@
         }
       },
       "firstSeen": "2026-11-04T18:10:59+00:00",
-      "lastSeen": "2026-12-06T01:48:57+00:00",
+      "lastSeen": "2026-12-17T13:36:41+00:00",
       "reviewStatus": "pending"
     },
     {
@@ -73784,7 +74382,7 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4a/76/0b/4a760b70-fc06-fd57-dc77-f7de2b6f9110/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
       "developer": "SuperDG Inc.",
       "firstSeen": "2026-10-26T13:18:42+00:00",
-      "lastSeen": "2026-12-06T01:48:57+00:00",
+      "lastSeen": "2026-12-17T13:36:41+00:00",
       "reviewStatus": "pending",
       "storeCategory": {
         "source": "apple_lookup",
@@ -73843,8 +74441,8 @@
           "appStoreUrl": "https://apps.apple.com/us/app/minibudget-pro/id1023219926?uo=4",
           "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4a/76/0b/4a760b70-fc06-fd57-dc77-f7de2b6f9110/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
           "developer": "SuperDG Inc.",
-          "firstSeen": "2026-11-28T04:06:11+00:00",
-          "lastSeen": "2026-11-28T04:06:11+00:00",
+          "firstSeen": "2026-12-17T13:36:41+00:00",
+          "lastSeen": "2026-12-17T13:36:41+00:00",
           "reviewStatus": "pending",
           "storeCategory": {
             "source": "apple_lookup",
@@ -74111,6 +74709,68 @@
       }
     },
     {
+      "itunesId": 1009747025,
+      "name": "zFuse - Video Player",
+      "storefront": "us",
+      "version": "1.12.134",
+      "releaseDate": "2026-12-10T03:42:21Z",
+      "evidenceType": "app_store_release_notes_mention",
+      "evidenceExcerpt": "1. Added support for iOS 27 and iPhone Duo, with improved switching between the inner and outer displays, landscape playback, and split-screen layouts. 2. Improved search, refresh, and sorting in Emby and Jellyfin libraries. Fixed an issue where favorite episodes could appear out of order across seasons. 3. Fix…",
+      "appStoreUrl": "https://apps.apple.com/us/app/zfuse-video-player/id1009747025?uo=4",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0a/00/9a/0a009ae8-10b3-7f74-5ecb-dee673000a8b/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+      "developer": "s-joys Co., Ltd.",
+      "storeCategory": {
+        "source": "apple_lookup",
+        "storefront": "us",
+        "primaryGenreId": 6016,
+        "primaryGenreName": "娱乐",
+        "genreIds": [
+          6016,
+          6002
+        ],
+        "genres": [
+          "娱乐",
+          "工具"
+        ],
+        "appType": "software"
+      },
+      "storeEvidence": {
+        "us": {
+          "itunesId": 1009747025,
+          "name": "zFuse - Video Player",
+          "storefront": "us",
+          "version": "1.12.134",
+          "releaseDate": "2026-12-10T03:42:21Z",
+          "evidenceType": "app_store_release_notes_mention",
+          "evidenceExcerpt": "1. Added support for iOS 27 and iPhone Duo, with improved switching between the inner and outer displays, landscape playback, and split-screen layouts. 2. Improved search, refresh, and sorting in Emby and Jellyfin libraries. Fixed an issue where favorite episodes could appear out of order across seasons. 3. Fix…",
+          "appStoreUrl": "https://apps.apple.com/us/app/zfuse-video-player/id1009747025?uo=4",
+          "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0a/00/9a/0a009ae8-10b3-7f74-5ecb-dee673000a8b/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+          "developer": "s-joys Co., Ltd.",
+          "firstSeen": "2026-12-17T13:36:41+00:00",
+          "lastSeen": "2026-12-17T13:36:41+00:00",
+          "reviewStatus": "pending",
+          "storeCategory": {
+            "source": "apple_lookup",
+            "storefront": "us",
+            "primaryGenreId": 6016,
+            "primaryGenreName": "娱乐",
+            "genreIds": [
+              6016,
+              6002
+            ],
+            "genres": [
+              "娱乐",
+              "工具"
+            ],
+            "appType": "software"
+          }
+        }
+      },
+      "firstSeen": "2026-12-17T13:36:41+00:00",
+      "lastSeen": "2026-12-17T13:36:41+00:00",
+      "reviewStatus": "pending"
+    },
+    {
       "itunesId": 1005575164,
       "name": "RUMlogNG2Go",
       "storefront": "cn",
@@ -74148,8 +74808,8 @@
           "appStoreUrl": "https://apps.apple.com/us/app/rumlogng2go/id1005575164?uo=4",
           "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0c/5e/23/0c5e2358-6f53-63b5-8ac7-c3ceb9165c05/RL2Go_Icon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
           "developer": "Thomas Lindner, DL2RUM",
-          "firstSeen": "2026-11-28T04:06:11+00:00",
-          "lastSeen": "2026-11-28T04:06:11+00:00",
+          "firstSeen": "2026-12-17T13:36:41+00:00",
+          "lastSeen": "2026-12-17T13:36:41+00:00",
           "reviewStatus": "pending",
           "storeCategory": {
             "source": "apple_lookup",
@@ -74199,7 +74859,7 @@
         }
       },
       "firstSeen": "2026-11-28T04:06:11+00:00",
-      "lastSeen": "2026-12-06T01:48:57+00:00",
+      "lastSeen": "2026-12-17T13:36:41+00:00",
       "reviewStatus": "pending"
     },
     {
@@ -74270,8 +74930,8 @@
           "appStoreUrl": "https://apps.apple.com/us/app/pun-of-the-day/id1004681474?uo=4",
           "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cf/3d/95/cf3d95db-7234-5017-1b1e-b172aec4355b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
           "developer": "Marco Tini",
-          "firstSeen": "2026-11-28T04:06:11+00:00",
-          "lastSeen": "2026-11-28T04:06:11+00:00",
+          "firstSeen": "2026-12-17T13:36:41+00:00",
+          "lastSeen": "2026-12-17T13:36:41+00:00",
           "reviewStatus": "pending",
           "storeCategory": {
             "source": "apple_lookup",
@@ -74291,7 +74951,7 @@
         }
       },
       "firstSeen": "2026-11-26T11:08:32+00:00",
-      "lastSeen": "2026-12-06T01:48:57+00:00",
+      "lastSeen": "2026-12-17T13:36:41+00:00",
       "reviewStatus": "pending"
     },
     {
@@ -74306,7 +74966,7 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1e/ce/9f/1ece9ffc-74f0-6822-2feb-2d8a00ac7028/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
       "developer": "Komorebi Inc.",
       "firstSeen": "2026-11-02T06:31:42+00:00",
-      "lastSeen": "2026-12-06T01:48:57+00:00",
+      "lastSeen": "2026-12-17T13:36:41+00:00",
       "reviewStatus": "pending",
       "storeCategory": {
         "source": "apple_lookup",
@@ -74365,8 +75025,8 @@
           "appStoreUrl": "https://apps.apple.com/us/app/notepad-simple-notes-memo/id1004291915?uo=4",
           "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1e/ce/9f/1ece9ffc-74f0-6822-2feb-2d8a00ac7028/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
           "developer": "Komorebi Inc.",
-          "firstSeen": "2026-11-28T04:06:11+00:00",
-          "lastSeen": "2026-11-28T04:06:11+00:00",
+          "firstSeen": "2026-12-17T13:36:41+00:00",
+          "lastSeen": "2026-12-17T13:36:41+00:00",
           "reviewStatus": "pending",
           "storeCategory": {
             "source": "apple_lookup",
@@ -74398,7 +75058,7 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c1/02/95/c10295da-8dba-6fdf-f8c4-404016202670/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
       "developer": "iDaily Corp.",
       "firstSeen": "2026-10-26T13:18:42+00:00",
-      "lastSeen": "2026-12-06T01:48:57+00:00",
+      "lastSeen": "2026-12-17T13:36:41+00:00",
       "reviewStatus": "pending",
       "storeCategory": {
         "source": "apple_lookup",
@@ -74457,8 +75117,8 @@
           "appStoreUrl": "https://apps.apple.com/us/app/myweather-15-day-forecast/id1003715695?uo=4",
           "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c1/02/95/c10295da-8dba-6fdf-f8c4-404016202670/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
           "developer": "iDaily Corp.",
-          "firstSeen": "2026-11-28T04:06:11+00:00",
-          "lastSeen": "2026-11-28T04:06:11+00:00",
+          "firstSeen": "2026-12-17T13:36:41+00:00",
+          "lastSeen": "2026-12-17T13:36:41+00:00",
           "reviewStatus": "pending",
           "storeCategory": {
             "source": "apple_lookup",
@@ -74578,8 +75238,8 @@
           "appStoreUrl": "https://apps.apple.com/us/app/skipcast-podcast-player/id998629863?uo=4",
           "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c2/50/01/c25001d5-5a4d-08a1-d052-da9d38f4bb0a/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
           "developer": "Matthew Grdinic",
-          "firstSeen": "2026-12-17T06:23:38+00:00",
-          "lastSeen": "2026-12-17T06:23:38+00:00",
+          "firstSeen": "2026-12-17T13:36:41+00:00",
+          "lastSeen": "2026-12-17T13:36:41+00:00",
           "reviewStatus": "pending",
           "storeCategory": {
             "source": "apple_lookup",
@@ -74629,7 +75289,7 @@
         }
       },
       "firstSeen": "2026-11-04T18:10:59+00:00",
-      "lastSeen": "2026-12-17T06:23:38+00:00",
+      "lastSeen": "2026-12-17T13:36:41+00:00",
       "reviewStatus": "pending"
     },
     {
@@ -76876,7 +77536,7 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/da/2d/f2/da2df269-d100-27ef-8ebf-5657524bc02c/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
       "developer": "Tencent Technology (Shenzhen) Company Limited",
       "firstSeen": "2026-10-26T13:00:00+00:00",
-      "lastSeen": "2026-12-17T06:22:21+00:00",
+      "lastSeen": "2026-12-17T13:35:01+00:00",
       "reviewStatus": "pending",
       "storeCategory": {
         "source": "apple_lookup",
@@ -76905,8 +77565,8 @@
           "appStoreUrl": "https://apps.apple.com/cn/app/id952059546",
           "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/da/2d/f2/da2df269-d100-27ef-8ebf-5657524bc02c/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
           "developer": "Tencent Technology (Shenzhen) Company Limited",
-          "firstSeen": "2026-12-17T06:22:21+00:00",
-          "lastSeen": "2026-12-17T06:22:21+00:00",
+          "firstSeen": "2026-12-17T13:35:01+00:00",
+          "lastSeen": "2026-12-17T13:35:01+00:00",
           "reviewStatus": "pending",
           "storeCategory": {
             "source": "apple_lookup",
@@ -84193,11 +84853,11 @@
       "name": "LibriVox Audiobooks",
       "storefront": "us",
       "version": "10.4.0",
-      "releaseDate": "2026-10-27T19:50:27Z",
-      "evidenceType": "app_store_release_notes_mention",
+      "releaseDate": "2026-10-27",
+      "evidenceType": "app_store_page_release_notes",
       "evidenceExcerpt": "- Improved layouts and navigation on iPhone Duo. - The current chapter is now highlighted in book details. - Updated the sleep timer and improved playback controls. - Fixed an issue that could interrupt writing a review when the layout changed.",
-      "appStoreUrl": "https://apps.apple.com/us/app/librivox-audiobooks/id596159212?uo=4",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ed/71/2b/ed712b4f-d4c2-1a4d-e6b9-063ac7658cc4/Icon-Free-0-0-1x_U007emarketing-0-11-0-0-85-220.png/512x512bb.jpg",
+      "appStoreUrl": "https://apps.apple.com/us/app/id596159212",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/46/1d/ef/461def38-9ca4-e455-47ac-a079ec2a2567/Icon-Free-0-0-1x_U007emarketing-0-11-0-0-85-220.png/512x512bb.jpg",
       "developer": "BookDesign LLC",
       "storeCategory": {
         "source": "apple_lookup",
@@ -84220,14 +84880,14 @@
           "name": "LibriVox Audiobooks",
           "storefront": "us",
           "version": "10.4.0",
-          "releaseDate": "2026-10-27T19:50:27Z",
-          "evidenceType": "app_store_release_notes_mention",
+          "releaseDate": "2026-10-27",
+          "evidenceType": "app_store_page_release_notes",
           "evidenceExcerpt": "- Improved layouts and navigation on iPhone Duo. - The current chapter is now highlighted in book details. - Updated the sleep timer and improved playback controls. - Fixed an issue that could interrupt writing a review when the layout changed.",
-          "appStoreUrl": "https://apps.apple.com/us/app/librivox-audiobooks/id596159212?uo=4",
-          "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ed/71/2b/ed712b4f-d4c2-1a4d-e6b9-063ac7658cc4/Icon-Free-0-0-1x_U007emarketing-0-11-0-0-85-220.png/512x512bb.jpg",
+          "appStoreUrl": "https://apps.apple.com/us/app/id596159212",
+          "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/46/1d/ef/461def38-9ca4-e455-47ac-a079ec2a2567/Icon-Free-0-0-1x_U007emarketing-0-11-0-0-85-220.png/512x512bb.jpg",
           "developer": "BookDesign LLC",
-          "firstSeen": "2026-11-27T03:03:28+00:00",
-          "lastSeen": "2026-11-27T03:03:28+00:00",
+          "firstSeen": "2026-12-17T13:36:41+00:00",
+          "lastSeen": "2026-12-17T13:36:41+00:00",
           "reviewStatus": "pending",
           "storeCategory": {
             "source": "apple_lookup",
@@ -84247,7 +84907,7 @@
         }
       },
       "firstSeen": "2026-11-04T01:34:28+00:00",
-      "lastSeen": "2026-11-27T03:03:28+00:00",
+      "lastSeen": "2026-12-17T13:36:41+00:00",
       "reviewStatus": "pending"
     },
     {
@@ -84255,11 +84915,11 @@
       "name": "ParkWhiz - #1 Parking App",
       "storefront": "us",
       "version": "11.6.0",
-      "releaseDate": "2026-10-22T19:33:20Z",
-      "evidenceType": "app_store_release_notes_mention",
+      "releaseDate": "2026-10-22",
+      "evidenceType": "app_store_page_release_notes",
       "evidenceExcerpt": "• Optimized for iPhone Duo: ParkWhiz now seamlessly adapts to both the inner and outer displays. • Bug fixes and performance improvements.",
-      "appStoreUrl": "https://apps.apple.com/us/app/parkwhiz-1-parking-app/id595743376?uo=4",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/03/3f/3c/033f3c10-dae9-8275-9f3d-e6b43e73b417/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg",
+      "appStoreUrl": "https://apps.apple.com/us/app/id595743376",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9c/66/ea/9c66eab3-1e5e-78a3-a29e-2aba2e930437/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg",
       "developer": "ParkWhiz, Inc.",
       "storeCategory": {
         "source": "apple_lookup",
@@ -84282,14 +84942,14 @@
           "name": "ParkWhiz - #1 Parking App",
           "storefront": "us",
           "version": "11.6.0",
-          "releaseDate": "2026-10-22T19:33:20Z",
-          "evidenceType": "app_store_release_notes_mention",
+          "releaseDate": "2026-10-22",
+          "evidenceType": "app_store_page_release_notes",
           "evidenceExcerpt": "• Optimized for iPhone Duo: ParkWhiz now seamlessly adapts to both the inner and outer displays. • Bug fixes and performance improvements.",
-          "appStoreUrl": "https://apps.apple.com/us/app/parkwhiz-1-parking-app/id595743376?uo=4",
-          "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/03/3f/3c/033f3c10-dae9-8275-9f3d-e6b43e73b417/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg",
+          "appStoreUrl": "https://apps.apple.com/us/app/id595743376",
+          "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9c/66/ea/9c66eab3-1e5e-78a3-a29e-2aba2e930437/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg",
           "developer": "ParkWhiz, Inc.",
-          "firstSeen": "2026-11-09T06:59:27+00:00",
-          "lastSeen": "2026-11-09T06:59:27+00:00",
+          "firstSeen": "2026-12-17T13:36:41+00:00",
+          "lastSeen": "2026-12-17T13:36:41+00:00",
           "reviewStatus": "pending",
           "storeCategory": {
             "source": "apple_lookup",
@@ -84309,7 +84969,7 @@
         }
       },
       "firstSeen": "2026-11-03T21:14:55+00:00",
-      "lastSeen": "2026-11-09T06:59:27+00:00",
+      "lastSeen": "2026-12-17T13:36:41+00:00",
       "reviewStatus": "pending"
     },
     {
@@ -88718,7 +89378,7 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7f/49/39/7f493963-7006-7bb4-872d-b63e73720a97/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
       "developer": "Beijing Zhidemai Technology Co., Ltd.",
       "firstSeen": "2026-10-28T05:55:29+00:00",
-      "lastSeen": "2026-12-17T06:22:21+00:00",
+      "lastSeen": "2026-12-17T13:35:01+00:00",
       "reviewStatus": "pending",
       "storeCategory": {
         "source": "apple_lookup",
@@ -88747,8 +89407,8 @@
           "appStoreUrl": "https://apps.apple.com/cn/app/id518213356",
           "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7f/49/39/7f493963-7006-7bb4-872d-b63e73720a97/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
           "developer": "Beijing Zhidemai Technology Co., Ltd.",
-          "firstSeen": "2026-12-17T06:22:21+00:00",
-          "lastSeen": "2026-12-17T06:22:21+00:00",
+          "firstSeen": "2026-12-17T13:35:01+00:00",
+          "lastSeen": "2026-12-17T13:35:01+00:00",
           "reviewStatus": "pending",
           "storeCategory": {
             "source": "apple_lookup",
@@ -93156,7 +93816,7 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/84/61/ae/8461ae35-290b-3ff4-74f3-c017a1330d61/AppIcon-1-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
       "developer": "Tencent Technology (Shenzhen) Company Limited",
       "firstSeen": "2026-10-26T04:27:45+00:00",
-      "lastSeen": "2026-12-17T06:22:21+00:00",
+      "lastSeen": "2026-12-17T13:35:01+00:00",
       "reviewStatus": "pending",
       "storeCategory": {
         "source": "apple_lookup",
@@ -93185,8 +93845,8 @@
           "appStoreUrl": "https://apps.apple.com/cn/app/id444934666",
           "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/84/61/ae/8461ae35-290b-3ff4-74f3-c017a1330d61/AppIcon-1-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
           "developer": "Tencent Technology (Shenzhen) Company Limited",
-          "firstSeen": "2026-12-17T06:22:21+00:00",
-          "lastSeen": "2026-12-17T06:22:21+00:00",
+          "firstSeen": "2026-12-17T13:35:01+00:00",
+          "lastSeen": "2026-12-17T13:35:01+00:00",
           "reviewStatus": "pending",
           "storeCategory": {
             "source": "apple_lookup",
@@ -103655,8 +104315,8 @@
           "appStoreUrl": "https://apps.apple.com/cn/app/trafficcamnz/id299032226?uo=4",
           "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/02/9b/5b/029b5b16-aa12-e067-fca1-6c01fbd7ebf4/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
           "developer": "David Wilson",
-          "firstSeen": "2026-12-04T19:19:10+00:00",
-          "lastSeen": "2026-12-04T19:19:10+00:00",
+          "firstSeen": "2026-12-17T13:32:07+00:00",
+          "lastSeen": "2026-12-17T13:32:07+00:00",
           "reviewStatus": "pending",
           "storeCategory": {
             "source": "apple_lookup",
@@ -103706,7 +104366,7 @@
         }
       },
       "firstSeen": "2026-11-03T17:27:54+00:00",
-      "lastSeen": "2026-12-11T10:31:31+00:00",
+      "lastSeen": "2026-12-17T13:32:07+00:00",
       "reviewStatus": "pending"
     },
     {
@@ -103839,8 +104499,8 @@
           "appStoreUrl": "https://apps.apple.com/cn/app/rta/id298839433?uo=4",
           "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/28/e0/20/28e020ee-296a-9a11-3977-0bc91bbbb5bc/RTA_AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/512x512bb.jpg",
           "developer": "Andrew Smith",
-          "firstSeen": "2026-12-04T19:19:10+00:00",
-          "lastSeen": "2026-12-04T19:19:10+00:00",
+          "firstSeen": "2026-12-17T13:32:07+00:00",
+          "lastSeen": "2026-12-17T13:32:07+00:00",
           "reviewStatus": "pending",
           "storeCategory": {
             "source": "apple_lookup",
@@ -103890,7 +104550,7 @@
         }
       },
       "firstSeen": "2026-11-07T16:55:36+00:00",
-      "lastSeen": "2026-12-11T10:31:31+00:00",
+      "lastSeen": "2026-12-17T13:32:07+00:00",
       "reviewStatus": "pending"
     },
     {
@@ -104283,7 +104943,7 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/79/23/4d/79234d88-51fe-8a40-f772-cfd23370356b/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
       "developer": "TripView Pty Ltd",
       "firstSeen": "2026-10-26T12:57:29+00:00",
-      "lastSeen": "2026-12-11T10:31:31+00:00",
+      "lastSeen": "2026-12-17T13:32:07+00:00",
       "reviewStatus": "pending",
       "storeCategory": {
         "source": "apple_lookup",
@@ -104312,8 +104972,8 @@
           "appStoreUrl": "https://apps.apple.com/cn/app/tripview/id294730339?uo=4",
           "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/79/23/4d/79234d88-51fe-8a40-f772-cfd23370356b/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
           "developer": "TripView Pty Ltd",
-          "firstSeen": "2026-12-04T19:19:10+00:00",
-          "lastSeen": "2026-12-04T19:19:10+00:00",
+          "firstSeen": "2026-12-17T13:32:07+00:00",
+          "lastSeen": "2026-12-17T13:32:07+00:00",
           "reviewStatus": "pending",
           "storeCategory": {
             "source": "apple_lookup",
@@ -104555,8 +105215,8 @@
           "appStoreUrl": "https://apps.apple.com/cn/app/spl/id293573990?uo=4",
           "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1a/69/b3/1a69b3ff-765f-38d4-9a00-9ec1c1884e2a/SPL-Pro-AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/512x512bb.jpg",
           "developer": "Andrew Smith",
-          "firstSeen": "2026-12-04T19:19:10+00:00",
-          "lastSeen": "2026-12-04T19:19:10+00:00",
+          "firstSeen": "2026-12-17T13:32:07+00:00",
+          "lastSeen": "2026-12-17T13:32:07+00:00",
           "reviewStatus": "pending",
           "storeCategory": {
             "source": "apple_lookup",
@@ -104606,7 +105266,7 @@
         }
       },
       "firstSeen": "2026-12-04T19:19:10+00:00",
-      "lastSeen": "2026-12-10T20:01:37+00:00",
+      "lastSeen": "2026-12-17T13:32:07+00:00",
       "reviewStatus": "pending"
     },
     {
@@ -104713,7 +105373,7 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6a/c6/06/6ac60699-b430-a6ae-7e8b-b8e443144ac2/SpeakerPopIcons-0-0-1x_U007emarketing-0-10-0-85-220.png/512x512bb.jpg",
       "developer": "Andrew Smith",
       "firstSeen": "2026-10-31T05:58:05+00:00",
-      "lastSeen": "2026-12-10T20:01:37+00:00",
+      "lastSeen": "2026-12-17T13:32:07+00:00",
       "reviewStatus": "pending",
       "storeCategory": {
         "source": "apple_lookup",
@@ -104742,8 +105402,8 @@
           "appStoreUrl": "https://apps.apple.com/cn/app/speaker-polarity/id293263027?uo=4",
           "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6a/c6/06/6ac60699-b430-a6ae-7e8b-b8e443144ac2/SpeakerPopIcons-0-0-1x_U007emarketing-0-10-0-85-220.png/512x512bb.jpg",
           "developer": "Andrew Smith",
-          "firstSeen": "2026-12-04T19:19:10+00:00",
-          "lastSeen": "2026-12-04T19:19:10+00:00",
+          "firstSeen": "2026-12-17T13:32:07+00:00",
+          "lastSeen": "2026-12-17T13:32:07+00:00",
           "reviewStatus": "pending",
           "storeCategory": {
             "source": "apple_lookup",
@@ -104861,8 +105521,8 @@
           "appStoreUrl": "https://apps.apple.com/cn/app/wikipanion-plus/id290613987?uo=4",
           "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2e/bc/d8/2ebcd8c3-a78d-1ea7-2da9-cad0c47cdccb/AppIconPlus-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
           "developer": "Robert Chin",
-          "firstSeen": "2026-12-04T19:19:10+00:00",
-          "lastSeen": "2026-12-04T19:19:10+00:00",
+          "firstSeen": "2026-12-17T13:32:07+00:00",
+          "lastSeen": "2026-12-17T13:32:07+00:00",
           "reviewStatus": "pending",
           "storeCategory": {
             "source": "apple_lookup",
@@ -104882,7 +105542,7 @@
         }
       },
       "firstSeen": "2026-11-08T07:35:35+00:00",
-      "lastSeen": "2026-12-10T20:01:37+00:00",
+      "lastSeen": "2026-12-17T13:32:07+00:00",
       "reviewStatus": "pending"
     },
     {
@@ -104897,7 +105557,7 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/98/b6/08/98b60833-46a3-88de-016d-3fccdd074eb6/IconPro-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg",
       "developer": "Imesart S.a.r.l.",
       "firstSeen": "2026-10-26T12:57:29+00:00",
-      "lastSeen": "2026-12-10T20:01:37+00:00",
+      "lastSeen": "2026-12-17T13:32:07+00:00",
       "reviewStatus": "pending",
       "storeCategory": {
         "source": "apple_lookup",
@@ -104926,8 +105586,8 @@
           "appStoreUrl": "https://apps.apple.com/cn/app/audio-memos-pro/id290160980?uo=4",
           "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/98/b6/08/98b60833-46a3-88de-016d-3fccdd074eb6/IconPro-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg",
           "developer": "Imesart S.a.r.l.",
-          "firstSeen": "2026-12-04T19:19:10+00:00",
-          "lastSeen": "2026-12-04T19:19:10+00:00",
+          "firstSeen": "2026-12-17T13:32:07+00:00",
+          "lastSeen": "2026-12-17T13:32:07+00:00",
           "reviewStatus": "pending",
           "storeCategory": {
             "source": "apple_lookup",
@@ -105107,8 +105767,8 @@
           "appStoreUrl": "https://apps.apple.com/cn/app/banner/id289468215?uo=4",
           "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f3/9c/5b/f39c5ba5-3174-3dff-b488-34dfa704781e/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
           "developer": "Masayuki Akamatsu",
-          "firstSeen": "2026-12-04T19:19:10+00:00",
-          "lastSeen": "2026-12-04T19:19:10+00:00",
+          "firstSeen": "2026-12-17T13:32:07+00:00",
+          "lastSeen": "2026-12-17T13:32:07+00:00",
           "reviewStatus": "pending",
           "storeCategory": {
             "source": "apple_lookup",
@@ -105128,7 +105788,7 @@
         }
       },
       "firstSeen": "2026-11-08T07:35:35+00:00",
-      "lastSeen": "2026-12-10T20:01:37+00:00",
+      "lastSeen": "2026-12-17T13:32:07+00:00",
       "reviewStatus": "pending"
     },
     {
@@ -105487,7 +106147,7 @@
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9d/7d/ce/9d7dce53-c77d-f792-932a-6ead88e98fa0/iXProNew-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
       "developer": "FYI Mobileware, Inc.",
       "firstSeen": "2026-10-27T23:51:02+00:00",
-      "lastSeen": "2026-12-10T20:01:37+00:00",
+      "lastSeen": "2026-12-17T13:32:07+00:00",
       "reviewStatus": "pending",
       "storeCategory": {
         "source": "apple_lookup",
@@ -105516,8 +106176,8 @@
           "appStoreUrl": "https://apps.apple.com/cn/app/ixpenseit-pro-%E7%AE%A1%E7%90%86%E8%B4%A2%E5%8A%A1/id284947174?uo=4",
           "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9d/7d/ce/9d7dce53-c77d-f792-932a-6ead88e98fa0/iXProNew-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
           "developer": "FYI Mobileware, Inc.",
-          "firstSeen": "2026-12-04T19:19:10+00:00",
-          "lastSeen": "2026-12-04T19:19:10+00:00",
+          "firstSeen": "2026-12-17T13:32:07+00:00",
+          "lastSeen": "2026-12-17T13:32:07+00:00",
           "reviewStatus": "pending",
           "storeCategory": {
             "source": "apple_lookup",
@@ -105635,8 +106295,8 @@
           "appStoreUrl": "https://apps.apple.com/cn/app/pcalc/id284666222?uo=4",
           "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ba/d0/3a/bad03ad3-bd45-1952-e745-f327b0dfe30d/RoyalBlue-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg",
           "developer": "TLA Systems Ltd.",
-          "firstSeen": "2026-12-04T19:19:10+00:00",
-          "lastSeen": "2026-12-04T19:19:10+00:00",
+          "firstSeen": "2026-12-17T13:32:07+00:00",
+          "lastSeen": "2026-12-17T13:32:07+00:00",
           "reviewStatus": "pending",
           "storeCategory": {
             "source": "apple_lookup",
@@ -105656,7 +106316,7 @@
         }
       },
       "firstSeen": "2026-11-08T07:35:35+00:00",
-      "lastSeen": "2026-12-10T20:01:37+00:00",
+      "lastSeen": "2026-12-17T13:32:07+00:00",
       "reviewStatus": "pending"
     },
     {
@@ -105727,8 +106387,8 @@
           "appStoreUrl": "https://apps.apple.com/cn/app/outliner/id284455726?uo=4",
           "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1f/cd/bf/1fcdbfa5-9472-da5c-2238-81027f52a86a/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
           "developer": "CarbonFin",
-          "firstSeen": "2026-12-04T19:19:10+00:00",
-          "lastSeen": "2026-12-04T19:19:10+00:00",
+          "firstSeen": "2026-12-17T13:32:07+00:00",
+          "lastSeen": "2026-12-17T13:32:07+00:00",
           "reviewStatus": "pending",
           "storeCategory": {
             "source": "apple_lookup",
@@ -105748,7 +106408,7 @@
         }
       },
       "firstSeen": "2026-11-15T17:56:37+00:00",
-      "lastSeen": "2026-12-10T20:01:37+00:00",
+      "lastSeen": "2026-12-17T13:32:07+00:00",
       "reviewStatus": "pending"
     },
     {
@@ -105819,8 +106479,8 @@
           "appStoreUrl": "https://apps.apple.com/cn/app/bigtipper/id284447372?uo=4",
           "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b3/cd/a7/b3cda724-008d-3ac0-090b-4cf477c247e4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
           "developer": "PureBlend Software",
-          "firstSeen": "2026-12-04T19:19:10+00:00",
-          "lastSeen": "2026-12-04T19:19:10+00:00",
+          "firstSeen": "2026-12-17T13:32:07+00:00",
+          "lastSeen": "2026-12-17T13:32:07+00:00",
           "reviewStatus": "pending",
           "storeCategory": {
             "source": "apple_lookup",
@@ -105840,7 +106500,7 @@
         }
       },
       "firstSeen": "2026-11-08T07:35:35+00:00",
-      "lastSeen": "2026-12-10T20:01:37+00:00",
+      "lastSeen": "2026-12-17T13:32:07+00:00",
       "reviewStatus": "pending"
     },
     {
@@ -105951,8 +106611,8 @@
           "appStoreUrl": "https://apps.apple.com/cn/app/better-ears-ear-trainer/id284444548?uo=4",
           "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5f/2a/20/5f2a2012-e553-3aad-caf9-0ce69730cc4f/AppIcon-0-0-1x_U007emarketing-0-0-0-8-0-0-85-220.jpeg/512x512bb.jpg",
           "developer": "MAMP GmbH",
-          "firstSeen": "2026-12-04T19:19:10+00:00",
-          "lastSeen": "2026-12-04T19:19:10+00:00",
+          "firstSeen": "2026-12-17T13:32:07+00:00",
+          "lastSeen": "2026-12-17T13:32:07+00:00",
           "reviewStatus": "pending",
           "storeCategory": {
             "source": "apple_lookup",
@@ -106002,7 +106662,7 @@
         }
       },
       "firstSeen": "2026-11-24T23:08:41+00:00",
-      "lastSeen": "2026-12-10T20:01:37+00:00",
+      "lastSeen": "2026-12-17T13:32:07+00:00",
       "reviewStatus": "pending"
     },
     {
@@ -106068,8 +106728,8 @@
       "reviewStatus": "pending"
     }
   ],
-  "lastChecked": "2026-12-17T06:19:26+00:00",
-  "genreCursorCN": 14,
+  "lastChecked": "2026-12-17T13:32:07+00:00",
+  "genreCursorCN": 22,
   "discoveryPoolCN": [
     282614216,
     284444548,
@@ -108089,6 +108749,7 @@
     849316734,
     851069926,
     852694885,
+    852918745,
     854549152,
     854618029,
     855008026,
@@ -108454,6 +109115,7 @@
     945662966,
     945956691,
     946105940,
+    946429340,
     946930094,
     947015823,
     947221959,
@@ -108677,6 +109339,7 @@
     985037806,
     985113895,
     985397592,
+    985497767,
     985500271,
     985880059,
     985902319,
@@ -109302,6 +109965,7 @@
     1091675654,
     1092031003,
     1092084634,
+    1092524890,
     1092841332,
     1092852969,
     1092934517,
@@ -109619,6 +110283,7 @@
     1145766431,
     1146080210,
     1146099285,
+    1146159015,
     1146238011,
     1146251777,
     1146258047,
@@ -109991,6 +110656,7 @@
     1222438829,
     1222465398,
     1222880998,
+    1223101406,
     1223389923,
     1223831642,
     1223845949,
@@ -110027,6 +110693,7 @@
     1228435660,
     1228488616,
     1228556144,
+    1228573105,
     1229021451,
     1229038193,
     1229082442,
@@ -110642,6 +111309,7 @@
     1374554550,
     1375240620,
     1375390276,
+    1375427560,
     1375474107,
     1375893671,
     1375968442,
@@ -113463,6 +114131,7 @@
     6443915665,
     6443916518,
     6443919232,
+    6443923265,
     6443943397,
     6443946717,
     6443949766,
@@ -114830,6 +115499,7 @@
     6737744826,
     6737763506,
     6737764898,
+    6737777028,
     6737782239,
     6737783441,
     6737794439,
@@ -115160,6 +115830,7 @@
     6742799747,
     6742807404,
     6742807885,
+    6742818909,
     6742846942,
     6742863470,
     6742866733,
@@ -115369,6 +116040,7 @@
     6745727270,
     6745743123,
     6745768019,
+    6745780151,
     6745781406,
     6745784273,
     6745809701,
@@ -115546,6 +116218,7 @@
     6748384856,
     6748413134,
     6748422764,
+    6748431043,
     6748433765,
     6748455249,
     6748461928,
@@ -117622,6 +118295,7 @@
     6775783795,
     6775791945,
     6775810689,
+    6775814045,
     6775827308,
     6775828725,
     6775828757,
@@ -117731,6 +118405,7 @@
     6778473754,
     6778536483,
     6778651461,
+    6778656381,
     6778660470,
     6778686912,
     6778716728,
@@ -119534,6 +120209,7 @@
     6824970183,
     6825000420,
     6825007486,
+    6825025491,
     6825030652,
     6825163135,
     6825168734,
@@ -119556,6 +120232,7 @@
     6825642155,
     6825659763,
     6825709556,
+    6825728473,
     6825755236,
     6825759367,
     6825782039,
@@ -119994,6 +120671,7 @@
     6836844582,
     6836920344,
     6837150325,
+    6837155094,
     6837179262,
     6837188908,
     6837245436,
@@ -120080,6 +120758,7 @@
     6841887378,
     6842233021,
     6842281198,
+    6842325494,
     6842328026,
     6842333339,
     6842364940,
@@ -120087,6 +120766,7 @@
     6842426667,
     6842454559,
     6842466630,
+    6842468433,
     6842530405,
     6842548275,
     6842731803,
@@ -120119,45 +120799,45 @@
     6845898616,
     6846376792
   ],
-  "lookupCursorCN": 13550,
+  "lookupCursorCN": 83,
   "coverageCN": {
-    "poolSize": 14047,
+    "poolSize": 14067,
     "lookupScheduled": 605,
     "priorityScheduled": 5,
-    "lookupReturned": 498,
+    "lookupReturned": 482,
     "categoryFeedsSucceeded": 28,
     "categoryFeedsAttempted": 28,
     "gameFeedsSucceeded": 12,
     "gameFeedsAttempted": 12,
     "gameGenreIds": [
-      7014,
-      7015,
-      7016,
-      7017,
-      7018,
-      7019
+      7001,
+      7002,
+      7003,
+      7004,
+      7005,
+      7006
     ],
     "genreIds": [
-      6006,
-      6007,
-      6008,
-      6009,
-      6010,
-      6011,
-      6012,
-      6013
+      6014,
+      6015,
+      6016,
+      6017,
+      6018,
+      6020,
+      6021,
+      6022
     ],
-    "time": "2026-12-17T06:19:26+00:00"
+    "time": "2026-12-17T13:32:07+00:00"
   },
-  "pageCursor": 9000,
+  "pageCursor": 9060,
   "lastPageCheck": {
     "attempted": 65,
-    "parsed": 61,
-    "time": "2026-12-17T06:22:21+00:00"
+    "parsed": 59,
+    "time": "2026-12-17T13:35:01+00:00"
   },
-  "gameGenreCursorCN": 0,
-  "genreCursorUS": 10,
-  "gameGenreCursorUS": 6,
+  "gameGenreCursorCN": 6,
+  "genreCursorUS": 18,
+  "gameGenreCursorUS": 12,
   "discoveryPoolUS": [
     281736535,
     281747159,
@@ -120498,6 +121178,7 @@
     307688598,
     307727765,
     307751675,
+    307751682,
     307758884,
     307787267,
     307840670,
@@ -120613,6 +121294,7 @@
     316227296,
     316491616,
     316520188,
+    316770635,
     316793974,
     316800034,
     316914912,
@@ -120763,6 +121445,7 @@
     329233299,
     329466722,
     329470520,
+    329506639,
     329541503,
     329670577,
     329684423,
@@ -121072,6 +121755,7 @@
     356003748,
     356018926,
     356023612,
+    356076234,
     356143077,
     356175855,
     356339910,
@@ -121325,6 +122009,7 @@
     377289826,
     377453562,
     377617412,
+    377664932,
     377664937,
     377672876,
     377704407,
@@ -122289,6 +122974,7 @@
     462638897,
     463187374,
     463197450,
+    463239328,
     463295925,
     463371412,
     463462029,
@@ -122641,6 +123327,7 @@
     492598036,
     492598199,
     492680525,
+    493065790,
     493094117,
     493145008,
     493157418,
@@ -123300,6 +123987,7 @@
     564874986,
     565111904,
     565239081,
+    565847915,
     565951606,
     566535238,
     566663211,
@@ -123387,6 +124075,7 @@
     574001818,
     574231795,
     574292030,
+    574296464,
     574326564,
     574399713,
     574412710,
@@ -123518,6 +124207,7 @@
     585933440,
     586009292,
     586015472,
+    586117047,
     586149216,
     586166344,
     586280100,
@@ -123942,6 +124632,7 @@
     660070298,
     660072020,
     660074365,
+    660500293,
     660600531,
     660648307,
     660687537,
@@ -123980,6 +124671,7 @@
     668237473,
     668353355,
     668551961,
+    668576857,
     669494869,
     669627256,
     670156890,
@@ -124521,6 +125213,7 @@
     811684463,
     813422884,
     813543116,
+    814456780,
     814510192,
     814517475,
     814585727,
@@ -125260,6 +125953,7 @@
     944803208,
     944808246,
     945077360,
+    945199694,
     945320815,
     945322477,
     945335809,
@@ -125947,6 +126641,7 @@
     1038574481,
     1038653883,
     1038892737,
+    1038950650,
     1039012558,
     1039141908,
     1039219870,
@@ -126154,11 +126849,13 @@
     1064517589,
     1064677082,
     1064769019,
+    1064777208,
     1065127755,
     1065289089,
     1065311870,
     1065440354,
     1065459771,
+    1065556469,
     1065623382,
     1065779915,
     1065810256,
@@ -127276,6 +127973,7 @@
     1211118856,
     1211141702,
     1211287819,
+    1211901675,
     1212012250,
     1212118228,
     1212160970,
@@ -127408,6 +128106,7 @@
     1229016807,
     1229021451,
     1229097149,
+    1229103522,
     1229284126,
     1229373235,
     1229437714,
@@ -127601,6 +128300,7 @@
     1257590915,
     1258019002,
     1258315950,
+    1258385026,
     1258654743,
     1258708743,
     1259840654,
@@ -127620,6 +128320,7 @@
     1261193709,
     1261342378,
     1261458837,
+    1261483635,
     1261614771,
     1261834568,
     1261910446,
@@ -128601,6 +129302,7 @@
     1435807944,
     1435821249,
     1435947003,
+    1436058278,
     1436132672,
     1436157375,
     1436192460,
@@ -129881,6 +130583,7 @@
     1505713460,
     1505731669,
     1505763182,
+    1505852514,
     1506041444,
     1506042235,
     1506229470,
@@ -130038,6 +130741,7 @@
     1515533482,
     1515541044,
     1515796612,
+    1515949178,
     1515991485,
     1516174326,
     1516184400,
@@ -130320,6 +131024,7 @@
     1532669250,
     1532682161,
     1532827079,
+    1532828502,
     1532870147,
     1532990651,
     1533047121,
@@ -130785,6 +131490,7 @@
     1559479889,
     1559557734,
     1559609596,
+    1559677438,
     1559679893,
     1559869073,
     1560068929,
@@ -131339,6 +132045,7 @@
     1599121822,
     1599230728,
     1599324535,
+    1599497175,
     1599548877,
     1599577278,
     1599604990,
@@ -131511,6 +132218,7 @@
     1611142340,
     1611191823,
     1611554653,
+    1611657403,
     1611746856,
     1611934609,
     1611955391,
@@ -132578,6 +133286,7 @@
     6450066655,
     6450099588,
     6450103715,
+    6450123719,
     6450125219,
     6450139479,
     6450147097,
@@ -132835,6 +133544,7 @@
     6467383947,
     6467385765,
     6467465652,
+    6467520779,
     6467606448,
     6467607086,
     6467651337,
@@ -133340,6 +134050,7 @@
     6479817093,
     6479892998,
     6479896772,
+    6479917554,
     6479964188,
     6479970832,
     6479975847,
@@ -133654,6 +134365,7 @@
     6505107527,
     6505120679,
     6505133534,
+    6505134910,
     6505137007,
     6505145935,
     6508165149,
@@ -133968,6 +134680,7 @@
     6723889758,
     6723891457,
     6726999147,
+    6727014664,
     6729877429,
     6730126160,
     6733216453,
@@ -134359,6 +135072,7 @@
     6740481525,
     6740482160,
     6740482692,
+    6740489122,
     6740521489,
     6740549974,
     6740571489,
@@ -134486,6 +135200,7 @@
     6742111437,
     6742114767,
     6742120829,
+    6742142972,
     6742152082,
     6742176578,
     6742177802,
@@ -134900,6 +135615,7 @@
     6746636289,
     6746655443,
     6746684997,
+    6746685512,
     6746685684,
     6746694144,
     6746699177,
@@ -136051,6 +136767,7 @@
     6756943388,
     6756944701,
     6756947314,
+    6756964185,
     6756966178,
     6756968012,
     6756978094,
@@ -136160,6 +136877,7 @@
     6757619027,
     6757619432,
     6757624445,
+    6757628259,
     6757628320,
     6757637581,
     6757653475,
@@ -136536,6 +137254,7 @@
     6759276932,
     6759278534,
     6759285666,
+    6759285903,
     6759294661,
     6759294686,
     6759298323,
@@ -136653,6 +137372,7 @@
     6759809062,
     6759813653,
     6759816313,
+    6759816722,
     6759816763,
     6759817128,
     6759817762,
@@ -137240,6 +137960,7 @@
     6761951633,
     6761957861,
     6761958634,
+    6761963411,
     6761965359,
     6761978211,
     6761979934,
@@ -137472,6 +138193,7 @@
     6764686900,
     6764757127,
     6764757673,
+    6764765926,
     6764781870,
     6764790676,
     6764816618,
@@ -137628,6 +138350,7 @@
     6768416860,
     6768422155,
     6768429872,
+    6768461331,
     6768485784,
     6768500370,
     6768501068,
@@ -137655,6 +138378,7 @@
     6769029912,
     6769030846,
     6769073405,
+    6769135569,
     6769140324,
     6769191775,
     6769216829,
@@ -137756,6 +138480,7 @@
     6771660719,
     6771674958,
     6771681639,
+    6771730540,
     6771737219,
     6771743260,
     6771792594,
@@ -137908,6 +138633,7 @@
     6775795973,
     6775813214,
     6775851661,
+    6775930155,
     6775941016,
     6775973353,
     6775974979,
@@ -138031,6 +138757,7 @@
     6778538415,
     6778547910,
     6778600014,
+    6778631480,
     6778635389,
     6778658101,
     6778672486,
@@ -138226,6 +138953,7 @@
     6782497545,
     6782572775,
     6782621796,
+    6782686403,
     6782711740,
     6782716865,
     6782753571,
@@ -138381,6 +139109,7 @@
     6786406844,
     6786448308,
     6786503711,
+    6786521127,
     6786535943,
     6786557452,
     6786561013,
@@ -138485,6 +139214,7 @@
     6788543759,
     6788547017,
     6788636545,
+    6788638134,
     6788643388,
     6788647921,
     6788678525,
@@ -138578,6 +139308,7 @@
     6790276638,
     6790290646,
     6790304909,
+    6790313862,
     6790322035,
     6790331904,
     6790417429,
@@ -138834,6 +139565,7 @@
     6795206724,
     6795219793,
     6795233186,
+    6795240497,
     6795254817,
     6795255442,
     6795256018,
@@ -138963,6 +139695,7 @@
     6797583890,
     6797622330,
     6797727942,
+    6797754002,
     6797758873,
     6797764175,
     6797804007,
@@ -139092,6 +139825,7 @@
     6800541093,
     6800568794,
     6800616114,
+    6800616432,
     6800630644,
     6800790450,
     6800793967,
@@ -139148,6 +139882,7 @@
     6801799964,
     6801802137,
     6801850475,
+    6801857082,
     6801866888,
     6801875179,
     6801885112,
@@ -139290,6 +140025,7 @@
     6805099138,
     6805133506,
     6805156658,
+    6805203911,
     6805204682,
     6805206540,
     6805228751,
@@ -139376,6 +140112,7 @@
     6806855894,
     6806858610,
     6806875721,
+    6806900879,
     6806914628,
     6807003744,
     6807012134,
@@ -139621,6 +140358,7 @@
     6811631674,
     6811637065,
     6811637729,
+    6811675039,
     6811682783,
     6811685950,
     6811735058,
@@ -140442,6 +141180,7 @@
     6823178135,
     6823183905,
     6823212293,
+    6823226069,
     6823258134,
     6823260015,
     6823290213,
@@ -140674,6 +141413,7 @@
     6826229725,
     6826231333,
     6826284809,
+    6826300438,
     6826301295,
     6826313427,
     6826320810,
@@ -140803,6 +141543,7 @@
     6827368986,
     6827369002,
     6827381090,
+    6827396204,
     6827396524,
     6827423416,
     6827434995,
@@ -140898,6 +141639,7 @@
     6828492763,
     6828502801,
     6828509007,
+    6828510592,
     6828510797,
     6828573950,
     6828590896,
@@ -140912,6 +141654,7 @@
     6828682569,
     6828691448,
     6828694022,
+    6828698065,
     6828713795,
     6828728811,
     6828757876,
@@ -141118,6 +141861,7 @@
     6831330557,
     6831331567,
     6831334462,
+    6831356932,
     6831359828,
     6831363629,
     6831380107,
@@ -141228,6 +141972,7 @@
     6832800836,
     6832812061,
     6832818349,
+    6832820210,
     6832821171,
     6832821436,
     6832854191,
@@ -141308,6 +142053,7 @@
     6833966577,
     6833990206,
     6833991708,
+    6834012921,
     6834036753,
     6834041118,
     6834041942,
@@ -141359,6 +142105,7 @@
     6834750619,
     6834751577,
     6834755723,
+    6834755991,
     6834756499,
     6834764805,
     6834787235,
@@ -141393,6 +142140,7 @@
     6835151491,
     6835199371,
     6835216514,
+    6835219852,
     6835220743,
     6835223548,
     6835248437,
@@ -141460,6 +142208,7 @@
     6836352314,
     6836367948,
     6836381482,
+    6836384040,
     6836440184,
     6836447371,
     6836499974,
@@ -141541,6 +142290,7 @@
     6837819985,
     6837821047,
     6837828608,
+    6837829669,
     6837831730,
     6837833588,
     6837837801,
@@ -141554,6 +142304,7 @@
     6837971601,
     6837995665,
     6838003668,
+    6838003720,
     6838033626,
     6838046504,
     6838070888,
@@ -141604,6 +142355,7 @@
     6838640924,
     6838650528,
     6838656963,
+    6838667405,
     6838675060,
     6838678909,
     6838746539,
@@ -141667,6 +142419,7 @@
     6839873757,
     6839887497,
     6839890748,
+    6839916929,
     6839994545,
     6840020348,
     6840026158,
@@ -141718,6 +142471,7 @@
     6840846673,
     6840857050,
     6840863423,
+    6840866819,
     6840875611,
     6840914221,
     6840988481,
@@ -141729,6 +142483,7 @@
     6841143666,
     6841169437,
     6841170644,
+    6841177668,
     6841214286,
     6841214869,
     6841234823,
@@ -141763,6 +142518,7 @@
     6842143307,
     6842151739,
     6842153538,
+    6842197409,
     6842261226,
     6842275182,
     6842296390,
@@ -141778,6 +142534,7 @@
     6842530108,
     6842534417,
     6842548275,
+    6842594327,
     6842625247,
     6842637858,
     6842642494,
@@ -141786,6 +142543,7 @@
     6842723169,
     6842737635,
     6842747128,
+    6842764002,
     6842783991,
     6842795999,
     6842850897,
@@ -141836,11 +142594,14 @@
     6844387347,
     6844417176,
     6844439809,
+    6844458772,
     6844481112,
     6844594997,
     6844615442,
     6844673232,
+    6844681842,
     6844700611,
+    6844705476,
     6844713626,
     6844728800,
     6844746795,
@@ -141875,7 +142636,9 @@
     6846267138,
     6846318052,
     6846330083,
+    6846439168,
     6846468190,
+    6846504905,
     6846608544,
     6846619039,
     6846620470,
@@ -141890,14 +142653,14 @@
     6846882268,
     6846956979
   ],
-  "lookupCursorUS": 5533,
-  "pageCursorUS": 3450,
+  "lookupCursorUS": 6133,
+  "pageCursorUS": 3480,
   "coverageUS": {
-    "time": "2026-12-17T06:23:38+00:00",
-    "poolSize": 21730,
+    "time": "2026-12-17T13:36:41+00:00",
+    "poolSize": 21813,
     "lookupScheduled": 600,
     "lookupAttempted": 600,
-    "lookupReturned": 594,
+    "lookupReturned": 593,
     "lookupRequestsSucceeded": 20,
     "categoryFeedsAttempted": 28,
     "categoryFeedsSucceeded": 28,
@@ -141906,13 +142669,13 @@
     "sourceRequestsAttempted": 34,
     "sourceRequestsFailed": 0,
     "pagesAttempted": 30,
-    "pagesParsed": 30,
-    "pagesFailed": 0,
+    "pagesParsed": 29,
+    "pagesFailed": 1,
     "timeBudgetReached": false,
     "status": "partial"
   },
   "lastScanOutcomes": {
-    "time": "2026-12-17T06:26:54+00:00",
+    "time": "2026-12-17T13:40:05+00:00",
     "storefronts": {
       "cn": "completed",
       "us": "partial"
