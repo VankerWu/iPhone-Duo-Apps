@@ -1,208 +1,163 @@
 # 本轮抓取报告
-2026-12-16T18:18:10+00:00
+2026-12-17T00:31:16+00:00
 
 新增收录、版本更新和适配线索分开统计；不代表本站实测。
 
 ## 国区扫描范围
-候选池 13953 个 ID；本轮计划检查 605 个；分类榜单成功 28/28。
+候选池 13999 个 ID；本轮计划检查 605 个；分类榜单成功 28/28。
 候选池不等于适配数量，未完成的部分后续轮询。
 其中游戏子分类榜单成功 12/12。
 
 ## 美区扫描范围
-候选池 21573 个 ID；本轮计划检查 600 个；分类榜单成功 28/28。
+候选池 21646 个 ID；本轮计划检查 600 个；分类榜单成功 28/28。
 候选池不等于适配数量，未完成的部分后续轮询。
 其中游戏子分类榜单成功 12/12。
-Lookup 返回 595/600 个条目；网页解析 30/30。
+Lookup 返回 590/600 个条目；网页解析 28/30。
 各地区的版本说明独立保存；美区声明不代表国区已适配。
 本轮部分计划目标未返回资料或来源未完成；保留候选继续轮询，不据此推断已下架或已适配。
 
-## 新增 App（10）
-- 爱堪舆 Pro 风水罗盘罗庚罗经指南针海拔高度〔国区〕｜1.1.0
-- KiraSpark 闪闪相机〔国区〕｜1.0.3
-- CSV 编辑器 - 表格编辑与搜索〔国区〕｜1.1
-- 弹壳战机！〔国区〕｜1.6.0
-- 情绪碎碎碎〔国区〕｜1.2.1
-- 超级月亮 - 出生时的月相〔国区〕｜1.5.5
-- Calm Down Now: Panic & Anxiety〔美区〕｜2.0.0
-- Chess-Studio〔美区〕｜4.9.3
-- GoodReader PDF Editor & Viewer〔美区〕｜6.1.1240
-- Solitaire Pro〔美区〕｜1.50
+## 新增 App（9）
+- 任务岛：专注每一项任务〔国区〕｜1.1.2
+- 专注花园：番茄钟与计时器〔国区〕｜1.4
+- 我有事〔国区〕｜1.4
+- MiniCheck〔国区〕｜1.4.0
+- Lightroom Photo Editor & Video〔美区〕｜12.1.2
+- Git client - Working Copy〔美区〕｜7.1.2
+- Launcher with Multiple Widgets〔美区〕｜5.9.1
+- Quotie Pro〔美区〕｜3.0.0
+- Astrological Charts〔美区〕｜11.4.2
 
-## 已有 App 版本更新（43）
-- Fantastical〔美区〕｜4.2.4 → 4.2.5
-- 淘宝〔国区〕｜10.70.16 → 10.70.20
-- 哔哩哔哩〔国区〕｜9.23.1 → 9.24.0
-- Spark Mail: AI 邮件助手〔国区〕｜3.20.13 → 3.20.14
-- 我的桌面 · iScreen - 桌面小组件主题壁纸〔国区〕｜5.1.47 → 5.1.48
-- 爱日历〔国区〕｜2.9.1 → 2.9.2
-- Asphalt Legends - Racing Game〔美区〕｜53.5.4 → 54.0.5
-- AirBuild: AI App Teammates〔国区〕｜1.8.4 → 1.8.5
-- 时光小屋® -宝宝成长相册〔国区〕｜8.7.6 → 8.7.7
-- PicSlicer〔国区〕｜7.9.0 → 7.10.0
-- Le Monde, Actualités en direct〔国区〕｜9.31 → 9.31.1
-- 框住了：3D截图套壳〔国区〕｜2.0.1 → 2.0.2
-- 美图秀秀:视频/图片/Live人像精修工具〔国区〕｜12.25.0 → 12.26.5
-- 成人用乐趣填色书 － 秘密花园游戏〔国区〕｜4.6.0 → 4.6.1
-- 全民找茬 - 正版唯美画风〔国区〕｜2.2.8 → 2.2.9
-- 小鸡专注-番茄钟自律学习计时器极简治愈学霸必备〔国区〕｜5.0.0 → 5.0.1
-- Alook浏览器-8倍速〔国区〕｜23.6 → 23.7
-- 云书阁-小说漫画阅读器〔国区〕｜2.0.6 → 2.0.7
-- iLehra〔国区〕｜10.2.8 → 10.2.9
-- iTablaPro〔国区〕｜12.3.9 → 12.4.0
-- Scanner App: Genius Scan〔国区〕｜8.16.3 → 8.17
-- Genius Scan Enterprise - PDF〔国区〕｜8.16.3 → 8.17
-- LibriVox Audiobooks – Ad-Free〔美区〕｜10.4.0 → 10.5.0
-- HTML 编辑器 : HTML 查看器〔国区〕｜2.1.1 → 2.1.2
-- 苏打时钟：桌面时钟&翻页时钟&桌面小组件&计时器〔国区〕｜1.2.2 → 1.3
-- 腾讯体育〔国区〕｜8.1.20 → 8.1.25
-- FARFETCH发发奇〔国区〕｜2.96.3 → 2.96.4
-- a-Shell〔国区〕｜2.4.0 → 2.4.1
-- 掌上金价-今日黄金价格、白银行情与金店比价〔国区〕｜1.0.26 → 1.0.27
-- Free People〔美区〕｜26.11.1 → 26.11.2
-- UltraPod：复古音乐播放器·随身听〔国区〕｜3.4.0 → 3.5.0
-- a-Shell mini〔国区〕｜2.4.0 → 2.5.0
-- 麻将经典版-单机四川指尖红中打麻将小游戏〔国区〕｜9.50 → 9.51
-- J-Notes: Lock Screen Notes〔国区〕｜1.1.3 → 1.1.4
-- 用药助手 - 丁香园出品〔国区〕｜16.10.1 → 17.0
-- Ananda: Binaural Beats〔美区〕｜1.5.4 → 1.5.5
-- Threes!〔美区〕｜3.3.1 → 3.3.2
-- Xogot：iPad & iPhone 版 Godot〔国区〕｜1.7.16 → 1.7.20
-- 中国国航-凤凰知音会员的行程管家〔国区〕｜7.54.1 → 7.54.2
-- 围棋大师专业版〔国区〕｜1.9.12 → 1.9.13
-- 和风天气〔国区〕｜3.6.3 → 3.6.4
-- 合数-扫雷、2048、数独、数织、水排序、华容道、箭头、合集〔国区〕｜1.6.5 → 1.6.7
-- 游戏盒子 - 手表游戏〔国区〕｜2.9.6 → 2.9.7
+## 已有 App 版本更新（22）
+- WEBTOON〔美区〕｜26.111.0 → 26.121.0
+- SmartGym〔美区〕｜8.1.2 → 8.2
+- 小宇宙·一起听播客〔国区〕｜3.7.1 → 3.7.2
+- Termius - Modern SSH Client〔国区〕｜8.2.0 → 8.3.0
+- 问星-八字紫微六爻排盘 塔罗占卜 节气日历〔国区〕｜5.1.4 → 5.1.5
+- Webex〔美区〕｜46.11.3 → 46.12.0
+- Signal - Private Messenger〔美区〕｜8.38.1 → 8.40
+- Canva AI Photo & Video Editor〔美区〕｜4.237.0 → 4.240.0
+- 像素蛋糕 - 无损精修工具〔国区〕｜2.9.0 → 3.0.0
+- Timely: AI时间日程管理＆计划清单＆专注番茄钟〔国区〕｜3.3.0 → 3.3.1
+- Metadata Pro: EXIF Editor〔美区〕｜11.4 → 11.9
+- Overcast Podcast App〔美区〕｜2026.10.1 → 2026.12
+- 动森圈圈〔国区〕｜2.3.9 → 2.3.10
+- MultiTimer: 多个计时器〔国区〕｜7.10.2 → 7.10.3
+- yoi - ins风修图工具&实况动态照片&智能抠图〔国区〕｜1.24 → 1.25
+- Feelca S〔国区〕｜2.1.2 → 2.1.3
+- 鼾声分析器 : 记录你的鼾声 (SnoreLab)〔国区〕｜6.6.3 → 6.6.4
+- 500px中国版〔国区〕｜5.6.0 → 5.6.1
+- Smart Metronome & Tuner〔美区〕｜18.2 → 18.4
+- 千本笔记官方版 - 手写笔记，PDF标注，白板〔国区〕｜3.52.1 → 3.53.0
+- Luminar: 专业AI照片编辑器〔国区〕｜4.7.1 → 5.0
+- PureLibro阅读器-图书小说漫画神器〔国区〕｜3.4 → 3.4.1
 
-## 新增或变化的适配线索（19）
-- Placify - 地点收藏、旅行计划、行程记录、专属地图〔国区〕｜2.1.3
-  证据版本：2.1.0；Placify 2.1.0 现已全面适配 iPhone Duo。无论闭合、完全展开还是半展开使用，你的地图与旅程都能随屏幕姿态自然延展： • 内外屏无缝接力：从外屏展开至内屏，正在浏览的视图、选中地点、地图视野与面板状态全程保持连贯，不打断当前操作。 • 旅行回顾满屏展开：内屏完全展开时，旅行手账双页铺满整块屏幕，搭配 Duo 专属皮革封面与书脊手账绳，还原真实翻书质感。 • 回忆（Memories）左右同屏：内屏展开时，左页浏览足迹地图，右页平铺拍立得照片墙。 • 桌面姿态（半展开立于桌面）：看大图时上半屏专注展示照片、下半屏常驻信息与日期操作；看地图时标记、选点卡片与视野自动聚焦于上半屏。 …
-  https://apps.apple.com/cn/app/id6739698007
-- iman Pro - Prayer Time & Qibla〔美区〕｜7.17.3
-  证据版本：7.17.2；Here are some of the cool new features: - We are now supporting iPhone Duo! - Overall UIUX improvements with floating menu button - Al-Quran mushaf view improvements - Qibla compass improvements - Improved widget readbility when in clear or tinted mode - Better support for iPad resizable UI mode - iman Pro settings UIUX now improved for iPads…
-  https://apps.apple.com/us/app/id590004918
-- Free People〔美区〕｜26.11.2
-  证据版本：26.11.2；iOS 27 is here! We're excited to support new iPhone Duo layouts. Plus, you can now use Siri to search our app; just say, "Hey Siri, search Free People for 'item.'" Happy shopping!
-  https://apps.apple.com/us/app/free-people/id659532790?uo=4
-- iStore — Store Region Browser〔国区〕｜1.4.0
-  证据版本：1.5.0；爱商店 v1.5.0 更新 全面适配 iPhone Duo。折叠、展开或半折使用时，商店、收藏、地图与设置会跟随可用宽度变化，列表、网格与卡片操作保持可点，内外屏都能铺满显示。 1. 迎接 iPhone Duo。在大尺寸内屏上浏览 175 个商店更从容，开合与姿态切换时界面持续适配，换区体验更连贯。 2. 跟随窗口的商店与收藏。宽屏下网格与卡片铺开；靠近折痕、可用宽度变窄时，布局收束到舒适密度，Tab 与关键操作仍在触手可及处。 3. 切换、收藏与地图更可靠。折叠前后操作保持可点，一键换区、置顶与地图选区始终可达。 4. 新系统上滚动更沉稳。商店、收藏与设置页顶部改为柔和模糊边界，替代默认玻…
-  https://apps.apple.com/cn/app/%E7%88%B1%E5%BA%94%E7%94%A8%E5%95%86%E5%BA%97-%E5%95%86%E5%BA%97%E5%9C%B0%E5%8C%BA%E6%B5%8F%E8%A7%88%E5%B7%A5%E5%85%B7/id6786123132?uo=4
-- 酒便利〔美区〕｜3.12.45
-  证据版本：3.12.45；- 适配iPhone Duo, 修复已知问题
-  https://apps.apple.com/us/app/%E9%85%92%E4%BE%BF%E5%88%A9/id741897886?uo=4
-- GoldPH - Daily Gold Prices〔国区〕｜1.2.1
-  证据版本：1.2.1；• iPhone Duo support • Rate GoldPH from Settings
-  https://apps.apple.com/cn/app/goldph-daily-gold-prices/id6786634018?uo=4
-- Seasons Flow〔国区〕｜1.2
-  证据版本：1.2；Season Flow 1.2 — Now optimized for iPhone Duo. Enjoy a layout designed for both displays. Check your current season and countdown on the compact screen, or open iPhone Duo for a spacious view of seasonal progress and your timeline. Your seasons. More room to flow.
-  https://apps.apple.com/cn/app/seasons-flow/id6788493544?uo=4
-- DuoCamera - 2Camera MultiCam〔国区〕｜2.4.0
-  证据版本：2.4.0；横着拍、竖着拍怎么顺手怎么来，全新 iPhone Duo 也一并安排上啦～ - 【新增】支持横屏双摄拍摄，横握手机时按钮图标自动转正，拍出的照片、实况动图与双拍视频直接横屏保存，无需二次旋转。 - 【新增】专属适配 iPhone Duo 折叠双屏，带来右侧快捷竖轨与大屏智能布局，展开合起都能从容出片。 - 【优化】升级多画幅取景视觉，切换 16:9、4:3、1:1 画幅时自动呈现柔光磨砂遮罩，构图边界一眼清晰。 - 【优化】提升不同机型的防抖表现与镜头切换稳定性，前置超广角与多机位拍摄更顺滑可靠。 - 【修复】修复闪光灯自动模式不生效及重启相机后补光灯意外常亮的问题。
-  https://apps.apple.com/cn/app/%E5%8F%8C%E6%91%84%E5%90%88%E6%8B%8D%E7%9B%B8%E6%9C%BA-duocamera-%E5%8F%8C%E6%91%84%E7%9B%B8%E6%9C%BA-2camera/id6791019225?uo=4
-- 传奇世界无双〔国区〕｜1.0.45
-  证据版本：1.0.44；1、新增适配iphone Duo 2、优化回城保护机制 3、缩短自动挑战时间 4、优化批量使用弹框机制 5、优化活动日历中，限时活动前往机制 6、修复部分情况下，自动挑战重复进入副本的问题
-  https://apps.apple.com/cn/app/id6739669537
-- 爱堪舆 Pro 风水罗盘罗庚罗经指南针海拔高度〔国区〕｜1.1.0
-  证据版本：1.1.0；适配 iPhoneDuo，iOS27
-  https://apps.apple.com/cn/app/%E7%88%B1%E5%A0%AA%E8%88%86-pro-%E9%A3%8E%E6%B0%B4%E7%BD%97%E7%9B%98%E7%BD%97%E5%BA%9A%E7%BD%97%E7%BB%8F%E6%8C%87%E5%8D%97%E9%92%88%E6%B5%B7%E6%8B%94%E9%AB%98%E5%BA%A6/id6782497545?uo=4
-- KiraSpark 闪闪相机〔国区〕｜1.0.3
-  证据版本：1.0.3；• 自适应布局：在宽屏和折叠屏（包括 iPhone Duo）上，取景框与控制区并排显示。 • 旋转设备时，相机方向更稳定可靠。
-  https://apps.apple.com/cn/app/kiraspark-%E9%97%AA%E9%97%AA%E7%9B%B8%E6%9C%BA/id6787959974?uo=4
-- CSV 编辑器 - 表格编辑与搜索〔国区〕｜1.1
-  证据版本：1.1；• 支持 iPhone Duo。展开后，操作面板与表格左右并排显示。 • 新增撤销/重做，以及单元格编辑中的“上一个/下一个单元格”。 • 有未导出的更改时，关闭或打开其他文件前会先确认。 • 支持 8 种语言，可在设置中切换语言。 • 以蓝白为基调重新设计配色与按钮，表格行交替着色。 ・现在可自动识别并打开以GB18030（GBK）、Big5、EUC-KR和Windows-1252编码保存的CSV。
-  https://apps.apple.com/cn/app/csv-%E7%BC%96%E8%BE%91%E5%99%A8-%E8%A1%A8%E6%A0%BC%E7%BC%96%E8%BE%91%E4%B8%8E%E6%90%9C%E7%B4%A2/id6789433326?uo=4
-- 弹壳战机！〔国区〕｜1.6.0
-  证据版本：1.6.0；…秘境等你探索 2.全新传说级战机「梦魇」盛大登场 3.全新公会装扮功能「停机坪」上线 4.新增5种全新武器 5.新增4名驾驶员 6.多种玩法开启新章节，等你来挑战 【优化与修复】 1.战斗性能优化，缓解局内战斗卡顿 2.iPhone Duo等折叠屏手机界面适配优化 3.修复已知问题，改善游戏体验 更多详情精彩内容，移步游戏内查看
-  https://apps.apple.com/cn/app/%E5%BC%B9%E5%A3%B3%E6%88%98%E6%9C%BA/id6789496517?uo=4
-- 情绪碎碎碎〔国区〕｜1.2.1
-  证据版本：1.2.1；• 适配 iPhone Duo 的外屏、展开和半折状态。 • 优化三种模式的对局布局，放大大喊模式的倒计时和刷新按钮。 • 调整战绩分享预览的返回按钮位置和大小。
-  https://apps.apple.com/cn/app/%E6%83%85%E7%BB%AA%E7%A2%8E%E7%A2%8E%E7%A2%8E/id6791618022?uo=4
-- 超级月亮 - 出生时的月相〔国区〕｜1.5.5
-  证据版本：1.5.4；优化 iPhone Duo 折叠屏与横屏布局，3D 月球默认完整显示，搜索地点后的缩放更稳定。出生月相双人海报预览更大，年度满月列表的边距与显示效果也得到改善。
-  https://apps.apple.com/cn/app/id6739873430
-- Calm Down Now: Panic & Anxiety〔美区〕｜2.0.0
-  证据版本：2.0.0；…loud sync • Siri Shortcuts, Lock Screen playback and Apple Health mindful minutes • Layouts made for iPad and iPhone Duo • Light and Dark modes Stop Panic Now stays free for everyone. If you bought the original app, your classic audios and sounds are still yours, and there is a founder's lifetime price inside.
-  https://apps.apple.com/us/app/calm-down-now-panic-anxiety/id662018700?uo=4
-- Chess-Studio〔美区〕｜4.9.3
-  证据版本：4.9.3；- IN THIS RELEASE (4.9.3) • Compatibility with iPhone Duo. • Fixed several issues in the dual chessboard section. • Minor bug fixes, general improvements and optimizations. - MAIN FEATURES INTRODUCED IN THE LATEST RELEASES • The new Stockfish 19 engine has been integrated, featuring the new Neural Network support (SFNNv16). A…
-  https://apps.apple.com/us/app/chess-studio/id684224545?uo=4
-- GoodReader PDF Editor & Viewer〔美区〕｜6.1.1240
-  证据版本：6.1.1240；New Features: • iPhone Duo compatibility, including Split Screen in unfolded mode. • Independent File Tabs for separate windows. Other Improvements and Bug Fixes: • PDF Reflow - page previews can now be disabled. • Read Out Loud ("Speak") can now read PDF and TXT files on a locked device. • Bett…
-  https://apps.apple.com/us/app/goodreader-pdf-editor-viewer/id777310222?uo=4
-- Solitaire Pro〔美区〕｜1.50
-  证据版本：1.50；• Optimized for iPhone Duo • Significant bug fixes
-  https://apps.apple.com/us/app/solitaire-pro/id785437112?uo=4
+## 新增或变化的适配线索（17）
+- 和弦与调音器: Guitar Wiz〔国区〕｜2.9
+  证据版本：2.8；…。 • 弹奏过程中，及时获取连接、断开连接和和弦识别状态更新。 无论你是在探索吉他和弦、构建和弦进行，还是勾勒下一首歌曲，MIDI 输入都能让歌曲创作工具更快速、更具触感，也更富表现力。 Guitar Wiz 现已针对 iPhone Duo 全面优化！在 iPhone Duo 上体验前所未有的 Guitar Wiz。打开设备，沉浸式吉他调音器会从外屏无缝延展至宽阔的内屏。我们精心优化了每个界面，充分发挥 iPhone Duo 的独特设计优势，带来更合理的布局、更直观的交互，以及贯穿整个应用的沉浸式体验。 本次更新还带来了更精细的和弦图、更流畅的交互体验、调音器改进，以及 Guitar Wiz 中更多细节优化。
+  https://apps.apple.com/cn/app/id6740015002
+- Metadata Pro: EXIF Editor〔美区〕｜11.9
+  证据版本：11.9；…the Share button in Photos. • New library with albums, Select, and video playback. • New layouts for iPad and iPhone Duo, and dark mode. • New welcome screen and How To guide. What changed: • Exporting metadata is replaced by starting a template from a photo.
+  https://apps.apple.com/us/app/metadata-pro-exif-editor/id835505449?uo=4
+- eTranslator-AI Translate〔国区〕｜1.2.9
+  证据版本：1.2.9；hi，我们迎来了更新 -新增聊天回复生成新功能，多种风格，任你选择 -iPhone Duo适配 -优化产品体验
+  https://apps.apple.com/cn/app/id6740013449
+- Word Seek English Infinite〔美区〕｜4.9
+  证据版本：4.8；• Added support for iPhone Duo
+  https://apps.apple.com/us/app/id590330669
+- 金十数据-一个交易工具〔美区〕｜6.55.0
+  证据版本：6.55.0；…评论数，信息一目了然 2. 行情详情页主副图高度可自由调节，看盘更顺手 3. 评论区支持屏蔽用户，打造清净浏览环境 4. 适配 iOS 27 液态玻璃视觉效果 5. 修复若干已知问题，提升稳定性 近期更新： 1. 适配 iPhone Duo 2. 适配 iOS 27，支持液态玻璃（Liquid Glass）设计 使用中有任何问题或建议，请前往【侧滑页】-【意见与反馈】中告诉我们
+  https://apps.apple.com/us/app/%E9%87%91%E5%8D%81%E6%95%B0%E6%8D%AE-%E4%B8%80%E4%B8%AA%E4%BA%A4%E6%98%93%E5%B7%A5%E5%85%B7/id901284508?uo=4
+- 假日乐消消〔国区〕｜2.27.17
+  证据版本：2.27.17；…住啦！岛民们，快来帮忙清理一下~在落叶旁边消除两次，就能掀开落叶、收集石板、成功过关啦！ 【全新关卡】 主线关卡又双叒叕更新啦！温馨提示：休闲躺平消一下，排队等位消一下，无聊发呆消一下，分分钟刷出你的关卡新纪录！ 【适配iPhone Duo】 全新设备适配已就位！假日乐消消现已适配iPhone Duo，岛民们可以在新设备上继续畅享消除乐趣啦~ 年末行程已经排满，快乐进度还得继续加载！这个冬天，继续和毛毛一起乐~消~消~！
+  https://apps.apple.com/cn/app/id6740021287
+- Schema Studio: Database Design〔国区〕｜1.1.1
+  证据版本：1.1.1；• 支持 iPhone Duo。展开后，表列表与所选表、导出设置与 DDL 预览左右并排显示。 • ER 图会适应屏幕大小，并支持双指缩放。长按卡片即可移动。 • 导出会记住所选的数据库和文档格式，生成时显示进度。 • 修复了阿拉伯语下 ER 图连线与表不相连的问题。
+  https://apps.apple.com/cn/app/schema-studio-%E6%95%B0%E6%8D%AE%E5%BA%93%E8%AE%BE%E8%AE%A1/id6802662567?uo=4
+- 识典古籍 - 自由阅读原版古书〔国区〕｜5.5.0
+  证据版本：5.5.0；适配Iphone Duo
+  https://apps.apple.com/cn/app/id6740265737
+- 任务岛：专注每一项任务〔国区〕｜1.1.2
+  证据版本：1.1.2；适配 iPhone Duo。展开时，任务列表和详情可以并排查看。切换屏幕时，保留当前任务和专注计时状态。 新增任务链接分享。收到链接后，可以先预览任务，再添加到自己的列表。 新增任务与专注统计，方便回看任务完成情况和专注记录。
+  https://apps.apple.com/cn/app/%E4%BB%BB%E5%8A%A1%E5%B2%9B-%E4%B8%93%E6%B3%A8%E6%AF%8F%E4%B8%80%E9%A1%B9%E4%BB%BB%E5%8A%A1/id6796633872?uo=4
+- 专注花园：番茄钟与计时器〔国区〕｜1.4
+  证据版本：1.4；…。 · 统计页新增年份选择：今年与往年数据都能回看；新增「累计专注时长」，覆盖你的全部专注记录。 · 新增 iCloud 手动备份：一键上传，换新设备一键恢复（仅在你点击时执行，写入你自己的 iCloud）。 · 适配 iPhone Duo：展开即完整的专注台，计时、花园与今日进度同屏铺开，合上不中断。 · 修复若干体验问题，并优化长时间专注下的计。
+  https://apps.apple.com/cn/app/%E4%B8%93%E6%B3%A8%E8%8A%B1%E5%9B%AD-%E7%95%AA%E8%8C%84%E9%92%9F%E4%B8%8E%E8%AE%A1%E6%97%B6%E5%99%A8/id6801713774?uo=4
+- 我有事〔国区〕｜1.4
+  证据版本：1.4；优化 iPhone Duo 外屏适配。
+  https://apps.apple.com/cn/app/%E6%88%91%E6%9C%89%E4%BA%8B/id6803774393?uo=4
+- MiniCheck〔国区〕｜1.4.0
+  证据版本：1.4.0；…，并添加备注。月度趋势取每天时间最晚的一笔，方便对照月初记录、最新数值和目标差距。 • 多项月新增圆点列表。用圆点对照多个项目在同一个月的记录，也可以切回小日历。导出长图时采用当前布局，整月内容都能保存下来。 • 适配 iPhone Duo。折叠或展开时，日历会随内外屏调整。侧边 Dock 集中放置项目切换、日历视图和设置，浏览时可以直接切换。 • 新增圆点达成标记，项目配色可选单色、循环渐变或多彩轮换。支持多次打卡的项目会在日期格内显示达标进度，超过目标的实际次数也会保留。 • 项目管理更紧凑，常用的编辑入口更容易找到。选项与数值记录也可在打卡记录中核对，支持整月图片、CSV 导出和完整备份。 • 设置中新增「关于 MiniCheck」，可查看 App 版本和备案信息。
+  https://apps.apple.com/cn/app/minicheck/id6806151832?uo=4
+- Lightroom Photo Editor & Video〔美区〕｜12.1.2
+  证据版本：12.1.2；…in your device photos - Get more space to browse, edit, and share your photos in Lightroom, now optimized for iPhone Duo - New camera & lens support (full list at https://adobe.com/go/cameras) - Bug fixes & stability improvements
+  https://apps.apple.com/us/app/lightroom-photo-editor-video/id878783582?uo=4
+- Git client - Working Copy〔美区〕｜7.1.2
+  证据版本：7.1.2；…lders in the list of repositories can be reordered by drag-and-drop like repositories. Layout improvements on iPhone Duo. Committing with a signature and pushing from the commit screen asks for Face ID or Touch ID once when a Secure Enclave key does both, where it used to ask twice. Creating a repository on Bitbucket lets you pick the workspace from a menu, which used to fail for some ac…
+  https://apps.apple.com/us/app/git-client-working-copy/id896694807?uo=4
+- Launcher with Multiple Widgets〔美区〕｜5.9.1
+  证据版本：5.9.1；- Fix for widgets being blank on iOS 18. - Full iPhone Duo support. - Bug fixes and improvements.
+  https://apps.apple.com/us/app/launcher-with-multiple-widgets/id905099592?uo=4
+- Quotie Pro〔美区〕｜3.0.0
+  证据版本：3.0.0；…ter use of the larger screen. • Support for the Latest Devices: Fully updated for iOS 26, iOS 27, and the new iPhone Duo. We've also made improvements and fixes throughout the app. Thanks for using Quotie Pro. We hope you enjoy the update!
+  https://apps.apple.com/us/app/quotie-pro/id916502105?uo=4
+- Astrological Charts〔美区〕｜11.4.2
+  证据版本：11.4.2；iPhone Duo support
+  https://apps.apple.com/us/app/astrological-charts/id916564827?uo=4
 
 ## 地区商店资料变化（不等于新增 App 或已适配）
-- Fantastical〔美区〕：4.2.4 → 4.2.5
-- 小红书〔美区〕：9.55 → 9.59.1
-- 淘宝〔国区〕：10.70.16 → 10.70.20
-- Tiimo〔国区〕：3.75.0 → 3.75.1
-- 哔哩哔哩〔国区〕：9.23.1 → 9.24.0
-- PDF 点睛  - 文件编辑器、阅读器和转换器〔美区〕：7.26.4 → 7.26.5
-- Wego 机票搜索酒店预订 - 玩够旅行〔美区〕：7.64.1 → 7.65.0
-- Spark Mail: AI 邮件助手〔国区〕：3.20.13 → 3.20.14
-- 我的桌面 · iScreen - 桌面小组件主题壁纸〔国区〕：5.1.47 → 5.1.48
-- 爱日历〔国区〕：2.9.1 → 2.9.2
-- Asphalt Legends - Racing Game〔美区〕：53.5.4 → 54.0.5
-- Print to Size〔国区〕：1.13 → 1.13.1
-- 脉脉-找人脉找工作求职招聘职场社交平台〔美区〕：6.7.74 → 6.7.78
-- AirBuild: AI App Teammates〔国区〕：1.8.4 → 1.8.5
-- My Tide Times Pro - Tide Chart〔美区〕：26.4.6 → 26.4.7
-- 时光小屋® -宝宝成长相册〔国区〕：8.7.6 → 8.7.7
-- PicSlicer〔国区〕：7.9.0 → 7.10.0
-- Le Monde, Actualités en direct〔国区〕：9.31 → 9.31.1
-- 框住了：3D截图套壳〔国区〕：2.0.1 → 2.0.2
-- 美图秀秀:视频/图片/Live人像精修工具〔国区〕：12.25.0 → 12.26.5
-- 成人用乐趣填色书 － 秘密花园游戏〔国区〕：4.6.0 → 4.6.1
-- 全民找茬 - 正版唯美画风〔国区〕：2.2.8 → 2.2.9
-- 小鸡专注-番茄钟自律学习计时器极简治愈学霸必备〔国区〕：5.0.0 → 5.0.1
-- Alook浏览器-8倍速〔国区〕：23.6 → 23.7
-- 云书阁-小说漫画阅读器〔国区〕：2.0.6 → 2.0.7
-- iLehra〔国区〕：10.2.8 → 10.2.9
-- iTablaPro〔国区〕：12.3.9 → 12.4.0
-- Scanner App: Genius Scan〔国区〕：8.16.3 → 8.17
-- Genius Scan Enterprise - PDF〔国区〕：8.16.3 → 8.17
-- LibriVox Audiobooks – Ad-Free〔美区〕：10.4.0 → 10.5.0
-- iTanpura〔国区〕：9.7.4 → 9.7.5
-- HTML 编辑器 : HTML 查看器〔国区〕：2.1.1 → 2.1.2
-- 苏打时钟：桌面时钟&翻页时钟&桌面小组件&计时器〔国区〕：1.2.2 → 1.3
-- 腾讯体育〔国区〕：8.1.20 → 8.1.25
-- Duo Aquarium〔国区〕：3.1.1 → 3.2
-- 宝宝生活记录〔美区〕：6.07 → 6.10
-- FARFETCH发发奇〔国区〕：2.96.3 → 2.96.4
-- 超级手机管家- 系统电池分析,清理助手,手机安全卫士〔美区〕：10.1 → 10.2
-- a-Shell〔国区〕：2.4.0 → 2.4.1
-- 掌上金价-今日黄金价格、白银行情与金店比价〔国区〕：1.0.26 → 1.0.27
-- Free People〔美区〕：26.11.1 → 26.11.2
-- UltraPod：复古音乐播放器·随身听〔国区〕：3.4.0 → 3.5.0
-- a-Shell mini〔国区〕：2.4.0 → 2.5.0
-- 麻将经典版-单机四川指尖红中打麻将小游戏〔国区〕：9.50 → 9.51
-- J-Notes: Lock Screen Notes〔国区〕：1.1.3 → 1.1.4
-- CalenGoo Calendar〔国区〕：1.5.107 → 1.5.108
-- 用药助手 - 丁香园出品〔国区〕：16.10.1 → 17.0
-- Ananda: Binaural Beats〔美区〕：1.5.4 → 1.5.5
-- Threes!〔美区〕：3.3.1 → 3.3.2
-- Xogot：iPad & iPhone 版 Godot〔国区〕：1.7.16 → 1.7.20
-- 中国国航-凤凰知音会员的行程管家〔国区〕：7.54.1 → 7.54.2
-- 围棋大师专业版〔国区〕：1.9.12 → 1.9.13
-- 酒便利〔美区〕：首次获取该地区资料
-- 和风天气〔国区〕：3.6.3 → 3.6.4
-- 合数-扫雷、2048、数独、数织、水排序、华容道、箭头、合集〔国区〕：1.6.5 → 1.6.7
-- 游戏盒子 - 手表游戏〔国区〕：2.9.6 → 2.9.7
+- MLB〔国区〕：26.24.0 → 26.24.1
+- Notewise〔国区〕：4.2.11 → 4.2.12
+- WEBTOON〔美区〕：26.111.0 → 26.121.0
+- SmartGym〔美区〕：8.1.2 → 8.2
+- World Clock Time Converter〔美区〕：2026.18 → 2026.19
+- 小宇宙·一起听播客〔国区〕：3.7.1 → 3.7.2
+- 斗鱼〔美区〕：8.251 → 8.263
+- Termius - Modern SSH Client〔国区〕：8.2.0 → 8.3.0
+- 问星-八字紫微六爻排盘 塔罗占卜 节气日历〔国区〕：5.1.4 → 5.1.5
+- Pillow：睡眠周期跟踪器〔美区〕：6.7.4 → 6.8
+- Prêt à Template〔美区〕：4.6.9 → 4.6.10
+- Webex〔美区〕：46.11.3 → 46.12.0
+- Signal - Private Messenger〔美区〕：8.38.1 → 8.40
+- Canva AI Photo & Video Editor〔美区〕：4.237.0 → 4.240.0
+- 像素蛋糕 - 无损精修工具〔国区〕：2.9.0 → 3.0.0
+- Timely: AI时间日程管理＆计划清单＆专注番茄钟〔国区〕：3.3.0 → 3.3.1
+- RevReel: AI Car Edits〔国区〕：1.2.2 → 1.2.3
+- 宝宝生活记录 Pro〔美区〕：6.07 → 6.10
+- Metadata Pro: EXIF Editor〔美区〕：11.4 → 11.9
+- Overcast Podcast App〔美区〕：2026.10.1 → 2026.12
+- 动森圈圈〔国区〕：2.3.9 → 2.3.10
+- 百度输入法-语音手写拼音打字皮肤〔美区〕：13.3.23 → 13.3.25
+- MultiTimer: 多个计时器〔国区〕：7.10.2 → 7.10.3
+- P-Toolkit〔国区〕：1.0.5 → 1.1
+- yoi - ins风修图工具&实况动态照片&智能抠图〔国区〕：1.24 → 1.25
+- Feelca S〔国区〕：2.1.2 → 2.1.3
+- 鼾声分析器 : 记录你的鼾声 (SnoreLab)〔国区〕：6.6.3 → 6.6.4
+- Sketchbook®〔美区〕：6.3.1 → 6.3.3
+- Audio Function Generator PRO〔美区〕：9.4.0 → 9.5.0
+- 金十数据-一个交易工具〔美区〕：6.54.2 → 6.55.0
+- 500px中国版〔国区〕：5.6.0 → 5.6.1
+- Smart Metronome & Tuner〔美区〕：18.2 → 18.4
+- 千本笔记官方版 - 手写笔记，PDF标注，白板〔国区〕：3.52.1 → 3.53.0
+- Bimostitch〔国区〕：1.4.02 → 1.4.03
+- Luminar: 专业AI照片编辑器〔国区〕：4.7.1 → 5.0
+- DuoCamera - 2Camera MultiCam〔国区〕：2.4.0 → 2.6.0
+- PureLibro阅读器-图书小说漫画神器〔国区〕：3.4 → 3.4.1
+- Calm Down Now: Panic & Anxiety〔国区〕：首次获取该地区资料
+- GoodReader PDF Editor & Viewer〔国区〕：首次获取该地区资料
 
-## 新增软件（7）
-- 爱堪舆 Pro 风水罗盘罗庚罗经指南针海拔高度｜导航
-- KiraSpark 闪闪相机｜摄影与录像
-- CSV 编辑器 - 表格编辑与搜索｜软件开发工具
-- 情绪碎碎碎｜娱乐
-- 超级月亮 - 出生时的月相｜天气
-- Calm Down Now: Panic & Anxiety｜健康健美
-- GoodReader PDF Editor & Viewer｜效率
+## 新增软件（9）
+- 任务岛：专注每一项任务｜效率
+- 专注花园：番茄钟与计时器｜效率
+- 我有事｜工具
+- MiniCheck｜效率
+- Lightroom Photo Editor & Video｜摄影与录像
+- Git client - Working Copy｜软件开发工具
+- Launcher with Multiple Widgets｜效率
+- Quotie Pro｜生活
+- Astrological Charts｜生活
 
-## 新增游戏（3）
-- 弹壳战机！｜游戏
-- Chess-Studio｜游戏
-- Solitaire Pro｜游戏
+## 新增游戏（0）
+无。
 
 ## 新增类型待同步（0）
 无。
