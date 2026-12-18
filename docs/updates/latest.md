@@ -1,170 +1,161 @@
 # 本轮抓取报告
-2026-12-18T16:31:50+00:00
+2026-12-18T20:51:02+00:00
 
 新增收录、版本更新和适配线索分开统计；不代表本站实测。
 
 ## 国区扫描范围
-候选池 14215 个 ID；本轮计划检查 605 个；分类榜单成功 28/28。
+候选池 14249 个 ID；本轮计划检查 605 个；分类榜单成功 28/28。
 候选池不等于适配数量，未完成的部分后续轮询。
 其中游戏子分类榜单成功 12/12。
 
 ## 美区扫描范围
-候选池 22101 个 ID；本轮计划检查 600 个；分类榜单成功 28/28。
+候选池 22199 个 ID；本轮计划检查 600 个；分类榜单成功 28/28。
 候选池不等于适配数量，未完成的部分后续轮询。
 其中游戏子分类榜单成功 12/12。
-Lookup 返回 591/600 个条目；网页解析 27/30。
+Lookup 返回 594/600 个条目；网页解析 30/30。
 各地区的版本说明独立保存；美区声明不代表国区已适配。
 本轮部分计划目标未返回资料或来源未完成；保留候选继续轮询，不据此推断已下架或已适配。
 
 ## 新增 App（5）
-- eZy 签名、扫描和填写文档〔国区〕｜3.7
-- 最美壁纸-手机动态主题AI壁纸〔国区〕｜5.2.3
-- GoodReader Pro PDF Editor〔美区〕｜6.1.1241
-- Verizon Protect〔美区〕｜9.4.0
-- Geofency - Time Tracking〔美区〕｜11.0
+- AutoSleep - 苹果手表睡眠监测，睡觉记录及智能闹钟〔国区〕｜7.0
+- Video to Photo Sequence〔国区〕｜2.2.3
+- Daily Wire〔美区〕｜3.6.0
+- Saving Money Box-Savings Goals〔美区〕｜3.5
+- Fitness Totals〔美区〕｜1.1.36
 
-## 已有 App 版本更新（22）
-- Koala Sampler • Beat Maker〔美区〕｜2.0.28 → 2.0.35
-- PRESETS: Filters for Pictures〔美区〕｜4.0.5 → 4.0.6
-- Oldi - Phone Camera〔国区〕｜2.0.5 → 3.0.0
-- GenK：微学习与多元主题〔国区〕｜2.7.2 → 2.7.3
-- Cadrage Director's Viewfinder〔国区〕｜6.1.4 → 6.1.5
-- Surge 5〔美区〕｜6.0.1 → 6.1.0
-- Quantumult X〔美区〕｜1.8.1 → 1.9.1
-- Sketch Ideas - Art Prompts〔美区〕｜5.5 → 5.6
-- DJ打碟专业版〔国区〕｜4.8.5 → 4.8.6
-- Habit Tracker〔美区〕｜2.15.15 → 2.15.18
-- Giftful - Wishlist & Registry〔美区〕｜3.5.2 → 3.6.1
-- Hello Aurora: Northern Lights〔美区〕｜4.7.0 → 4.8.0
-- Zoom Workplace for Intune〔美区〕｜7.2.5 → 7.2.6
-- CLEAR: Travel Day Planning App〔美区〕｜4.20.0 → 4.23.0
-- Gem - Money tracker〔美区〕｜5.1 → 5.1.1
-- 全屏浏览器 - 用得全屏才是好浏览器！〔国区〕｜10.15.0 → 10.17.0
-- KiCAD PCB Viewer〔国区〕｜1.4.7 → 1.4.8
-- Kepler Attack - Watch Game〔美区〕｜2026.2 → 2026.3
-- Coloring Watch〔美区〕｜7.3.0 → 7.3.1
-- CoinGlass - 全球市场数据分析与图表〔国区〕｜2.9.7 → 2.9.8
-- Bevel: AI健康教练〔国区〕｜3.3.3 → 3.3.4
-- 游戏盒子 - 手表游戏〔国区〕｜2.9.8 → 2.9.9
+## 已有 App 版本更新（20）
+- Craft〔美区〕｜3.7.3 → 3.7.4
+- Tiimo〔美区〕｜3.72.0 → 3.75.1
+- Wallpapers for iPhone & themes〔美区〕｜2.6.8 → 2.6.9
+- Tappy: Fidget & Self-Care Pet〔美区〕｜6.8.0 → 6.9.1
+- Sky Guide - 3D星座星图指南〔国区〕｜13.1.2 → 13.2
+- Flipin - 3分钟做成一本zine〔国区〕｜1.3.1 → 1.3.2
+- 滚动截图 for Safari〔国区〕｜1.0.13 → 1.0.14
+- Weather on the Way〔美区〕｜3.0.0 → 3.1.0
+- GitHub〔美区〕｜1.285.0 → 1.289.0
+- Clip Studio Paint for iPhone〔美区〕｜5.1.7 → 5.2.1
+- WPS Office-AI Doc, PDF, Sheet〔美区〕｜26.11.1 → 26.12.0
+- Wallpapers for iPhone - themes〔美区〕｜3.8.1 → 3.8.2
+- 动态壁纸最美壁纸-手机动态主题壁纸 - wallpaper〔国区〕｜3.0.9 → 3.1.0
+- 美国经济指标 - 美股财经数据日历〔国区〕｜1.0.26 → 1.0.27
+- 日历周数〔国区〕｜2.9 → 3.0
+- My H-E-B〔美区〕｜6.17.0 → 6.18.0
+- NetNewsWire: RSS Reader〔美区〕｜7.3.1 → 7.4
+- Magic Packet: WOL Wake-on-LAN〔美区〕｜3.6.0 → 3.6.1
+- Just Press Record〔国区〕｜52.0 → 52.1
+- MusicMath〔国区〕｜6.3 → 6.3.1
 
-## 新增或变化的适配线索（24）
-- KakaoPage〔美区〕｜7.35.0
-  证据版本：7.34.2；- Compatible with iPhone Duo - Minor bugs have been fixed
-  https://apps.apple.com/us/app/id616643813
-- 日历 - Family organizer planner〔国区〕｜5.2.5
-  证据版本：5.2.5；v5.2.5: • 支持以实时活动自动显示事件倒计时。 ----------------------------------- Timepage 现已支持 iPhone Duo。 合上时，它就是你熟悉又喜爱的那款日历。打开后，你的日程会在更大的屏幕上展开。全新的竖向导航专为 iPhone Duo 设计，界面也会随你的使用方式自动适配。 而且不只是 iPhone Duo：Timepage 现在也支持在 iPad 上使用多个窗口。将两个 Timepage 窗口并排打开，一边显示今天精确到分钟的日程，另一边显示整个月，或者按你喜欢的方式自由安排。 我们是一支由真实的人组成的小团队，非常期待听到你的反馈。欢迎发送邮件至 timepage@bonobolabs.com 和我们打个招呼。
-  https://apps.apple.com/cn/app/%E6%97%A5%E5%8E%86-family-organizer-planner/id989178902?uo=4
-- 钓鱼预录相机〔国区〕｜1.3.8
-  证据版本：1.3.0；适配 iPhone Duo
-  https://apps.apple.com/cn/app/id6744694923
-- Sketch Ideas - Art Prompts〔美区〕｜5.6
-  证据版本：5.6；Optimized for iPhone Duo with adaptive layouts and a native toolbar across dual displays. This update also brings improved custom-entry handling so your personalized prompts appear seamlessly in shuffles, widget refresh and color alignment fixes, and sharing and reliability improvements.
-  https://apps.apple.com/us/app/sketch-ideas-art-prompts/id1460774857?uo=4
-- Habit Tracker〔美区〕｜2.15.18
-  证据版本：2.15.18；- support iOS 27 & iPhone Duo - fix bugs ----- Beta Tester needed ----- If you want to help us to test new version, contact us: innergrow.app@gmail.com If your widget is not working, restart your iPhone. Our IG: Tiny Useful Apps
-  https://apps.apple.com/us/app/habit-tracker/id1438388363?uo=4
-- Cardiogram - HR Monitor〔美区〕｜11.8
-  证据版本：11.8；…you can run it for hours without cluttering your history. Better folding & tablet support Fully optimized for iPhone Duo with smooth layout and rotation handling. Plus, improved typography and scaling across iPad screens. Refinements & stability Sessions now ask to save only when under 1 minute. We also resolved background watch crashes, improved Live Activity accuracy, and fixed workout…
-  https://apps.apple.com/us/app/cardiogram-hr-monitor/id1437386558?uo=4
-- 时间规划局 - 倒计时与提醒事项〔美区〕｜6.0.3
-  证据版本：6.0.3；Countdown version 6.0.3 is officially launched. 1. Full support for iPhone Duo. 2. Fully compatible with Apple Watch. 3. Revamped all home screen and lock screen widgets: 5 styles available for lock screen widgets, and 7–9 styles for home screen widgets. 4. Optimize the age calculator module. 5. Add the liquid glass theme feature. 6. Compatible w…
-  https://apps.apple.com/us/app/countdown-reminders-and-timer/id1439723850?uo=4
-- In Season: Seasonal Produce〔国区〕｜1.6.1
-  证据版本：1.5；…learer naming (including jujube) • Ask Siri — Open produce and search the catalog with Siri and App Intents • iPhone Duo — Support for iPhone Duo and improvements for iPad, including a clearer Browse tab • Faster & smoother — Category filters above the tab bar on the latest iOS, plus overall performance improvements
-  https://apps.apple.com/cn/app/id6744747939
-- Grow - Habit Tracker〔国区〕｜2.2
-  证据版本：2.2；Grow is now on iPad, and optimised for iPhone Duo! Grow now adapts to any screen size, so your habits look great however you hold your device. Welcome, iPad Grow is available on iPad. Track your habits on the big screen, with layouts designed to make the most of the extra space. Optimised for iPhone Duo Grow now fully…
-  https://apps.apple.com/cn/app/id6744845513
-- VideoRecord: 暂停与继续录制〔美区〕｜2.2
-  证据版本：2.2；This major update brings better recording quality, a cleaner filming experience, support for iPhone Duo, and a faster video creation workflow. • Improved Recording Quality – Record and export at your selected resolution and frame rate, including 4K at 60 fps on supported devices. • iPhone Duo Support – Enjoy an adaptive interface designed for the new iPhone Duo and its f…
-  https://apps.apple.com/us/app/id618657110
-- Vox libri〔国区〕｜1.22
-  证据版本：1.22；…s reading in manual reading mode now turns the page on its own and announces the page you are on. Support for iPhone Duo: the reading screen adapts to the size of the screen, with the phone folded and unfolded. The send feedback button no longer slows down the settings screen.
-  https://apps.apple.com/cn/app/id6745276008
-- 同花顺期货通-期货行情资讯投资平台〔美区〕｜4.24.02
-  证据版本：4.24.02；适配iPad和iPhone Duo设备。
-  https://apps.apple.com/us/app/%E5%90%8C%E8%8A%B1%E9%A1%BA%E6%9C%9F%E8%B4%A7%E9%80%9A-%E8%A1%8C%E6%83%85%E8%B5%84%E8%AE%AF%E6%8A%95%E8%B5%84%E5%B9%B3%E5%8F%B0/id1453355116?uo=4
-- Talk For Me - Text to Speech〔国区〕｜3.6.1
-  证据版本：3.6.1；…ate with Current Setup" to overwrite your Work, Home, or Medical profiles in seconds. • Landscape on iPhone & iPhone Duo: Turn this on in Data & Settings > Optional Settings for a dedicated side-by-side layout—controls on the left, scrollable Custom Buttons on the right. Great with both the on-screen keyboard and wireless keyboards. • Mac Fix: The Designed for iPad version on Mac now rel…
-  https://apps.apple.com/cn/app/talk-for-me-text-to-speech/id975096888?uo=4
-- Kepler Attack - Watch Game〔美区〕｜2026.3
-  证据版本：2026.3；Special holiday mode lets you stop aliens stealing gifts (from December 1) Added support for iPhone Duo with NEW arcade mode when in seated position!
-  https://apps.apple.com/us/app/kepler-attack-watch-game/id1441234645?uo=4
-- Scrivener〔国区〕｜1.3.1
-  证据版本：1.3.2；…several minor issues in 1.3. 1.3 release notes: • Updated for iOS and iPadOS 27. • Added full support for the iPhone Duo (including access to corkboard mode when the Duo is unfolded - a feature that was previously iPad-only). • You can now save projects to, and load projects from, any location on your device - including iCloud Drive. (See the updated in-app tutorial for more information.…
-  https://apps.apple.com/cn/app/scrivener/id972387337?uo=4
-- Oilist〔国区〕｜2.6.0
-  证据版本：2.6.0；• Resolves potential incompatibility with newer devices • Full iPhone Duo Support • Resizable window and Split View on iPadOS • Enhanced performance and paint quality • Miscellaneous bug fixes and improvements
-  https://apps.apple.com/cn/app/oilist/id985497767?uo=4
-- zFuse - Video Player〔国区〕｜1.12.134
-  证据版本：1.12.134；1. 适配 iOS 27 和 iPhone Duo, 优化内外屏切换, 横屏播放和分屏布局. 2. 改进 Emby 和 Jellyfin 媒体库的搜索, 刷新和排序, 修复收藏剧集跨季顺序异常的问题. 3. 修复点击播放进度条无法跳转的问题, 改进 HDR 显示和双指缩放体验. 4. 优化电子书, PDF 阅读器和文本编辑器的布局, 修复部分文本打开时可能闪退的问题.
-  https://apps.apple.com/cn/app/zfuse-%E5%BD%B1%E9%9F%B3%E6%92%AD%E6%94%BE%E5%99%A8/id1009747025?uo=4
-- Kode QR〔国区〕｜2.0.1
-  证据版本：2.0.1；支持 iPhone Duo
-  https://apps.apple.com/cn/app/kode-qr/id1035557188?uo=4
-- intoLive - Live Wallpapers〔国区〕｜4.5.0
-  证据版本：4.5.0；- 现在可以用更长的视频片段制作动态锁屏壁纸了。 - 选择“主要照片”后，你可以更精确地设置锁屏动画从哪一帧开始播放。 - 现已支持 iPhone Duo。 - 修复了错误并提升了易用性。 intoLive 持续改进，致力于提供更好的编辑体验和更稳定的服务。如有任何反馈或问题，请随时前往 [intoLive 常见问题(FAQ) > 联系我们] 与我们联系。
-  https://apps.apple.com/cn/app/intolive-%E5%AE%9E%E5%86%B5%E5%A3%81%E7%BA%B8%E5%88%B6%E4%BD%9C%E5%99%A8/id1061859052?uo=4
-- eZy 签名、扫描和填写文档〔国区〕｜3.7
-  证据版本：3.7；签署文档变得更简单了！ • 可为同一份文档添加多位签署人。 • 可为特定签署人指定自定义字段。 • 享受更顺畅、更有条理的签署流程。 • 性能优化与问题修复。 • 支持 iPhone Duo。
-  https://apps.apple.com/cn/app/ezy-%E7%AD%BE%E5%90%8D-%E6%89%AB%E6%8F%8F%E5%92%8C%E5%A1%AB%E5%86%99%E6%96%87%E6%A1%A3/id971648827?uo=4
-- 最美壁纸-手机动态主题AI壁纸〔国区〕｜5.2.3
-  证据版本：5.2.3；1.全面适配iPhone Duo 2.优化 App 使用体验 3.修复已知的问题
-  https://apps.apple.com/cn/app/%E6%9C%80%E7%BE%8E%E5%A3%81%E7%BA%B8-%E6%89%8B%E6%9C%BA%E5%8A%A8%E6%80%81%E4%B8%BB%E9%A2%98ai%E5%A3%81%E7%BA%B8/id1003706884?uo=4
-- GoodReader Pro PDF Editor〔美区〕｜6.1.1241
-  证据版本：6.1.1241；New Features: • iPhone Duo compatibility, including Split Screen in unfolded mode. • Independent File Tabs for separate windows. Other Improvements and Bug Fixes: • PDF Reflow - page previews can now be disabled. • Read Out Loud ("Speak") can now read PDF and TXT files on a locked device. • Bett…
-  https://apps.apple.com/us/app/goodreader-pro-pdf-editor/id1451012117?uo=4
-- Verizon Protect〔美区〕｜9.4.0
-  证据版本：9.4.0；*Optimized homepage layout designed for iPhone Duo displays *Helpful reminders when your saved IDs and passports are approaching expiration
-  https://apps.apple.com/us/app/verizon-protect/id1453880000?uo=4
-- Geofency - Time Tracking〔美区〕｜11.0
-  证据版本：10.9；…no events. • Improved welcome screens, a new app icon, refined iPhone and iPad layouts, and optimizations for iPhone Duo. • Reorganized Settings with "Privacy & Security" and "Places", plus a redesigned tip jar with a thank-you after each tip. • Updated translations, including Siri prompts and answers in Japanese, Turkish and Brazilian Portuguese. FIXES • Fixed Siri clock-out and status …
-  https://apps.apple.com/us/app/id615538630
+## 新增或变化的适配线索（20）
+- Tappy: Fidget & Self-Care Pet〔美区〕｜6.9.1
+  证据版本：6.9.1；…lestones together. • A new Daily Adventure widget, plus Live Activities for timed quests. • Added support for iPhone Duo. Prefer the original Tappy? Tap More > Switch to Classic Tappy on the home screen.
+  https://apps.apple.com/us/app/tappy-fidget-self-care-pet/id1492017640?uo=4
+- 小宇宙·一起听播客〔美区〕｜3.7.3
+  证据版本：3.7.3；… - 大量体验优化与问题修复 近期更新 - 语音动态默认持久可见，可选48小时后消失 - 语音动态可以长按倍速播放 - 可以在设置中关闭“下载单集完播后自动删除” - 视频播客可以在播放页直接展示特定时点的评论 - 支持iPhone Duo
+  https://apps.apple.com/us/app/%E5%B0%8F%E5%AE%87%E5%AE%99-%E4%B8%80%E8%B5%B7%E5%90%AC%E6%92%AD%E5%AE%A2/id1488894313?uo=4
+- 斗地主经典版-单机游戏欢乐版棋牌残局闯关〔国区〕｜9.0.13
+  证据版本：9.0.13；斗地主经典版，完美单机！ 强力AI随时开局，支持单机无网络！ 多人对战，海量玩法！ 适配 iphone duo，横竖屏切换！ 优化iWatch玩法，新增手表新玩法！ 修复已知问题，优化性能！
+  https://apps.apple.com/cn/app/%E6%96%97%E5%9C%B0%E4%B8%BB%E7%BB%8F%E5%85%B8%E7%89%88-%E5%8D%95%E6%9C%BA%E6%B8%B8%E6%88%8F%E6%AC%A2%E4%B9%90%E7%89%88%E6%A3%8B%E7%89%8C%E6%AE%8B%E5%B1%80%E9%97%AF%E5%85%B3/id1102002812?uo=4
+- Oblique Strategies SE〔国区〕｜11.3
+  证据版本：11.3；Crafted to perfection. Introducing iPhone Duo support for a seamless, perfectly balanced creative experience. This update brings specialized iPhone Duo support, tailoring the interface for multi-device workflows and side-by-side inspiration. Combined with minor layout refinements and enhanced visual clarity throug…
+  https://apps.apple.com/cn/app/oblique-strategies-se/id1104927011?uo=4
+- Bikemap: Bicycle Tracker & GPS〔美区〕｜33.0.0
+  证据版本：33.0.0；…kly and easily by dragging waypoints directly on the map. * Unfold for even bigger maps: Bikemap now supports iPhone Duo. Update now and enjoy the ride!
+  https://apps.apple.com/us/app/id625759466
+- Wallpapers for iPhone - themes〔美区〕｜3.8.2
+  证据版本：3.8.2；Optimization for iPhone Duo, bug fixes & other improvements
+  https://apps.apple.com/us/app/wallpapers-for-iphone-themes/id1474134013?uo=4
+- ReelMe: AI Photo & Video〔国区〕｜4.12.0
+  证据版本：4.10.1；全新“印品工坊”：将您的 AI 创作转化为实物印刷品或礼品，直接送货上门。现已针对 iPhone Duo 完成优化。
+  https://apps.apple.com/cn/app/id6745781406
+- Magic Packet: WOL Wake-on-LAN〔美区〕｜3.6.1
+  证据版本：3.6.1；…ist in Settings - Group actions: select several hosts and wake, sleep or shut them down at once - Support for iPhone Duo and landscape orientation on iPhone: the list and host screen adapt to any screen width - Fixed the host check while editing and made status tracking start faster If you enjoy the app, I’d greatly appreciate your review!
+  https://apps.apple.com/us/app/magic-packet-wol-wake-on-lan/id1488937601?uo=4
+- 悦拜-全网购物领优惠券返利省钱助手〔美区〕｜5.1.9
+  证据版本：5.1.9；适配iphone duo 提升用户体验
+  https://apps.apple.com/us/app/%E6%82%A6%E6%8B%9C-%E5%85%A8%E7%BD%91%E8%B4%AD%E7%89%A9%E9%A2%86%E4%BC%98%E6%83%A0%E5%88%B8%E8%BF%94%E5%88%A9%E7%9C%81%E9%92%B1%E5%8A%A9%E6%89%8B/id1467168365?uo=4
+- i临帖-赵孟頫三门记〔美区〕｜4.0
+  证据版本：4.0；…放、移動。 - 改善紋理筆觸的 Apple Pencil 收筆效果，寫捺時從按筆到出鋒過渡更平順。調整生紙上的濕墨暈染，墨量較高時更容易看出筆緣洇開。 - 更新快捷製印與印石效果，可在社區發帖時直接選印、鈐印。 - 支持iPhone Duo。
+  https://apps.apple.com/us/app/i%E4%B8%B4%E5%B8%96-%E8%B5%B5%E5%AD%9F%E9%A0%AB%E4%B8%89%E9%97%A8%E8%AE%B0/id1483415364?uo=4
+- 录屏-屏幕录制直播视频录制&小熊游戏变声手机录屏软件〔美区〕｜3.7.4.1
+  证据版本：3.7.4.1；Thank you for choosing V Recorder! This update includes: - Added support for iPhone Duo. If you have any questions, please feel free to contact us at any time via "Settings > Help & Feedback" within the app. We would be delighted to assist you.
+  https://apps.apple.com/us/app/screen-recorder-video-recorder/id1489145709?uo=4
+- 甲骨文学学看〔美区〕｜2.0
+  证据版本：2.0；- 每日一字 - 按主题学字 - 生字本 - 适配 iPhone Duo。展开内屏后，「每日一字」和学习入口并排显示，配对棋盘也会随屏幕大小重新排列。折叠或展开时，当前对局和已选中的字都会保留。
+  https://apps.apple.com/us/app/%E7%94%B2%E9%AA%A8%E6%96%87%E5%AD%A6%E5%AD%A6%E7%9C%8B/id1490205703?uo=4
+- Channels for HDHomeRun!〔国区〕｜7.5.0
+  证据版本：7.5.0；iPhone Duo support is here! Along with it are gorgeous and insanely customizable Heroes at the top of all your main sections. Set what they show, set how many are there, or just plain turn them off! - NEW: iPhone Duo support - NEW: Tabs are back for iOS and iPadOS - NEW: Configur…
+  https://apps.apple.com/cn/app/channels-for-hdhomerun/id1117689474?uo=4
+- Moon Phases and Lunar Calendar〔国区〕｜2.9.47
+  证据版本：2.9.47；新增对 iPhone Duo 的支持。
+  https://apps.apple.com/cn/app/%E6%9C%88%E7%9B%B8%E7%9B%88%E4%BA%8F%E4%B8%8E%E6%9C%88%E7%90%83%E7%9B%B8%E4%BD%8D%E9%A2%84%E6%B5%8B/id1126370589?uo=4
+- Whiteboard: just draw together〔国区〕｜3.0
+  证据版本：3.0.1；…ng Whiteboard. Here's what's new in this version :) Please keep the feedback coming y'all! Enjoy. CHANGELOG * iPhone Duo compatibility in Whiteboard 3 * Manage Creator Kit subscription in Whiteboard 3 * Fixed keyboard shortcuts and added a few more * Create your own galleries and challenges in Whiteboard 3 2.0 Additions and Improvements * Introducing SharePlay drawing, draw with others o…
+  https://apps.apple.com/cn/app/whiteboard-just-draw-together/id1160517834?uo=4
+- AutoSleep - 苹果手表睡眠监测，睡觉记录及智能闹钟〔国区〕｜7.0
+  证据版本：7.0；AutoSleep 十周年，现已为 iPhone Duo 打造。 · iPhone Duo：每个界面都为大尺寸内屏重新设计，睡眠图表更宽，并排显示更多卡片，并支持侧边导航。 · 每日通知：可选择是否包含睡眠燃料和就绪状态。 · 所有界面针对各种 iPhone 尺寸全面焕新。 完整详情请查看 AutoSleep 设置中的“新功能”页面。 感谢十年来的支持。请花一点时间在 App Store 为我们评分，这对我们帮助很大！
+  https://apps.apple.com/cn/app/autosleep-%E8%8B%B9%E6%9E%9C%E6%89%8B%E8%A1%A8%E7%9D%A1%E7%9C%A0%E7%9B%91%E6%B5%8B-%E7%9D%A1%E8%A7%89%E8%AE%B0%E5%BD%95%E5%8F%8A%E6%99%BA%E8%83%BD%E9%97%B9%E9%92%9F/id1164801111?uo=4
+- Video to Photo Sequence〔国区〕｜2.2.3
+  证据版本：2.0.1；我们采用 Liquid Glass 重新设计了界面，加大了页面标题，将玻璃按钮放在顶部，并将“照片序列”选项放入底部标签栏。 • 支持 iPhone Duo 的内外屏，内屏可竖屏或横屏使用。控件位于屏幕边缘，折叠或展开时会保留当前操作状态。 • iPad 布局适配大屏，并支持调整窗口大小。应用按钮不会与窗口控件重叠。 • 在新的“设置”页面中更改语言，整个应用会随之切换。我们也修订了七种语言的译文。 • 打开应用时会播放新的标志动画。 • 选择“生成”后，视频会停止播放。“升级到 Pro”对话框现已居中显示，清除关键帧的按钮在播放时不再闪烁。
+  https://apps.apple.com/cn/app/id6745995956
+- Daily Wire〔美区〕｜3.6.0
+  证据版本：3.6.0；… CarPlay, Host profiles with following, trending Shorts, and offline downloads! What’s New: Optimizations for iPhone Duo and Liquid Glass display UI enhancements for a more intuitive experience Performance upgrades for improved app stability Update now and explore the latest from Daily Wire!
+  https://apps.apple.com/us/app/daily-wire/id1477317200?uo=4
+- Saving Money Box-Savings Goals〔美区〕｜3.5
+  证据版本：3.5；Adapted for iPhone Duo and fixed multiple functions.
+  https://apps.apple.com/us/app/saving-money-box-savings-goals/id1483021088?uo=4
+- Fitness Totals〔美区〕｜1.1.36
+  证据版本：1.1.36；We've got a big update with a fresh redesign and native support for iPhone Duo! The update includes: - Updated the app with a Liquid Glass design, activity-colored icons, and a new default app icon (the classic blue icon is still available in Settings). - Added native iPhone Duo support with side-by-side split view on the inner display and book-m…
+  https://apps.apple.com/us/app/fitness-totals/id1493350670?uo=4
 
 ## 地区商店资料变化（不等于新增 App 或已适配）
-- Notewise〔国区〕：4.2.12 → 4.2.13
-- 每日英语阅读〔美区〕：26.10.2 → 26.11.0
-- Koala Sampler • Beat Maker〔美区〕：2.0.28 → 2.0.35
-- PRESETS: Filters for Pictures〔美区〕：4.0.5 → 4.0.6
-- Color Wheel〔美区〕：13.2 → 13.4
-- 训记 - 训练计划专家〔美区〕：7.00.424 → 8.00.006
-- Oldi - Phone Camera〔国区〕：2.0.5 → 3.0.0
-- GenK：微学习与多元主题〔国区〕：2.7.2 → 2.7.3
-- Cadrage Director's Viewfinder〔国区〕：6.1.4 → 6.1.5
-- Phone Buddy Phone Lost Alert〔美区〕：7.9.0 → 7.9.1
-- Surge 5〔美区〕：6.0.1 → 6.1.0
-- Quantumult X〔美区〕：1.8.1 → 1.9.1
-- Sketch Ideas - Art Prompts〔美区〕：5.5 → 5.6
-- DJ打碟专业版〔国区〕：4.8.5 → 4.8.6
-- Habit Tracker〔美区〕：2.15.15 → 2.15.18
-- Giftful - Wishlist & Registry〔美区〕：3.5.2 → 3.6.1
-- Hello Aurora: Northern Lights〔美区〕：4.7.0 → 4.8.0
-- Zoom Workplace for Intune〔美区〕：7.2.5 → 7.2.6
-- Cardiogram - HR Monitor〔美区〕：11.7 → 11.8
-- 时间规划局 - 倒计时与提醒事项〔美区〕：6.0.1 → 6.0.3
-- Marvis Pro〔美区〕：11.1 → 11.2
-- Gear 浏览器 - AI 智能翻译&独家支持扩展与油猴脚本〔美区〕：7.5.2 → 7.5.5
-- 极影相机 - 口袋中的专业相机〔美区〕：5.4.9 → 5.5.1
-- 醒目视力表〔美区〕：4.0.1 → 4.0.5
-- CLEAR: Travel Day Planning App〔美区〕：4.20.0 → 4.23.0
-- Gem - Money tracker〔美区〕：5.1 → 5.1.1
-- 全屏浏览器 - 用得全屏才是好浏览器！〔国区〕：10.15.0 → 10.17.0
-- 同花顺期货通-期货行情资讯投资平台〔美区〕：4.24.01 → 4.24.02
-- KiCAD PCB Viewer〔国区〕：1.4.7 → 1.4.8
-- Kepler Attack - Watch Game〔美区〕：2026.2 → 2026.3
-- Coloring Watch〔美区〕：7.3.0 → 7.3.1
-- 和风天气〔美区〕：首次获取该地区资料
-- CoinGlass - 全球市场数据分析与图表〔国区〕：2.9.7 → 2.9.8
-- Bevel: AI健康教练〔国区〕：3.3.3 → 3.3.4
-- 游戏盒子 - 手表游戏〔国区〕：2.9.8 → 2.9.9
-- Listapp〔国区〕：首次获取该地区资料
+- Craft〔美区〕：3.7.3 → 3.7.4
+- Tiimo〔美区〕：3.72.0 → 3.75.1
+- Bluebird 番茄钟 & 专注计时器〔美区〕：3.15.2 → 3.15.3
+- iReal Pro〔国区〕：2026.12 → 2026.12.1
+- Wallpapers for iPhone & themes〔美区〕：2.6.8 → 2.6.9
+- Tappy: Fidget & Self-Care Pet〔美区〕：6.8.0 → 6.9.1
+- Sky Guide - 3D星座星图指南〔国区〕：13.1.2 → 13.2
+- OffScreen - 自律番茄钟，不做手机控〔美区〕：3.22.6 → 3.22.7
+- Haptics - Test Haptic Feedback〔美区〕：3.3 → 3.3.1
+- 天文通 - 星图、观星指数、极光天象、星空指南〔美区〕：3.8.0 → 3.8.4
+- 小宇宙·一起听播客〔美区〕：3.6.1 → 3.7.3
+- 大家的日本语 初级 第二版〔美区〕：2.0 → 3.1
+- Health Export CSV〔美区〕：3.14.0 → 3.15.0
+- Flipin - 3分钟做成一本zine〔国区〕：1.3.1 → 1.3.2
+- 滚动截图 for Safari〔国区〕：1.0.13 → 1.0.14
+- Feelca〔美区〕：3.3.5 → 3.4.0
+- Weather on the Way〔美区〕：3.0.0 → 3.1.0
+- GitHub〔美区〕：1.285.0 → 1.289.0
+- Clip Studio Paint for iPhone〔美区〕：5.1.7 → 5.2.1
+- WPS Office-AI Doc, PDF, Sheet〔美区〕：26.11.1 → 26.12.0
+- Wallpapers for iPhone - themes〔美区〕：3.8.1 → 3.8.2
+- 分贝测试仪-噪音测试神器〔美区〕：2.0.0 → 2.0.2
+- 2Do: 待办事项清单与任务管理〔美区〕：4.3.8 → 4.3.9
+- a-Shell〔美区〕：2.4.0 → 2.4.1
+- NanoType - Keyboard for Watch〔国区〕：1.2 → 1.2.1
+- 动态壁纸最美壁纸-手机动态主题壁纸 - wallpaper〔国区〕：3.0.9 → 3.1.0
+- 美国经济指标 - 美股财经数据日历〔国区〕：1.0.26 → 1.0.27
+- 日历周数〔国区〕：2.9 → 3.0
+- Ace Budget 3〔国区〕：4.9 → 4.10
+- My H-E-B〔美区〕：6.17.0 → 6.18.0
+- NetNewsWire: RSS Reader〔美区〕：7.3.1 → 7.4
+- Magic Packet: WOL Wake-on-LAN〔美区〕：3.6.0 → 3.6.1
+- Just Press Record〔国区〕：52.0 → 52.1
+- 悦拜-全网购物领优惠券返利省钱助手〔美区〕：首次获取该地区资料
+- i临帖-赵孟頫三门记〔美区〕：首次获取该地区资料
+- 录屏-屏幕录制直播视频录制&小熊游戏变声手机录屏软件〔美区〕：首次获取该地区资料
+- 甲骨文学学看〔美区〕：首次获取该地区资料
+- MusicMath〔国区〕：6.3 → 6.3.1
+- Whiteboard: just draw together〔国区〕：3.0 → 3.0.1
+- GoodReader Pro PDF Editor〔国区〕：首次获取该地区资料
+- Geofency - Time Tracking〔国区〕：首次获取该地区资料
 
 ## 新增软件（5）
-- eZy 签名、扫描和填写文档｜商务
-- 最美壁纸-手机动态主题AI壁纸｜工具
-- GoodReader Pro PDF Editor｜效率
-- Verizon Protect｜工具
-- Geofency - Time Tracking｜工具
+- AutoSleep - 苹果手表睡眠监测，睡觉记录及智能闹钟｜健康健美
+- Video to Photo Sequence｜体育
+- Daily Wire｜新闻
+- Saving Money Box-Savings Goals｜财务
+- Fitness Totals｜健康健美
 
 ## 新增游戏（0）
 无。
