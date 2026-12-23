@@ -1,52 +1,535 @@
 {
-  "time": "2026-12-23T02:46:26+00:00",
+  "time": "2026-12-23T10:38:56+00:00",
   "added": [
     {
-      "id": "signal-6807807280",
-      "name": "CAD画图-CAD制图绘图编辑器",
-      "version": "1.1.6",
-      "appStoreUrl": "https://apps.apple.com/cn/app/cad%E7%94%BB%E5%9B%BE-cad%E5%88%B6%E5%9B%BE%E7%BB%98%E5%9B%BE%E7%BC%96%E8%BE%91%E5%99%A8/id6807807280?uo=4",
+      "id": "signal-6823233455",
+      "name": "Huemoji：压力与专注电量",
+      "version": "2.0",
+      "appStoreUrl": "https://apps.apple.com/cn/app/huemoji-%E5%8E%8B%E5%8A%9B%E4%B8%8E%E4%B8%93%E6%B3%A8%E7%94%B5%E9%87%8F/id6823233455?uo=4",
       "status": "unverified",
       "storefront": "cn",
       "storefronts": [
         "cn"
       ],
-      "itunesId": 6807807280,
+      "itunesId": 6823233455,
       "appType": "software",
-      "category": "图形与设计"
+      "category": "健康健美"
     },
     {
-      "id": "signal-6811341919",
-      "name": "Decalcomanie - 对折绘画",
-      "version": "1.0.2",
-      "appStoreUrl": "https://apps.apple.com/cn/app/decalcomanie-%E5%AF%B9%E6%8A%98%E7%BB%98%E7%94%BB/id6811341919?uo=4",
-      "status": "unverified",
-      "storefront": "cn",
-      "storefronts": [
-        "cn"
-      ],
-      "itunesId": 6811341919,
-      "appType": "software",
-      "category": "图形与设计"
-    },
-    {
-      "id": "signal-6812947086",
-      "name": "GuitarTune - 精准调音，模拟吉他调音器",
+      "id": "signal-6823888939",
+      "name": "粑粑了吗 - 记录宝宝拉便便",
       "version": "1.3",
-      "appStoreUrl": "https://apps.apple.com/cn/app/guitartune-%E7%B2%BE%E5%87%86%E8%B0%83%E9%9F%B3-%E6%A8%A1%E6%8B%9F%E5%90%89%E4%BB%96%E8%B0%83%E9%9F%B3%E5%99%A8/id6812947086?uo=4",
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E7%B2%91%E7%B2%91%E4%BA%86%E5%90%97-%E8%AE%B0%E5%BD%95%E5%AE%9D%E5%AE%9D%E6%8B%89%E4%BE%BF%E4%BE%BF/id6823888939?uo=4",
       "status": "unverified",
       "storefront": "cn",
       "storefronts": [
         "cn"
       ],
-      "itunesId": 6812947086,
+      "itunesId": 6823888939,
+      "appType": "software",
+      "category": "生活"
+    },
+    {
+      "id": "signal-6824148580",
+      "name": "时隔",
+      "version": "4.0",
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E6%97%B6%E9%9A%94/id6824148580?uo=4",
+      "status": "unverified",
+      "storefront": "cn",
+      "storefronts": [
+        "cn"
+      ],
+      "itunesId": 6824148580,
+      "appType": "software",
+      "category": "生活"
+    },
+    {
+      "id": "signal-6829849288",
+      "name": "Largo: 全宽网页",
+      "version": "1.3",
+      "appStoreUrl": "https://apps.apple.com/cn/app/largo-%E5%85%A8%E5%AE%BD%E7%BD%91%E9%A1%B5/id6829849288?uo=4",
+      "status": "unverified",
+      "storefront": "cn",
+      "storefronts": [
+        "cn"
+      ],
+      "itunesId": 6829849288,
+      "appType": "software",
+      "category": "工具"
+    },
+    {
+      "id": "signal-6756539759",
+      "name": "CapMusic：照片生成音乐歌单",
+      "version": "1.1.1",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id6756539759",
+      "status": "unverified",
+      "storefront": "cn",
+      "storefronts": [
+        "cn"
+      ],
+      "itunesId": 6756539759,
       "appType": "software",
       "category": "音乐"
     },
     {
+      "id": "signal-6756928654",
+      "name": "无恙时光记 - 农历万年历",
+      "version": "1.12.3",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id6756928654",
+      "status": "unverified",
+      "storefront": "cn",
+      "storefronts": [
+        "cn"
+      ],
+      "itunesId": 6756928654,
+      "appType": "software",
+      "category": "生活"
+    },
+    {
+      "id": "signal-6801988976",
+      "name": "Schematic: How Things Work",
+      "version": "1.4.0",
+      "appStoreUrl": "https://apps.apple.com/us/app/schematic-how-things-work/id6801988976?uo=4",
+      "status": "unverified",
+      "storefront": "us",
+      "storefronts": [
+        "us"
+      ],
+      "itunesId": 6801988976,
+      "appType": "software",
+      "category": "教育"
+    },
+    {
+      "id": "signal-711503013",
+      "name": "Simple RSS Push+ · Feed Reader",
+      "version": "2.2.3",
+      "appStoreUrl": "https://apps.apple.com/us/app/id711503013",
+      "status": "unverified",
+      "storefront": "us",
+      "storefronts": [
+        "us"
+      ],
+      "itunesId": 711503013,
+      "appType": "software",
+      "category": "新闻"
+    }
+  ],
+  "updated": [
+    {
+      "id": "watch-009",
+      "name": "百度网盘",
+      "version": "13.40.5",
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E7%99%BE%E5%BA%A6%E7%BD%91%E7%9B%98/id547166701?uo=4",
+      "status": "unverified",
+      "storefront": "cn",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 547166701,
+      "appType": "software",
+      "category": "效率",
+      "previousVersion": "13.40.0"
+    },
+    {
+      "id": "signal-743974925",
+      "name": "PDF 点睛  - 文件编辑器、阅读器和转换器",
+      "version": "7.26.6",
+      "appStoreUrl": "https://apps.apple.com/cn/app/pdf-%E7%82%B9%E7%9D%9B-%E6%96%87%E6%A1%A3%E7%BC%96%E8%BE%91%E5%99%A8-%E9%98%85%E8%AF%BB%E5%99%A8-%E6%89%AB%E6%8F%8F%E4%BB%AA-%E7%AD%BE%E5%90%8D/id743974925?uo=4",
+      "status": "unverified",
+      "storefront": "cn",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 743974925,
+      "appType": "software",
+      "category": "效率",
+      "previousVersion": "7.26.5"
+    },
+    {
+      "id": "signal-930368978",
+      "name": "钉钉",
+      "version": "9.0.20",
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E9%92%89%E9%92%89/id930368978?uo=4",
+      "status": "unverified",
+      "storefront": "cn",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 930368978,
+      "appType": "software",
+      "category": "商务",
+      "previousVersion": "9.0.18"
+    },
+    {
+      "id": "signal-1142928979",
+      "name": "Authenticator App - OneAuth",
+      "version": "4.4.6",
+      "appStoreUrl": "https://apps.apple.com/cn/app/authenticator-app-oneauth/id1142928979?uo=4",
+      "status": "unverified",
+      "storefront": "cn",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 1142928979,
+      "appType": "software",
+      "category": "工具",
+      "previousVersion": "4.4.5"
+    },
+    {
+      "id": "signal-6444737095",
+      "name": "StressWatch: AI压力监测 & 健康习惯养成",
+      "version": "3.4.13",
+      "appStoreUrl": "https://apps.apple.com/cn/app/stresswatch-ai%E5%8E%8B%E5%8A%9B%E7%9B%91%E6%B5%8B-%E5%81%A5%E5%BA%B7%E4%B9%A0%E6%83%AF%E5%85%BB%E6%88%90/id6444737095?uo=4",
+      "status": "unverified",
+      "storefront": "cn",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 6444737095,
+      "appType": "software",
+      "category": "健康健美",
+      "previousVersion": "3.4.12"
+    },
+    {
+      "id": "signal-6737597349",
+      "name": "DeepSeek - AI 智能助手",
+      "version": "2.11.1",
+      "appStoreUrl": "https://apps.apple.com/cn/app/deepseek-ai-%E6%99%BA%E8%83%BD%E5%8A%A9%E6%89%8B/id6737597349?uo=4",
+      "status": "unverified",
+      "storefront": "cn",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 6737597349,
+      "appType": "software",
+      "category": "效率",
+      "previousVersion": "2.10.3"
+    },
+    {
+      "id": "signal-1464915553",
+      "name": "训记 - 训练计划专家",
+      "version": "8.00.008",
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E8%AE%AD%E8%AE%B0-%E8%AE%AD%E7%BB%83%E8%AE%A1%E5%88%92%E4%B8%93%E5%AE%B6/id1464915553?uo=4",
+      "status": "unverified",
+      "storefront": "cn",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 1464915553,
+      "appType": "software",
+      "category": "健康健美",
+      "previousVersion": "8.00.006"
+    },
+    {
+      "id": "signal-6449542999",
+      "name": "香芋壁纸-高清壁纸与8K超清手机平板壁纸",
+      "version": "2.2.4",
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E9%A6%99%E8%8A%8B%E5%A3%81%E7%BA%B8-%E9%AB%98%E6%B8%85%E5%A3%81%E7%BA%B8%E4%B8%8E8k%E8%B6%85%E6%B8%85%E6%89%8B%E6%9C%BA%E5%B9%B3%E6%9D%BF%E5%A3%81%E7%BA%B8/id6449542999?uo=4",
+      "status": "unverified",
+      "storefront": "cn",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 6449542999,
+      "appType": "software",
+      "category": "图形与设计",
+      "previousVersion": "2.2.3"
+    },
+    {
+      "id": "signal-6818028010",
+      "name": "共话",
+      "version": "1.5.2",
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E5%85%B1%E8%AF%9D/id6818028010?uo=4",
+      "status": "unverified",
+      "storefront": "cn",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 6818028010,
+      "appType": "software",
+      "category": "图书",
+      "previousVersion": "1.5.1"
+    },
+    {
+      "id": "signal-1584095090",
+      "name": "2Camera 双摄相机 DualShot Recorder",
+      "version": "1.6.8",
+      "appStoreUrl": "https://apps.apple.com/cn/app/2camera-%E5%8F%8C%E6%91%84%E7%9B%B8%E6%9C%BA-dualshot-recorder/id1584095090?uo=4",
+      "status": "unverified",
+      "storefront": "cn",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 1584095090,
+      "appType": "software",
+      "category": "摄影与录像",
+      "previousVersion": "1.6.7"
+    },
+    {
+      "id": "signal-6766130217",
+      "name": "Orca IDE",
+      "version": "0.0.82",
+      "appStoreUrl": "https://apps.apple.com/cn/app/orca-ide/id6766130217?uo=4",
+      "status": "unverified",
+      "storefront": "cn",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 6766130217,
+      "appType": "software",
+      "category": "软件开发工具",
+      "previousVersion": "0.0.81"
+    },
+    {
+      "id": "signal-1483319712",
+      "name": "全民找茬 - 正版唯美画风",
+      "version": "2.3.1",
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E5%85%A8%E6%B0%91%E6%89%BE%E8%8C%AC-%E6%AD%A3%E7%89%88%E5%94%AF%E7%BE%8E%E7%94%BB%E9%A3%8E/id1483319712?uo=4",
+      "status": "unverified",
+      "storefront": "cn",
+      "storefronts": [
+        "cn"
+      ],
+      "itunesId": 1483319712,
+      "appType": "game",
+      "category": "游戏",
+      "previousVersion": "2.3.0"
+    },
+    {
+      "id": "signal-6502886443",
+      "name": "FlexiAlarm: 智能闹钟",
+      "version": "4.2.3",
+      "appStoreUrl": "https://apps.apple.com/cn/app/flexialarm-%E8%8B%B9%E6%9E%9C%E6%89%8B%E8%A1%A8%E6%99%BA%E8%83%BD%E9%97%B9%E9%92%9F/id6502886443?uo=4",
+      "status": "unverified",
+      "storefront": "cn",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 6502886443,
+      "appType": "software",
+      "category": "健康健美",
+      "previousVersion": "4.2.2"
+    },
+    {
+      "id": "signal-6800568794",
+      "name": "RevReel: AI Car Edits",
+      "version": "1.2.3",
+      "appStoreUrl": "https://apps.apple.com/us/app/revreel-ai-car-edits/id6800568794?uo=4",
+      "status": "unverified",
+      "storefront": "us",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 6800568794,
+      "appType": "software",
+      "category": "图形与设计",
+      "previousVersion": "1.2.0"
+    },
+    {
+      "id": "signal-6802709530",
+      "name": "Squawster - Police Scanner",
+      "version": "1.0.17",
+      "appStoreUrl": "https://apps.apple.com/us/app/squawster-police-scanner/id6802709530?uo=4",
+      "status": "unverified",
+      "storefront": "us",
+      "storefronts": [
+        "us"
+      ],
+      "itunesId": 6802709530,
+      "appType": "software",
+      "category": "新闻",
+      "previousVersion": "1.0.16"
+    },
+    {
+      "id": "signal-539397400",
+      "name": "nPlayer Plus",
+      "version": "3.14.2",
+      "appStoreUrl": "https://apps.apple.com/cn/app/nplayer-plus/id539397400?uo=4",
+      "status": "unverified",
+      "storefront": "cn",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 539397400,
+      "appType": "software",
+      "category": "娱乐",
+      "previousVersion": "3.14.1"
+    },
+    {
+      "id": "signal-6809077779",
+      "name": "LAB Cam Pro",
+      "version": "1.0.5",
+      "appStoreUrl": "https://apps.apple.com/us/app/lab-cam-pro/id6809077779?uo=4",
+      "status": "unverified",
+      "storefront": "us",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 6809077779,
+      "appType": "software",
+      "category": "摄影与录像",
+      "previousVersion": "1.0.4"
+    },
+    {
+      "id": "signal-6742344212",
+      "name": "六爻起卦",
+      "version": "1.4.0",
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E5%85%AD%E7%88%BB%E8%B5%B7%E5%8D%A6-%E5%AF%BB%E7%8E%84-%E6%98%93%E7%BB%8F%E5%8D%A0%E5%8D%9C-%E5%85%AB%E5%AD%97%E6%8E%92%E7%9B%98%E4%B8%8E%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B0/id6742344212?uo=4",
+      "status": "unverified",
+      "storefront": "cn",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 6742344212,
+      "appType": "software",
+      "category": "参考资料",
+      "previousVersion": "1.3.0"
+    },
+    {
+      "id": "signal-948944368",
+      "name": "全屏浏览器 - 用得全屏才是好浏览器！",
+      "version": "10.18.0",
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E5%85%A8%E5%B1%8F%E6%B5%8F%E8%A7%88%E5%99%A8-%E7%94%A8%E5%BE%97%E5%85%A8%E5%B1%8F%E6%89%8D%E6%98%AF%E5%A5%BD%E6%B5%8F%E8%A7%88%E5%99%A8/id948944368?uo=4",
+      "status": "unverified",
+      "storefront": "cn",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 948944368,
+      "appType": "software",
+      "category": "工具",
+      "previousVersion": "10.17.0"
+    },
+    {
+      "id": "signal-960672631",
+      "name": "友空间",
+      "version": "8.5.4",
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E5%8F%8B%E7%A9%BA%E9%97%B4/id960672631?uo=4",
+      "status": "unverified",
+      "storefront": "cn",
+      "storefronts": [
+        "cn"
+      ],
+      "itunesId": 960672631,
+      "appType": "software",
+      "category": "商务",
+      "previousVersion": "8.5.3"
+    },
+    {
+      "id": "signal-6446162922",
+      "name": "原迹笔记",
+      "version": "2.0.7",
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E5%8E%9F%E8%BF%B9%E7%AC%94%E8%AE%B0/id6446162922?uo=4",
+      "status": "unverified",
+      "storefront": "cn",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 6446162922,
+      "appType": "software",
+      "category": "效率",
+      "previousVersion": "2.0.6"
+    },
+    {
+      "id": "signal-6761716457",
+      "name": "喝点儿",
+      "version": "2.0.53",
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E5%96%9D%E7%82%B9%E5%84%BF/id6761716457?uo=4",
+      "status": "unverified",
+      "storefront": "cn",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 6761716457,
+      "appType": "software",
+      "category": "美食佳饮",
+      "previousVersion": "2.0.52"
+    },
+    {
+      "id": "signal-361964929",
+      "name": "中国国航-凤凰知音会员的行程管家",
+      "version": "7.54.3",
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E4%B8%AD%E5%9B%BD%E5%9B%BD%E8%88%AA-%E5%87%A4%E5%87%B0%E7%9F%A5%E9%9F%B3%E4%BC%9A%E5%91%98%E7%9A%84%E8%A1%8C%E7%A8%8B%E7%AE%A1%E5%AE%B6/id361964929?uo=4",
+      "status": "unverified",
+      "storefront": "cn",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 361964929,
+      "appType": "software",
+      "category": "旅游",
+      "previousVersion": "7.54.2"
+    },
+    {
+      "id": "signal-419805549",
+      "name": "万年历-日历天气黄历农历查询工具",
+      "version": "7.6.2",
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E4%B8%87%E5%B9%B4%E5%8E%86-%E6%97%A5%E5%8E%86%E5%A4%A9%E6%B0%94%E9%BB%84%E5%8E%86%E5%86%9C%E5%8E%86%E6%9F%A5%E8%AF%A2%E5%B7%A5%E5%85%B7/id419805549?uo=4",
+      "status": "unverified",
+      "storefront": "cn",
+      "storefronts": [
+        "cn"
+      ],
+      "itunesId": 419805549,
+      "appType": "software",
+      "category": "工具",
+      "previousVersion": "7.6.1"
+    },
+    {
+      "id": "signal-477793710",
+      "name": "Virtual Scoreboard: 记分器",
+      "version": "5.0.3",
+      "appStoreUrl": "https://apps.apple.com/cn/app/virtual-scoreboard-%E8%AE%B0%E5%88%86%E5%99%A8/id477793710?uo=4",
+      "status": "unverified",
+      "storefront": "cn",
+      "storefronts": [
+        "cn"
+      ],
+      "itunesId": 477793710,
+      "appType": "software",
+      "category": "体育",
+      "previousVersion": "5.0.2"
+    },
+    {
+      "id": "signal-6779474668",
+      "name": "SpeedZip解压缩：ZIP、RAR、7Z",
+      "version": "1.6.9",
+      "appStoreUrl": "https://apps.apple.com/cn/app/speedzip%E8%A7%A3%E5%8E%8B%E7%BC%A9-zip-rar-7z/id6779474668?uo=4",
+      "status": "unverified",
+      "storefront": "cn",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 6779474668,
+      "appType": "software",
+      "category": "工具",
+      "previousVersion": "1.6.8"
+    },
+    {
       "id": "signal-6813760931",
       "name": "通胜 2027",
-      "version": "12.0",
+      "version": "12.0.1",
       "appStoreUrl": "https://apps.apple.com/cn/app/%E9%80%9A%E8%83%9C-2027/id6813760931?uo=4",
       "status": "unverified",
       "storefront": "cn",
@@ -55,400 +538,106 @@
       ],
       "itunesId": 6813760931,
       "appType": "software",
-      "category": "参考资料"
-    },
-    {
-      "id": "signal-6756340346",
-      "name": "洪易奇门",
-      "version": "1.2.2",
-      "appStoreUrl": "https://apps.apple.com/cn/app/id6756340346",
-      "status": "unverified",
-      "storefront": "cn",
-      "storefronts": [
-        "cn"
-      ],
-      "itunesId": 6756340346,
-      "appType": "software",
-      "category": "参考资料"
-    },
-    {
-      "id": "signal-6756371706",
-      "name": "逻辑练习扫雷无广告·2048·数独·华容道·俄罗斯方块·数和",
-      "version": "1.7.2",
-      "appStoreUrl": "https://apps.apple.com/cn/app/id6756371706",
-      "status": "unverified",
-      "storefront": "cn",
-      "storefronts": [
-        "cn"
-      ],
-      "itunesId": 6756371706,
-      "appType": "software",
-      "category": "娱乐"
-    },
-    {
-      "id": "signal-6756437919",
-      "name": "PC View Mode for Safari",
-      "version": "1.3.20",
-      "appStoreUrl": "https://apps.apple.com/cn/app/id6756437919",
-      "status": "unverified",
-      "storefront": "cn",
-      "storefronts": [
-        "cn"
-      ],
-      "itunesId": 6756437919,
-      "appType": "software",
-      "category": "工具"
-    },
-    {
-      "id": "signal-6791312094",
-      "name": "Color My Pictures",
-      "version": "1.0.1",
-      "appStoreUrl": "https://apps.apple.com/us/app/color-my-pictures/id6791312094?uo=4",
-      "status": "unverified",
-      "storefront": "us",
-      "storefronts": [
-        "us"
-      ],
-      "itunesId": 6791312094,
-      "appType": "software",
-      "category": "娱乐"
-    },
-    {
-      "id": "signal-6797349353",
-      "name": "Combat Aces: WWI",
-      "version": "3.0",
-      "appStoreUrl": "https://apps.apple.com/us/app/combat-aces-wwi/id6797349353?uo=4",
-      "status": "unverified",
-      "storefront": "us",
-      "storefronts": [
-        "us"
-      ],
-      "itunesId": 6797349353,
-      "appType": "game",
-      "category": "游戏"
-    },
-    {
-      "id": "signal-6799457926",
-      "name": "Canopyplot: Canopy Cover",
-      "version": "4.0",
-      "appStoreUrl": "https://apps.apple.com/us/app/canopyplot-canopy-cover/id6799457926?uo=4",
-      "status": "unverified",
-      "storefront": "us",
-      "storefronts": [
-        "us"
-      ],
-      "itunesId": 6799457926,
-      "appType": "software",
-      "category": "效率"
-    }
-  ],
-  "updated": [
-    {
-      "id": "signal-997102246",
-      "name": "Spark Mail: AI 邮件助手",
-      "version": "3.20.16",
-      "appStoreUrl": "https://apps.apple.com/cn/app/spark-mail-ai-%E9%82%AE%E4%BB%B6%E5%8A%A9%E6%89%8B/id997102246?uo=4",
-      "status": "unverified",
-      "storefront": "cn",
-      "storefronts": [
-        "cn",
-        "us"
-      ],
-      "itunesId": 997102246,
-      "appType": "software",
-      "category": "效率",
-      "previousVersion": "3.20.15"
-    },
-    {
-      "id": "signal-1582356757",
-      "name": "Valens - 健康小组件",
-      "version": "26.12.22",
-      "appStoreUrl": "https://apps.apple.com/cn/app/valens-%E5%81%A5%E5%BA%B7%E5%B0%8F%E7%BB%84%E4%BB%B6/id1582356757?uo=4",
-      "status": "unverified",
-      "storefront": "cn",
-      "storefronts": [
-        "cn",
-        "us"
-      ],
-      "itunesId": 1582356757,
-      "appType": "software",
-      "category": "健康健美",
-      "previousVersion": "26.11.7"
-    },
-    {
-      "id": "signal-1600837891",
-      "name": "奶酪单词-四六级考研背单词必备",
-      "version": "4.5.2",
-      "appStoreUrl": "https://apps.apple.com/cn/app/%E5%A5%B6%E9%85%AA%E5%8D%95%E8%AF%8D-%E5%9B%9B%E5%85%AD%E7%BA%A7%E8%80%83%E7%A0%94%E8%83%8C%E5%8D%95%E8%AF%8D%E5%BF%85%E5%A4%87/id1600837891?uo=4",
-      "status": "unverified",
-      "storefront": "cn",
-      "storefronts": [
-        "cn",
-        "us"
-      ],
-      "itunesId": 1600837891,
-      "appType": "software",
-      "category": "教育",
-      "previousVersion": "4.5.1"
-    },
-    {
-      "id": "signal-6470341051",
-      "name": "PhotonCam: 专业相机和照片编辑",
-      "version": "2.4.0",
-      "appStoreUrl": "https://apps.apple.com/cn/app/photoncam-%E4%B8%93%E4%B8%9A%E7%9B%B8%E6%9C%BA%E5%92%8C%E7%85%A7%E7%89%87%E7%BC%96%E8%BE%91/id6470341051?uo=4",
-      "status": "unverified",
-      "storefront": "cn",
-      "storefronts": [
-        "cn",
-        "us"
-      ],
-      "itunesId": 6470341051,
-      "appType": "software",
-      "category": "摄影与录像",
-      "previousVersion": "2.3.0"
-    },
-    {
-      "id": "community-issue-app-453691481",
-      "name": "飞猪旅行-机票酒店火车票 门票轻松预订",
-      "version": "10.0.17.106",
-      "appStoreUrl": "https://apps.apple.com/cn/app/%E9%A3%9E%E7%8C%AA%E6%97%85%E8%A1%8C-%E6%9C%BA%E7%A5%A8%E9%85%92%E5%BA%97%E7%81%AB%E8%BD%A6%E7%A5%A8%E9%97%A8%E7%A5%A8%E8%BD%BB%E6%9D%BE%E9%A2%84%E8%AE%A2/id453691481?uo=4",
-      "status": "unverified",
-      "storefront": "cn",
-      "storefronts": [
-        "cn",
-        "us"
-      ],
-      "itunesId": 453691481,
-      "appType": "software",
-      "category": "旅游",
-      "previousVersion": "10.0.16.106"
-    },
-    {
-      "id": "signal-6793744610",
-      "name": "2AM CAM",
-      "version": "2.4.13",
-      "appStoreUrl": "https://apps.apple.com/us/app/2am-cam/id6793744610?uo=4",
-      "status": "unverified",
-      "storefront": "us",
-      "storefronts": [
-        "cn",
-        "us"
-      ],
-      "itunesId": 6793744610,
-      "appType": "software",
-      "category": "摄影与录像",
-      "previousVersion": "2.4.10"
-    },
-    {
-      "id": "signal-6795639037",
-      "name": "Pocket Go",
-      "version": "1.2",
-      "appStoreUrl": "https://apps.apple.com/us/app/pocket-go/id6795639037?uo=4",
-      "status": "unverified",
-      "storefront": "us",
-      "storefronts": [
-        "us"
-      ],
-      "itunesId": 6795639037,
-      "appType": "game",
-      "category": "游戏",
-      "previousVersion": "1.1"
-    },
-    {
-      "id": "signal-1342118033",
-      "name": "看理想-看见另一种可能",
-      "version": "4.20.0",
-      "appStoreUrl": "https://apps.apple.com/cn/app/%E7%9C%8B%E7%90%86%E6%83%B3-%E7%9C%8B%E8%A7%81%E5%8F%A6%E4%B8%80%E7%A7%8D%E5%8F%AF%E8%83%BD/id1342118033?uo=4",
-      "status": "unverified",
-      "storefront": "cn",
-      "storefronts": [
-        "cn",
-        "us"
-      ],
-      "itunesId": 1342118033,
-      "appType": "software",
-      "category": "图书",
-      "previousVersion": "4.19.1"
-    },
-    {
-      "id": "signal-6800265075",
-      "name": "时光播放机",
-      "version": "2.3",
-      "appStoreUrl": "https://apps.apple.com/cn/app/%E6%97%B6%E5%85%89%E6%92%AD%E6%94%BE%E6%9C%BA/id6800265075?uo=4",
-      "status": "unverified",
-      "storefront": "cn",
-      "storefronts": [
-        "cn",
-        "us"
-      ],
-      "itunesId": 6800265075,
-      "appType": "software",
-      "category": "音乐",
-      "previousVersion": "2.1.11"
-    },
-    {
-      "id": "signal-1581732727",
-      "name": "麻将经典版-单机四川指尖红中打麻将小游戏",
-      "version": "9.52",
-      "appStoreUrl": "https://apps.apple.com/cn/app/%E9%BA%BB%E5%B0%86%E7%BB%8F%E5%85%B8%E7%89%88-%E5%8D%95%E6%9C%BA%E5%9B%9B%E5%B7%9D%E6%8C%87%E5%B0%96%E7%BA%A2%E4%B8%AD%E6%89%93%E9%BA%BB%E5%B0%86%E5%B0%8F%E6%B8%B8%E6%88%8F/id1581732727?uo=4",
-      "status": "unverified",
-      "storefront": "cn",
-      "storefronts": [
-        "cn",
-        "us"
-      ],
-      "itunesId": 1581732727,
-      "appType": "game",
-      "category": "游戏",
-      "previousVersion": "9.51"
-    },
-    {
-      "id": "signal-6796021857",
-      "name": "BBQ Buddy: Grill Log",
-      "version": "1.3.0",
-      "appStoreUrl": "https://apps.apple.com/us/app/bbq-buddy-grill-log/id6796021857?uo=4",
-      "status": "unverified",
-      "storefront": "us",
-      "storefronts": [
-        "cn",
-        "us"
-      ],
-      "itunesId": 6796021857,
-      "appType": "software",
-      "category": "美食佳饮",
-      "previousVersion": "1.1.0"
-    },
-    {
-      "id": "signal-6799736909",
-      "name": "Gravity Defied - Trial Racing",
-      "version": "1.1.2",
-      "appStoreUrl": "https://apps.apple.com/us/app/gravity-defied-trial-racing/id6799736909?uo=4",
-      "status": "unverified",
-      "storefront": "us",
-      "storefronts": [
-        "us"
-      ],
-      "itunesId": 6799736909,
-      "appType": "game",
-      "category": "游戏",
-      "previousVersion": "1.1.1"
-    },
-    {
-      "id": "signal-6791019225",
-      "name": "DuoCamera - 2Camera MultiCam",
-      "version": "2.6.1",
-      "appStoreUrl": "https://apps.apple.com/us/app/duocamera-2camera-multicam/id6791019225?uo=4",
-      "status": "unverified",
-      "storefront": "us",
-      "storefronts": [
-        "cn",
-        "us"
-      ],
-      "itunesId": 6791019225,
-      "appType": "software",
-      "category": "摄影与录像",
-      "previousVersion": "2.4.0"
-    },
-    {
-      "id": "signal-6794997442",
-      "name": "SOLO MUSE",
-      "version": "1.3.0",
-      "appStoreUrl": "https://apps.apple.com/us/app/solo-muse/id6794997442?uo=4",
-      "status": "unverified",
-      "storefront": "us",
-      "storefronts": [
-        "cn",
-        "us"
-      ],
-      "itunesId": 6794997442,
-      "appType": "software",
-      "category": "生活",
-      "previousVersion": "1.2.9"
-    },
-    {
-      "id": "signal-6738896465",
-      "name": "CapWords: 拍照学英语·AI口语教练",
-      "version": "2.0.25",
-      "appStoreUrl": "https://apps.apple.com/cn/app/capwords-%E6%8B%8D%E7%85%A7%E5%AD%A6%E8%8B%B1%E8%AF%AD-ai%E5%8F%A3%E8%AF%AD%E6%95%99%E7%BB%83/id6738896465?uo=4",
-      "status": "unverified",
-      "storefront": "cn",
-      "storefronts": [
-        "cn",
-        "us"
-      ],
-      "itunesId": 6738896465,
-      "appType": "software",
-      "category": "教育",
-      "previousVersion": "2.0.24"
-    },
-    {
-      "id": "signal-6761806680",
-      "name": "AlbumX：照片清理、相册整理与幻灯片",
-      "version": "2.7.0",
-      "appStoreUrl": "https://apps.apple.com/cn/app/albumx-%E7%85%A7%E7%89%87%E6%B8%85%E7%90%86-%E7%9B%B8%E5%86%8C%E6%95%B4%E7%90%86%E4%B8%8E%E5%B9%BB%E7%81%AF%E7%89%87/id6761806680?uo=4",
-      "status": "unverified",
-      "storefront": "cn",
-      "storefronts": [
-        "cn",
-        "us"
-      ],
-      "itunesId": 6761806680,
-      "appType": "software",
-      "category": "摄影与录像",
-      "previousVersion": "2.6.0"
+      "category": "参考资料",
+      "previousVersion": "12.0"
     }
   ],
   "signals": [
     {
-      "id": "signal-6799736909",
-      "name": "Gravity Defied - Trial Racing",
-      "version": "1.1.2",
-      "appStoreUrl": "https://apps.apple.com/us/app/gravity-defied-trial-racing/id6799736909?uo=4",
+      "id": "signal-712286167",
+      "name": "Pedometer++",
+      "version": "8.3",
+      "appStoreUrl": "https://apps.apple.com/us/app/id712286167",
       "status": "unverified",
       "storefront": "us",
       "storefronts": [
+        "cn",
         "us"
       ],
-      "itunesId": 6799736909,
-      "appType": "game",
-      "category": "游戏",
+      "itunesId": 712286167,
+      "appType": "software",
+      "category": "健康健美",
       "evidence": {
-        "type": "app_store_release_notes_mention",
-        "version": "1.1.2",
-        "excerpt": "- Fixed the lag some players were experiencing at level start - Support for iPhone Duo - Bug fixes and improvements",
-        "url": "https://apps.apple.com/us/app/gravity-defied-trial-racing/id6799736909?uo=4",
-        "date": "2026-12-14"
+        "type": "app_store_page_release_notes",
+        "version": "8.2.1",
+        "excerpt": "Support for the iPhone Duo.",
+        "url": "https://apps.apple.com/us/app/id712286167",
+        "date": "2026-10-23"
       }
     },
     {
-      "id": "signal-6756238255",
-      "name": "totododo",
-      "version": "1.1.6",
-      "appStoreUrl": "https://apps.apple.com/cn/app/id6756238255",
+      "id": "signal-6805803484",
+      "name": "爱的小事-记录情侣打卡恋爱日记纪念日恋爱清单相册记录日常",
+      "version": "2.0.0",
+      "appStoreUrl": "https://apps.apple.com/us/app/lovecheckin-couple-journal/id6805803484?uo=4",
+      "status": "unverified",
+      "storefront": "us",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 6805803484,
+      "appType": "software",
+      "category": "生活",
+      "evidence": {
+        "type": "app_store_release_notes_mention",
+        "version": "2.0.0",
+        "excerpt": "…3x3 Achievements • Remote Q&A Blind Boxes, auto-syncing iCloud Couple Space, smart DND reminders, and refined iPhone Duo & iPad adaptive navigation",
+        "url": "https://apps.apple.com/us/app/lovecheckin-couple-journal/id6805803484?uo=4",
+        "date": "2026-12-21"
+      }
+    },
+    {
+      "id": "signal-6756779887",
+      "name": "PulseZen",
+      "version": "1.4.2",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id6756779887",
       "status": "unverified",
       "storefront": "cn",
       "storefronts": [
         "cn",
         "us"
       ],
-      "itunesId": 6756238255,
+      "itunesId": 6756779887,
       "appType": "software",
-      "category": "效率",
+      "category": "健康健美",
       "evidence": {
         "type": "app_store_page_release_notes",
-        "version": "1.1.6",
-        "excerpt": "1、适配了iPhone Duo 2、优化了使用体验",
-        "url": "https://apps.apple.com/cn/app/id6756238255",
-        "date": "2026-10-25"
+        "version": "1.4.2",
+        "excerpt": "…高时提示复测和就医，偏低或心率异常也会提醒 · 同步 Apple 健康，按年龄和疾病推荐个人控制目标并显示达标率 · 支持大字体、语音输入、CSV 导出导入 · 识图更快更稳定：拍完很快出结果，识别成功率更高 · 适配 iPhone Duo：内外屏都能完整显示，展开后看得更多 升级后原有记录会自动迁移，不会丢失。",
+        "url": "https://apps.apple.com/cn/app/id6756779887",
+        "date": "2026-11-04"
+      }
+    },
+    {
+      "id": "signal-6828383349",
+      "name": "DuoFridge",
+      "version": "3.0",
+      "appStoreUrl": "https://apps.apple.com/cn/app/duofridge/id6828383349?uo=4",
+      "status": "unverified",
+      "storefront": "cn",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 6828383349,
+      "appType": "software",
+      "category": "生活",
+      "evidence": {
+        "type": "app_store_release_notes_mention",
+        "version": "3.0",
+        "excerpt": "…浮、霓虹流动等动画效果。 • 新增实况壁纸（Live Photo）功能，可将动态冰箱保存为实况照片，并设为锁屏壁纸。此功能仅适用于动态主题。 • 动态主题支持实时光影效果。在 App 内转动手机，光影会随角度变化。 • iPhone Duo 支持将内外屏画面合并保存为一张实况照片或静态照片。 • 新增饮水追踪功能，支持设置每日目标、记录饮水量和查看饮水进度。 • 新增动态饮水场景，瓶中水面轻轻晃动，环境光影自然变化，水位随饮水记录更新。 • 新增写实与卡通两种风格的饮水搭档，支持自由切换。 • 写实搭档的表情会随饮水进度变化，进度落后时，她会露出不开心的表情。 • 卡通搭档会根据饮水进度逐渐变老或变年轻。 • 新增主屏幕小组件，可查看今日饮水进度。 • 新增七天饮水挑战，累计达标可解锁更多动态壁纸，无需连续打卡。 • 优化冰箱选择页，采用 Cover Flow 布局，滑…",
+        "url": "https://apps.apple.com/cn/app/duofridge/id6828383349?uo=4",
+        "date": "2026-12-19"
       }
     },
     {
       "id": "signal-6807343245",
       "name": "猪猪存钱-每日打卡攒钱储蓄计划小金库目标养成记账本",
       "version": "1.1.1",
-      "appStoreUrl": "https://apps.apple.com/cn/app/%E7%8C%AA%E7%8C%AA%E5%AD%98%E9%92%B1-%E6%AF%8F%E6%97%A5%E6%89%93%E5%8D%A1%E6%94%92%E9%92%B1%E5%82%A8%E8%93%84%E8%AE%A1%E5%88%92%E5%B0%8F%E9%87%91%E5%BA%93%E7%9B%AE%E6%A0%87%E5%85%BB%E6%88%90%E8%AE%B0%E8%B4%A6%E6%9C%AC/id6807343245?uo=4",
+      "appStoreUrl": "https://apps.apple.com/us/app/piggy-challenge-save-daily/id6807343245?uo=4",
       "status": "unverified",
-      "storefront": "cn",
+      "storefront": "us",
       "storefronts": [
         "cn",
         "us"
@@ -459,42 +648,87 @@
       "evidence": {
         "type": "app_store_release_notes_mention",
         "version": "1.1.1",
-        "excerpt": "适配 iPhone Duo 折叠屏：展开内屏看全览，合上用外屏随手记。新增 App Store 创意素材，优化细节体验。",
-        "url": "https://apps.apple.com/cn/app/%E7%8C%AA%E7%8C%AA%E5%AD%98%E9%92%B1-%E6%AF%8F%E6%97%A5%E6%89%93%E5%8D%A1%E6%94%92%E9%92%B1%E5%82%A8%E8%93%84%E8%AE%A1%E5%88%92%E5%B0%8F%E9%87%91%E5%BA%93%E7%9B%AE%E6%A0%87%E5%85%BB%E6%88%90%E8%AE%B0%E8%B4%A6%E6%9C%AC/id6807343245?uo=4",
+        "excerpt": "Now optimized for iPhone Duo — see everything on the inner display, log savings on the outer. Polished details throughout.",
+        "url": "https://apps.apple.com/us/app/piggy-challenge-save-daily/id6807343245?uo=4",
         "date": "2026-12-18"
       }
     },
     {
-      "id": "signal-6791618022",
-      "name": "情绪碎碎碎",
-      "version": "1.2.1",
-      "appStoreUrl": "https://apps.apple.com/us/app/yellpop/id6791618022?uo=4",
+      "id": "signal-6830509796",
+      "name": "手机扫描王-全能手机扫描仪",
+      "version": "1.0.8",
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E6%89%8B%E6%9C%BA%E6%89%AB%E6%8F%8F%E7%8E%8B-%E5%85%A8%E8%83%BD%E6%89%8B%E6%9C%BA%E6%89%AB%E6%8F%8F%E4%BB%AA/id6830509796?uo=4",
+      "status": "unverified",
+      "storefront": "cn",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 6830509796,
+      "appType": "software",
+      "category": "工具",
+      "evidence": {
+        "type": "app_store_release_notes_mention",
+        "version": "1.0.8",
+        "excerpt": "导入PDF、Word文档 适配iPhone duo",
+        "url": "https://apps.apple.com/cn/app/%E6%89%8B%E6%9C%BA%E6%89%AB%E6%8F%8F%E7%8E%8B-%E5%85%A8%E8%83%BD%E6%89%8B%E6%9C%BA%E6%89%AB%E6%8F%8F%E4%BB%AA/id6830509796?uo=4",
+        "date": "2026-12-17"
+      }
+    },
+    {
+      "id": "signal-6756718632",
+      "name": "KOOBONE",
+      "version": "6.4.1",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id6756718632",
+      "status": "unverified",
+      "storefront": "cn",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 6756718632,
+      "appType": "software",
+      "category": "图书",
+      "evidence": {
+        "type": "app_store_page_release_notes",
+        "version": "6.4.1",
+        "excerpt": "* 支持后台下载 * 适配 iPhone Duo",
+        "url": "https://apps.apple.com/cn/app/id6756718632",
+        "date": "2026-12-06"
+      }
+    },
+    {
+      "id": "signal-6803774393",
+      "name": "我有事",
+      "version": "1.4",
+      "appStoreUrl": "https://apps.apple.com/us/app/imbusy-local-scenario-calls/id6803774393?uo=4",
       "status": "unverified",
       "storefront": "us",
       "storefronts": [
         "cn",
         "us"
       ],
-      "itunesId": 6791618022,
+      "itunesId": 6803774393,
       "appType": "software",
-      "category": "娱乐",
+      "category": "工具",
       "evidence": {
         "type": "app_store_release_notes_mention",
-        "version": "1.2.1",
-        "excerpt": "• Added support for the iPhone Duo outer display and its fully open and partially folded layouts. • Refined the layout in all three play modes and enlarged the timer and refresh button in Shout Mode. • Made the Back button on the score-sharing preview larger and easier to reach.",
-        "url": "https://apps.apple.com/us/app/yellpop/id6791618022?uo=4",
-        "date": "2026-12-02"
+        "version": "1.4",
+        "excerpt": "Improved support for the iPhone Duo cover display.",
+        "url": "https://apps.apple.com/us/app/imbusy-local-scenario-calls/id6803774393?uo=4",
+        "date": "2026-12-14"
       }
     },
     {
       "id": "signal-6807807280",
       "name": "CAD画图-CAD制图绘图编辑器",
       "version": "1.1.6",
-      "appStoreUrl": "https://apps.apple.com/cn/app/cad%E7%94%BB%E5%9B%BE-cad%E5%88%B6%E5%9B%BE%E7%BB%98%E5%9B%BE%E7%BC%96%E8%BE%91%E5%99%A8/id6807807280?uo=4",
+      "appStoreUrl": "https://apps.apple.com/us/app/cad-studio-dwg-viewer-editor/id6807807280?uo=4",
       "status": "unverified",
-      "storefront": "cn",
+      "storefront": "us",
       "storefronts": [
-        "cn"
+        "cn",
+        "us"
       ],
       "itunesId": 6807807280,
       "appType": "software",
@@ -502,548 +736,696 @@
       "evidence": {
         "type": "app_store_release_notes_mention",
         "version": "1.1.6",
-        "excerpt": "优化使用体验感，适配iPhone duo宣传图",
-        "url": "https://apps.apple.com/cn/app/cad%E7%94%BB%E5%9B%BE-cad%E5%88%B6%E5%9B%BE%E7%BB%98%E5%9B%BE%E7%BC%96%E8%BE%91%E5%99%A8/id6807807280?uo=4",
+        "excerpt": "Optimize user experience and adapt to iPhone duo promotional images",
+        "url": "https://apps.apple.com/us/app/cad-studio-dwg-viewer-editor/id6807807280?uo=4",
         "date": "2026-12-17"
       }
     },
     {
-      "id": "signal-6811341919",
-      "name": "Decalcomanie - 对折绘画",
-      "version": "1.0.2",
-      "appStoreUrl": "https://apps.apple.com/cn/app/decalcomanie-%E5%AF%B9%E6%8A%98%E7%BB%98%E7%94%BB/id6811341919?uo=4",
+      "id": "signal-6823233455",
+      "name": "Huemoji：压力与专注电量",
+      "version": "2.0",
+      "appStoreUrl": "https://apps.apple.com/cn/app/huemoji-%E5%8E%8B%E5%8A%9B%E4%B8%8E%E4%B8%93%E6%B3%A8%E7%94%B5%E9%87%8F/id6823233455?uo=4",
       "status": "unverified",
       "storefront": "cn",
       "storefronts": [
         "cn"
       ],
-      "itunesId": 6811341919,
+      "itunesId": 6823233455,
       "appType": "software",
-      "category": "图形与设计",
+      "category": "健康健美",
       "evidence": {
         "type": "app_store_release_notes_mention",
-        "version": "1.0.2",
-        "excerpt": "适配 iPhone Duo：合上手机即可对折纸张，再打开就能揭开画作。另有多项细节改进。",
-        "url": "https://apps.apple.com/cn/app/decalcomanie-%E5%AF%B9%E6%8A%98%E7%BB%98%E7%94%BB/id6811341919?uo=4",
-        "date": "2026-10-18"
-      }
-    },
-    {
-      "id": "signal-6812947086",
-      "name": "GuitarTune - 精准调音，模拟吉他调音器",
-      "version": "1.3",
-      "appStoreUrl": "https://apps.apple.com/cn/app/guitartune-%E7%B2%BE%E5%87%86%E8%B0%83%E9%9F%B3-%E6%A8%A1%E6%8B%9F%E5%90%89%E4%BB%96%E8%B0%83%E9%9F%B3%E5%99%A8/id6812947086?uo=4",
-      "status": "unverified",
-      "storefront": "cn",
-      "storefronts": [
-        "cn"
-      ],
-      "itunesId": 6812947086,
-      "appType": "software",
-      "category": "音乐",
-      "evidence": {
-        "type": "app_store_release_notes_mention",
-        "version": "1.3",
-        "excerpt": "新增 iPad 和 iPhone Duo 适配，优化不同屏幕尺寸下的界面布局，提升显示效果与操作体验。",
-        "url": "https://apps.apple.com/cn/app/guitartune-%E7%B2%BE%E5%87%86%E8%B0%83%E9%9F%B3-%E6%A8%A1%E6%8B%9F%E5%90%89%E4%BB%96%E8%B0%83%E9%9F%B3%E5%99%A8/id6812947086?uo=4",
-        "date": "2026-12-17"
-      }
-    },
-    {
-      "id": "signal-6813760931",
-      "name": "通胜 2027",
-      "version": "12.0",
-      "appStoreUrl": "https://apps.apple.com/cn/app/%E9%80%9A%E8%83%9C-2027/id6813760931?uo=4",
-      "status": "unverified",
-      "storefront": "cn",
-      "storefronts": [
-        "cn"
-      ],
-      "itunesId": 6813760931,
-      "appType": "software",
-      "category": "参考资料",
-      "evidence": {
-        "type": "app_store_release_notes_mention",
-        "version": "12.0",
-        "excerpt": "• 新增原生 iPad 支持，充分利用大屏幕浏览月历及通胜资料。 • 为 iPhone Duo 加入内外屏幕布局，展开时可并排查看月历与详细资料。 • 新增 Siri、快捷指令与 Apple Intelligence 整合，可直接通过 Siri 查询每日通胜宜忌、吉时方位、农历换算及择日搜索，并支持结合当前屏幕内容提问。 • 可点选通胜详情中的宜忌或神煞，查看两者的关联。 • 大幅提升通胜详情加载、左右滑动翻日、iPad 分屏与书签滚动的流畅度，并改善返回 App 时的响应速度。 • 微调主屏幕中型小组件的时辰布局，让当前时间更清楚。 • 新增 2027 年中国内地公众假期及休假安排。 此版本需要 iOS 26.0／iPadO…",
-        "url": "https://apps.apple.com/cn/app/%E9%80%9A%E8%83%9C-2027/id6813760931?uo=4",
+        "version": "2.0",
+        "excerpt": "• 现在可以记录心情，在情绪日记里回看当时的感受。 • 重新设计了界面，新日历支持查看整月或全年的记录。 • 新增月度和年度回顾，Pro 用户可在「设置」中查看。 • 全面支持 iPhone Duo，并针对不同屏幕优化了布局。 • 全新的开屏介绍和使用引导，带你一步步熟悉 Huemoji。 • 修复了一些问题，提升了运行稳定性。",
+        "url": "https://apps.apple.com/cn/app/huemoji-%E5%8E%8B%E5%8A%9B%E4%B8%8E%E4%B8%93%E6%B3%A8%E7%94%B5%E9%87%8F/id6823233455?uo=4",
         "date": "2026-12-22"
       }
     },
     {
-      "id": "signal-6756340346",
-      "name": "洪易奇门",
-      "version": "1.2.2",
-      "appStoreUrl": "https://apps.apple.com/cn/app/id6756340346",
+      "id": "signal-6823888939",
+      "name": "粑粑了吗 - 记录宝宝拉便便",
+      "version": "1.3",
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E7%B2%91%E7%B2%91%E4%BA%86%E5%90%97-%E8%AE%B0%E5%BD%95%E5%AE%9D%E5%AE%9D%E6%8B%89%E4%BE%BF%E4%BE%BF/id6823888939?uo=4",
       "status": "unverified",
       "storefront": "cn",
       "storefronts": [
         "cn"
       ],
-      "itunesId": 6756340346,
+      "itunesId": 6823888939,
       "appType": "software",
-      "category": "参考资料",
-      "evidence": {
-        "type": "app_store_page_release_notes",
-        "version": "1.1.7",
-        "excerpt": "1、适配 iPhone duo。 2、Mac、iPad菜单栏适配。 3、iPad Dock栏改成侧边栏。 4、上一局，下一局，现在按钮增加震动。 5、系统设置里同步 APP 设置。 6、修复日历网格休班颜色问题。 7、iCloud备份改版，新版更加无感同步。 8、年命按钮窗口新增六壬行年，开启奇门穿壬后显示。 9、博览内容结构优化。 10、优化vision颜色显示。 11、修复自定义九宫格的紫白飞星插件日干九星不准的问题。 12、修复起局配置页罗盘式主题下飞盘可以选中问题。 13、博览部分资料优化。 14、农历干支二十四节气与七十二候解释优化，现在更丰富了。 15…",
-        "url": "https://apps.apple.com/cn/app/id6756340346",
-        "date": "2026-10-12"
-      }
-    },
-    {
-      "id": "signal-6756371706",
-      "name": "逻辑练习扫雷无广告·2048·数独·华容道·俄罗斯方块·数和",
-      "version": "1.7.2",
-      "appStoreUrl": "https://apps.apple.com/cn/app/id6756371706",
-      "status": "unverified",
-      "storefront": "cn",
-      "storefronts": [
-        "cn"
-      ],
-      "itunesId": 6756371706,
-      "appType": "software",
-      "category": "娱乐",
-      "evidence": {
-        "type": "app_store_page_release_notes",
-        "version": "1.6.3",
-        "excerpt": "增加深色模式支持。 适配 iPhone Duo。",
-        "url": "https://apps.apple.com/cn/app/id6756371706",
-        "date": "2026-10-17"
-      }
-    },
-    {
-      "id": "signal-6756437919",
-      "name": "PC View Mode for Safari",
-      "version": "1.3.20",
-      "appStoreUrl": "https://apps.apple.com/cn/app/id6756437919",
-      "status": "unverified",
-      "storefront": "cn",
-      "storefronts": [
-        "cn"
-      ],
-      "itunesId": 6756437919,
-      "appType": "software",
-      "category": "工具",
-      "evidence": {
-        "type": "app_store_page_release_notes",
-        "version": "1.3.10",
-        "excerpt": "・现已适配 iPhone Duo。展开后的大屏幕上，电脑版网页也会铺满整个屏幕。 ・旋转、折叠或展开设备时，电脑版显示会自动适配屏幕宽度。 ・展开时，App 内的设置步骤会以更易读的方式排列。",
-        "url": "https://apps.apple.com/cn/app/id6756437919",
-        "date": "2026-10-24"
-      }
-    },
-    {
-      "id": "signal-6791312094",
-      "name": "Color My Pictures",
-      "version": "1.0.1",
-      "appStoreUrl": "https://apps.apple.com/us/app/color-my-pictures/id6791312094?uo=4",
-      "status": "unverified",
-      "storefront": "us",
-      "storefronts": [
-        "us"
-      ],
-      "itunesId": 6791312094,
-      "appType": "software",
-      "category": "娱乐",
+      "category": "生活",
       "evidence": {
         "type": "app_store_release_notes_mention",
-        "version": "1.0.1",
-        "excerpt": "… sleigh ride, a snowy cabin, a menorah and hot cocoa. That's 174 pages in all. Color My Pictures now supports iPhone Duo, too.",
-        "url": "https://apps.apple.com/us/app/color-my-pictures/id6791312094?uo=4",
-        "date": "2026-12-02"
+        "version": "1.3",
+        "excerpt": "适配iPhone Duo，优化交互",
+        "url": "https://apps.apple.com/cn/app/%E7%B2%91%E7%B2%91%E4%BA%86%E5%90%97-%E8%AE%B0%E5%BD%95%E5%AE%9D%E5%AE%9D%E6%8B%89%E4%BE%BF%E4%BE%BF/id6823888939?uo=4",
+        "date": "2026-12-19"
       }
     },
     {
-      "id": "signal-6797349353",
-      "name": "Combat Aces: WWI",
-      "version": "3.0",
-      "appStoreUrl": "https://apps.apple.com/us/app/combat-aces-wwi/id6797349353?uo=4",
-      "status": "unverified",
-      "storefront": "us",
-      "storefronts": [
-        "us"
-      ],
-      "itunesId": 6797349353,
-      "appType": "game",
-      "category": "游戏",
-      "evidence": {
-        "type": "app_store_release_notes_mention",
-        "version": "3.0",
-        "excerpt": "…cture, with larger full-width buttons. Now you can choose to play in portrait or landscape mode on an iPhone, iPhone Duo, or iPad. You can even change mid-flight. Each layout is a little different, so try them all and choose your favorite! HELP AND SETTINGS • New Pilot's Manual under Menu: nine field-book chapters including a section on clouds. • Settings regrouped under easier to unders…",
-        "url": "https://apps.apple.com/us/app/combat-aces-wwi/id6797349353?uo=4",
-        "date": "2026-12-12"
-      }
-    },
-    {
-      "id": "signal-6799457926",
-      "name": "Canopyplot: Canopy Cover",
+      "id": "signal-6824148580",
+      "name": "时隔",
       "version": "4.0",
-      "appStoreUrl": "https://apps.apple.com/us/app/canopyplot-canopy-cover/id6799457926?uo=4",
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E6%97%B6%E9%9A%94/id6824148580?uo=4",
       "status": "unverified",
-      "storefront": "us",
+      "storefront": "cn",
       "storefronts": [
-        "us"
+        "cn"
       ],
-      "itunesId": 6799457926,
+      "itunesId": 6824148580,
       "appType": "software",
-      "category": "效率",
+      "category": "生活",
       "evidence": {
         "type": "app_store_release_notes_mention",
         "version": "4.0",
-        "excerpt": "…Correct confidence intervals of the mean for more than 30 readings - Readable layout on iPad and the unfolded iPhone Duo",
-        "url": "https://apps.apple.com/us/app/canopyplot-canopy-cover/id6799457926?uo=4",
-        "date": "2026-12-21"
+        "excerpt": "全新适配 iPhone Duo，把「时隔」打造成一台随形态变化的桌面工具。 • 帐篷状形态：新增四套仪表盘 — 翻牌座钟、按键台、上次的画面、生活节拍与月历。 • 座椅状形态：上屏实时看节奏与近况，下屏模拟实体按键随时记录。 • 完整适配展开双栏、闭合外屏等各个形态。 • 全新首次引导与细节打磨。",
+        "url": "https://apps.apple.com/cn/app/%E6%97%B6%E9%9A%94/id6824148580?uo=4",
+        "date": "2026-12-20"
+      }
+    },
+    {
+      "id": "signal-6829849288",
+      "name": "Largo: 全宽网页",
+      "version": "1.3",
+      "appStoreUrl": "https://apps.apple.com/cn/app/largo-%E5%85%A8%E5%AE%BD%E7%BD%91%E9%A1%B5/id6829849288?uo=4",
+      "status": "unverified",
+      "storefront": "cn",
+      "storefronts": [
+        "cn"
+      ],
+      "itunesId": 6829849288,
+      "appType": "software",
+      "category": "工具",
+      "evidence": {
+        "type": "app_store_release_notes_mention",
+        "version": "1.3",
+        "excerpt": "• Largo 现在可在每台 iPhone 上使用：即使不是 iPhone Duo，也会替你应对 Cookie 横幅并清除干扰性广告；在 iPhone Duo 上，仍然可以让页面使用整个外屏。 • 在 iPhone Duo 上，Safari 按钮栏中的 Largo 按钮现在会打开一个菜单，可以更改布局、打开或关闭 Cookie 和广告拦截，或报告网站；长按则可随时打开或关闭 Largo，你还可以在 App 中互换这两个手势。 • 免费试用期间，你可以在 App 和 Safari 菜单中看到今天是第几天，随时在设置中永久解锁 Largo，还可以选择在试用结束前一天收到提醒。 • 使用说明更清晰了，还配上了需要轻点位置…",
+        "url": "https://apps.apple.com/cn/app/largo-%E5%85%A8%E5%AE%BD%E7%BD%91%E9%A1%B5/id6829849288?uo=4",
+        "date": "2026-12-20"
+      }
+    },
+    {
+      "id": "signal-6756539759",
+      "name": "CapMusic：照片生成音乐歌单",
+      "version": "1.1.1",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id6756539759",
+      "status": "unverified",
+      "storefront": "cn",
+      "storefronts": [
+        "cn"
+      ],
+      "itunesId": 6756539759,
+      "appType": "software",
+      "category": "音乐",
+      "evidence": {
+        "type": "app_store_page_release_notes",
+        "version": "1.0.9",
+        "excerpt": "• 全面适配 iPhone Duo • 优化细节体验与 App 稳定性",
+        "url": "https://apps.apple.com/cn/app/id6756539759",
+        "date": "2026-10-18"
+      }
+    },
+    {
+      "id": "signal-6756928654",
+      "name": "无恙时光记 - 农历万年历",
+      "version": "1.12.3",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id6756928654",
+      "status": "unverified",
+      "storefront": "cn",
+      "storefronts": [
+        "cn"
+      ],
+      "itunesId": 6756928654,
+      "appType": "software",
+      "category": "生活",
+      "evidence": {
+        "type": "app_store_page_release_notes",
+        "version": "1.1.14",
+        "excerpt": "…查看更多日期 · 在日历上左右滑动，前后翻看两周，最远可看前后一年 · 翻到其它两周时，下方直接列出这两周的生日与事项 · 右上角新增「今」，一键回到今天 · 修正 40mm 手表上周六一列显示不全的问题 【新增】适配 iPhone Duo · 内屏横握半开：日历、生日、事项、节假日、设置五个页面的分栏对齐折痕，内容不再跨过折缝 · 内屏竖握半开：日历页上半屏看月历、下半屏看当日详情与打卡，立在桌上就是一本台历 【新增】全局搜索 · 日历页顶部新增搜索，事项、生日、任务、节假日、节气一起搜，点结果直接跳到那一天 · 接键盘时可按 ⌘F 【新增】快捷指令 · 对 Siri 说「无恙时光记今天农历几号」「无恙时光记下一个节气」，或在快捷指令、聚焦搜索中直接使用 【优化】减少后台日志输出，翻月更顺",
+        "url": "https://apps.apple.com/cn/app/id6756928654",
+        "date": "2026-10-09"
+      }
+    },
+    {
+      "id": "signal-6801988976",
+      "name": "Schematic: How Things Work",
+      "version": "1.4.0",
+      "appStoreUrl": "https://apps.apple.com/us/app/schematic-how-things-work/id6801988976?uo=4",
+      "status": "unverified",
+      "storefront": "us",
+      "storefronts": [
+        "us"
+      ],
+      "itunesId": 6801988976,
+      "appType": "software",
+      "category": "教育",
+      "evidence": {
+        "type": "app_store_release_notes_mention",
+        "version": "1.4.0",
+        "excerpt": "…he hood, at the wheels and behind the dash, from how the engine fires to why brakes squeal - Optimization for iPhone Duo - Performance & stability improvements",
+        "url": "https://apps.apple.com/us/app/schematic-how-things-work/id6801988976?uo=4",
+        "date": "2026-11-15"
+      }
+    },
+    {
+      "id": "signal-711503013",
+      "name": "Simple RSS Push+ · Feed Reader",
+      "version": "2.2.3",
+      "appStoreUrl": "https://apps.apple.com/us/app/id711503013",
+      "status": "unverified",
+      "storefront": "us",
+      "storefronts": [
+        "us"
+      ],
+      "itunesId": 711503013,
+      "appType": "software",
+      "category": "新闻",
+      "evidence": {
+        "type": "app_store_page_release_notes",
+        "version": "2.1.0",
+        "excerpt": "Support for iPhone Duo SIDE BY SIDE - On a wide screen - an iPhone Duo opened out, an iPhone Air turned on its side - the article opens beside the list instead of covering it. Tap another headline and it swaps in place, with the one you are reading marked in the list. - The same in your feed…",
+        "url": "https://apps.apple.com/us/app/id711503013",
+        "date": "2026-10-23"
       }
     }
   ],
   "storeUpdates": [
     {
-      "id": "signal-997102246",
-      "name": "Spark Mail: AI 邮件助手",
-      "version": "3.20.16",
-      "appStoreUrl": "https://apps.apple.com/cn/app/spark-mail-ai-%E9%82%AE%E4%BB%B6%E5%8A%A9%E6%89%8B/id997102246?uo=4",
+      "id": "watch-009",
+      "name": "百度网盘",
+      "version": "13.40.5",
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E7%99%BE%E5%BA%A6%E7%BD%91%E7%9B%98/id547166701?uo=4",
       "status": "unverified",
       "storefront": "cn",
       "storefronts": [
         "cn",
         "us"
       ],
-      "itunesId": 997102246,
+      "itunesId": 547166701,
       "appType": "software",
       "category": "效率",
-      "previousVersion": "3.20.15",
+      "previousVersion": "13.40.0",
       "change": "version"
     },
     {
-      "id": "signal-1582356757",
-      "name": "Valens - 健康小组件",
-      "version": "26.12.22",
-      "appStoreUrl": "https://apps.apple.com/cn/app/valens-%E5%81%A5%E5%BA%B7%E5%B0%8F%E7%BB%84%E4%BB%B6/id1582356757?uo=4",
+      "id": "signal-743974925",
+      "name": "PDF 点睛  - 文件编辑器、阅读器和转换器",
+      "version": "7.26.6",
+      "appStoreUrl": "https://apps.apple.com/cn/app/pdf-%E7%82%B9%E7%9D%9B-%E6%96%87%E6%A1%A3%E7%BC%96%E8%BE%91%E5%99%A8-%E9%98%85%E8%AF%BB%E5%99%A8-%E6%89%AB%E6%8F%8F%E4%BB%AA-%E7%AD%BE%E5%90%8D/id743974925?uo=4",
       "status": "unverified",
       "storefront": "cn",
       "storefronts": [
         "cn",
         "us"
       ],
-      "itunesId": 1582356757,
+      "itunesId": 743974925,
+      "appType": "software",
+      "category": "效率",
+      "previousVersion": "7.26.5",
+      "change": "version"
+    },
+    {
+      "id": "signal-930368978",
+      "name": "钉钉",
+      "version": "9.0.20",
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E9%92%89%E9%92%89/id930368978?uo=4",
+      "status": "unverified",
+      "storefront": "cn",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 930368978,
+      "appType": "software",
+      "category": "商务",
+      "previousVersion": "9.0.18",
+      "change": "version"
+    },
+    {
+      "id": "signal-1142928979",
+      "name": "Authenticator App - OneAuth",
+      "version": "4.4.6",
+      "appStoreUrl": "https://apps.apple.com/cn/app/authenticator-app-oneauth/id1142928979?uo=4",
+      "status": "unverified",
+      "storefront": "cn",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 1142928979,
+      "appType": "software",
+      "category": "工具",
+      "previousVersion": "4.4.5",
+      "change": "version"
+    },
+    {
+      "id": "signal-6444737095",
+      "name": "StressWatch: AI压力监测 & 健康习惯养成",
+      "version": "3.4.13",
+      "appStoreUrl": "https://apps.apple.com/cn/app/stresswatch-ai%E5%8E%8B%E5%8A%9B%E7%9B%91%E6%B5%8B-%E5%81%A5%E5%BA%B7%E4%B9%A0%E6%83%AF%E5%85%BB%E6%88%90/id6444737095?uo=4",
+      "status": "unverified",
+      "storefront": "cn",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 6444737095,
       "appType": "software",
       "category": "健康健美",
-      "previousVersion": "26.11.7",
+      "previousVersion": "3.4.12",
       "change": "version"
     },
     {
-      "id": "signal-1600837891",
-      "name": "奶酪单词-四六级考研背单词必备",
-      "version": "4.5.2",
-      "appStoreUrl": "https://apps.apple.com/cn/app/%E5%A5%B6%E9%85%AA%E5%8D%95%E8%AF%8D-%E5%9B%9B%E5%85%AD%E7%BA%A7%E8%80%83%E7%A0%94%E8%83%8C%E5%8D%95%E8%AF%8D%E5%BF%85%E5%A4%87/id1600837891?uo=4",
+      "id": "signal-6737597349",
+      "name": "DeepSeek - AI 智能助手",
+      "version": "2.11.1",
+      "appStoreUrl": "https://apps.apple.com/cn/app/deepseek-ai-%E6%99%BA%E8%83%BD%E5%8A%A9%E6%89%8B/id6737597349?uo=4",
       "status": "unverified",
       "storefront": "cn",
       "storefronts": [
         "cn",
         "us"
       ],
-      "itunesId": 1600837891,
+      "itunesId": 6737597349,
       "appType": "software",
-      "category": "教育",
-      "previousVersion": "4.5.1",
+      "category": "效率",
+      "previousVersion": "2.10.3",
       "change": "version"
     },
     {
-      "id": "signal-6470341051",
-      "name": "PhotonCam: 专业相机和照片编辑",
-      "version": "2.4.0",
-      "appStoreUrl": "https://apps.apple.com/cn/app/photoncam-%E4%B8%93%E4%B8%9A%E7%9B%B8%E6%9C%BA%E5%92%8C%E7%85%A7%E7%89%87%E7%BC%96%E8%BE%91/id6470341051?uo=4",
+      "id": "signal-1499198946",
+      "name": "Structured: Daily Planner Todo",
+      "version": "5.0.3",
+      "appStoreUrl": "https://apps.apple.com/cn/app/structured-%E6%97%A5%E7%A8%8B%E8%A7%84%E5%88%92/id1499198946?uo=4",
       "status": "unverified",
       "storefront": "cn",
       "storefronts": [
         "cn",
         "us"
       ],
-      "itunesId": 6470341051,
+      "itunesId": 1499198946,
+      "appType": "software",
+      "category": "效率",
+      "previousVersion": "5.0.2",
+      "change": "version"
+    },
+    {
+      "id": "signal-1464915553",
+      "name": "训记 - 训练计划专家",
+      "version": "8.00.008",
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E8%AE%AD%E8%AE%B0-%E8%AE%AD%E7%BB%83%E8%AE%A1%E5%88%92%E4%B8%93%E5%AE%B6/id1464915553?uo=4",
+      "status": "unverified",
+      "storefront": "cn",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 1464915553,
+      "appType": "software",
+      "category": "健康健美",
+      "previousVersion": "8.00.006",
+      "change": "version"
+    },
+    {
+      "id": "signal-6449542999",
+      "name": "香芋壁纸-高清壁纸与8K超清手机平板壁纸",
+      "version": "2.2.4",
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E9%A6%99%E8%8A%8B%E5%A3%81%E7%BA%B8-%E9%AB%98%E6%B8%85%E5%A3%81%E7%BA%B8%E4%B8%8E8k%E8%B6%85%E6%B8%85%E6%89%8B%E6%9C%BA%E5%B9%B3%E6%9D%BF%E5%A3%81%E7%BA%B8/id6449542999?uo=4",
+      "status": "unverified",
+      "storefront": "cn",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 6449542999,
+      "appType": "software",
+      "category": "图形与设计",
+      "previousVersion": "2.2.3",
+      "change": "version"
+    },
+    {
+      "id": "signal-6803455206",
+      "name": "ColorfulCam",
+      "version": "1.9.57",
+      "appStoreUrl": "https://apps.apple.com/us/app/colorfulcam/id6803455206?uo=4",
+      "status": "unverified",
+      "storefront": "us",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 6803455206,
       "appType": "software",
       "category": "摄影与录像",
+      "previousVersion": "1.9.53",
+      "change": "version"
+    },
+    {
+      "id": "signal-6818028010",
+      "name": "共话",
+      "version": "1.5.2",
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E5%85%B1%E8%AF%9D/id6818028010?uo=4",
+      "status": "unverified",
+      "storefront": "cn",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 6818028010,
+      "appType": "software",
+      "category": "图书",
+      "previousVersion": "1.5.1",
+      "change": "version"
+    },
+    {
+      "id": "signal-712286167",
+      "name": "Pedometer++",
+      "version": "8.3",
+      "appStoreUrl": "https://apps.apple.com/us/app/id712286167",
+      "status": "unverified",
+      "storefront": "us",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 712286167,
+      "appType": "software",
+      "category": "健康健美",
+      "previousVersion": "8.2.1",
+      "change": "version"
+    },
+    {
+      "id": "signal-1584095090",
+      "name": "2Camera 双摄相机 DualShot Recorder",
+      "version": "1.6.8",
+      "appStoreUrl": "https://apps.apple.com/cn/app/2camera-%E5%8F%8C%E6%91%84%E7%9B%B8%E6%9C%BA-dualshot-recorder/id1584095090?uo=4",
+      "status": "unverified",
+      "storefront": "cn",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 1584095090,
+      "appType": "software",
+      "category": "摄影与录像",
+      "previousVersion": "1.6.7",
+      "change": "version"
+    },
+    {
+      "id": "signal-6766130217",
+      "name": "Orca IDE",
+      "version": "0.0.82",
+      "appStoreUrl": "https://apps.apple.com/cn/app/orca-ide/id6766130217?uo=4",
+      "status": "unverified",
+      "storefront": "cn",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 6766130217,
+      "appType": "software",
+      "category": "软件开发工具",
+      "previousVersion": "0.0.81",
+      "change": "version"
+    },
+    {
+      "id": "signal-6806703156",
+      "name": "滚动截图 for Safari",
+      "version": "1.0.16",
+      "appStoreUrl": "https://apps.apple.com/us/app/scroll-capture-for-safari/id6806703156?uo=4",
+      "status": "unverified",
+      "storefront": "us",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 6806703156,
+      "appType": "software",
+      "category": "效率",
+      "previousVersion": "1.0.13",
+      "change": "version"
+    },
+    {
+      "id": "community-issue-app-6805713307",
+      "name": "巧可理Chocoload:装载规划",
+      "version": "1.4.0",
+      "appStoreUrl": "https://apps.apple.com/us/app/chocoload-load-planner/id6805713307?uo=4",
+      "status": "unverified",
+      "storefront": "us",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 6805713307,
+      "appType": "software",
+      "category": "商务",
+      "previousVersion": "1.2.0",
+      "change": "version"
+    },
+    {
+      "id": "signal-1483319712",
+      "name": "全民找茬 - 正版唯美画风",
+      "version": "2.3.1",
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E5%85%A8%E6%B0%91%E6%89%BE%E8%8C%AC-%E6%AD%A3%E7%89%88%E5%94%AF%E7%BE%8E%E7%94%BB%E9%A3%8E/id1483319712?uo=4",
+      "status": "unverified",
+      "storefront": "cn",
+      "storefronts": [
+        "cn"
+      ],
+      "itunesId": 1483319712,
+      "appType": "game",
+      "category": "游戏",
       "previousVersion": "2.3.0",
       "change": "version"
     },
     {
-      "id": "signal-6795428458",
-      "name": "AirBuild: AI App Teammates",
-      "version": "1.8.6",
-      "appStoreUrl": "https://apps.apple.com/us/app/airbuild-ai-app-teammates/id6795428458?uo=4",
+      "id": "signal-6502886443",
+      "name": "FlexiAlarm: 智能闹钟",
+      "version": "4.2.3",
+      "appStoreUrl": "https://apps.apple.com/cn/app/flexialarm-%E8%8B%B9%E6%9E%9C%E6%89%8B%E8%A1%A8%E6%99%BA%E8%83%BD%E9%97%B9%E9%92%9F/id6502886443?uo=4",
       "status": "unverified",
-      "storefront": "us",
+      "storefront": "cn",
       "storefronts": [
         "cn",
         "us"
       ],
-      "itunesId": 6795428458,
+      "itunesId": 6502886443,
       "appType": "software",
-      "category": "软件开发工具",
-      "previousVersion": "1.7",
+      "category": "健康健美",
+      "previousVersion": "4.2.2",
       "change": "version"
     },
     {
-      "id": "signal-6798570638",
-      "name": "Flipin - 3分钟做成一本zine",
-      "version": "1.3.4",
-      "appStoreUrl": "https://apps.apple.com/us/app/flipin-3%E5%88%86%E9%92%9F%E5%81%9A%E6%88%90%E4%B8%80%E6%9C%ACzine/id6798570638?uo=4",
+      "id": "signal-1638551535",
+      "name": "Accounts 3 Checkbook",
+      "version": "3.23",
+      "appStoreUrl": "https://apps.apple.com/cn/app/accounts-3-checkbook/id1638551535?uo=4",
+      "status": "unverified",
+      "storefront": "cn",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 1638551535,
+      "appType": "software",
+      "category": "财务",
+      "previousVersion": "3.22",
+      "change": "version"
+    },
+    {
+      "id": "signal-6748534773",
+      "name": "Supanator: Supabase Manager",
+      "version": "4.2.21",
+      "appStoreUrl": "https://apps.apple.com/cn/app/supanator-supabase-%E7%AE%A1%E7%90%86%E5%B7%A5%E5%85%B7/id6748534773?uo=4",
+      "status": "unverified",
+      "storefront": "cn",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 6748534773,
+      "appType": "software",
+      "category": "软件开发工具",
+      "previousVersion": "4.2.20",
+      "change": "version"
+    },
+    {
+      "id": "signal-6801256233",
+      "name": "Halcyon Forecast",
+      "version": "1.9.0",
+      "appStoreUrl": "https://apps.apple.com/us/app/halcyon-forecast/id6801256233?uo=4",
       "status": "unverified",
       "storefront": "us",
       "storefronts": [
         "cn",
         "us"
       ],
-      "itunesId": 6798570638,
+      "itunesId": 6801256233,
+      "appType": "software",
+      "category": "天气",
+      "previousVersion": "1.7.9",
+      "change": "version"
+    },
+    {
+      "id": "signal-6805803484",
+      "name": "爱的小事-记录情侣打卡恋爱日记纪念日恋爱清单相册记录日常",
+      "version": "2.0.0",
+      "appStoreUrl": "https://apps.apple.com/us/app/lovecheckin-couple-journal/id6805803484?uo=4",
+      "status": "unverified",
+      "storefront": "us",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 6805803484,
+      "appType": "software",
+      "category": "生活",
+      "previousVersion": "1.0.5",
+      "change": "version"
+    },
+    {
+      "id": "signal-6806721202",
+      "name": "M8 Music Tracker",
+      "version": "1.2.4",
+      "appStoreUrl": "https://apps.apple.com/us/app/m8-music-tracker/id6806721202?uo=4",
+      "status": "unverified",
+      "storefront": "us",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 6806721202,
+      "appType": "software",
+      "category": "音乐",
+      "previousVersion": "1.2.3",
+      "change": "version"
+    },
+    {
+      "id": "signal-6809578063",
+      "name": "Timely: AI时间日程管理＆计划清单＆专注番茄钟",
+      "version": "3.3.1",
+      "appStoreUrl": "https://apps.apple.com/us/app/timely-daily-planner-todo/id6809578063?uo=4",
+      "status": "unverified",
+      "storefront": "us",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 6809578063,
+      "appType": "software",
+      "category": "效率",
+      "previousVersion": "3.0.8",
+      "change": "version"
+    },
+    {
+      "id": "signal-6809777773",
+      "name": "浮词 - 极简悬浮提词器",
+      "version": "1.2.1",
+      "appStoreUrl": "https://apps.apple.com/us/app/fuci-floating-teleprompter/id6809777773?uo=4",
+      "status": "unverified",
+      "storefront": "us",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 6809777773,
+      "appType": "software",
+      "category": "摄影与录像",
+      "previousVersion": "1.2",
+      "change": "version"
+    },
+    {
+      "id": "signal-6811297039",
+      "name": "妞来便利店",
+      "version": "1.0.10",
+      "appStoreUrl": "https://apps.apple.com/us/app/the-girl-next-store/id6811297039?uo=4",
+      "status": "unverified",
+      "storefront": "us",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 6811297039,
+      "appType": "software",
+      "category": "娱乐",
+      "previousVersion": "1.0.6",
+      "change": "version"
+    },
+    {
+      "id": "signal-6800568794",
+      "name": "RevReel: AI Car Edits",
+      "version": "1.2.3",
+      "appStoreUrl": "https://apps.apple.com/us/app/revreel-ai-car-edits/id6800568794?uo=4",
+      "status": "unverified",
+      "storefront": "us",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 6800568794,
       "appType": "software",
       "category": "图形与设计",
-      "previousVersion": "1.2.7",
+      "previousVersion": "1.2.0",
       "change": "version"
     },
     {
-      "id": "community-issue-app-453691481",
-      "name": "飞猪旅行-机票酒店火车票 门票轻松预订",
-      "version": "10.0.17.106",
-      "appStoreUrl": "https://apps.apple.com/cn/app/%E9%A3%9E%E7%8C%AA%E6%97%85%E8%A1%8C-%E6%9C%BA%E7%A5%A8%E9%85%92%E5%BA%97%E7%81%AB%E8%BD%A6%E7%A5%A8%E9%97%A8%E7%A5%A8%E8%BD%BB%E6%9D%BE%E9%A2%84%E8%AE%A2/id453691481?uo=4",
+      "id": "signal-6802709530",
+      "name": "Squawster - Police Scanner",
+      "version": "1.0.17",
+      "appStoreUrl": "https://apps.apple.com/us/app/squawster-police-scanner/id6802709530?uo=4",
+      "status": "unverified",
+      "storefront": "us",
+      "storefronts": [
+        "us"
+      ],
+      "itunesId": 6802709530,
+      "appType": "software",
+      "category": "新闻",
+      "previousVersion": "1.0.16",
+      "change": "version"
+    },
+    {
+      "id": "signal-1116905928",
+      "name": "nPlayer",
+      "version": "3.14.2",
+      "appStoreUrl": "https://apps.apple.com/cn/app/nplayer/id1116905928?uo=4",
       "status": "unverified",
       "storefront": "cn",
       "storefronts": [
         "cn",
         "us"
       ],
-      "itunesId": 453691481,
-      "appType": "software",
-      "category": "旅游",
-      "previousVersion": "10.0.16.106",
-      "change": "version"
-    },
-    {
-      "id": "signal-6795320999",
-      "name": "CanPhone-AI角色聊天与虚拟生活",
-      "version": "2.2.0",
-      "appStoreUrl": "https://apps.apple.com/us/app/canphone-character-life-sim/id6795320999?uo=4",
-      "status": "unverified",
-      "storefront": "us",
-      "storefronts": [
-        "cn",
-        "us"
-      ],
-      "itunesId": 6795320999,
-      "appType": "software",
-      "category": "工具",
-      "previousVersion": "2.0.3",
-      "change": "version"
-    },
-    {
-      "id": "signal-6795573243",
-      "name": "连续播放器 - 相册视频照片循环播放",
-      "version": "1.16",
-      "appStoreUrl": "https://apps.apple.com/us/app/continuous-player-loop-video/id6795573243?uo=4",
-      "status": "unverified",
-      "storefront": "us",
-      "storefronts": [
-        "cn",
-        "us"
-      ],
-      "itunesId": 6795573243,
-      "appType": "software",
-      "category": "摄影与录像",
-      "previousVersion": "1.15",
-      "change": "version"
-    },
-    {
-      "id": "signal-6798309389",
-      "name": "小微账单 - 离线收支记账",
-      "version": "1.0.13",
-      "appStoreUrl": "https://apps.apple.com/us/app/minibill-offline-ledger/id6798309389?uo=4",
-      "status": "unverified",
-      "storefront": "us",
-      "storefronts": [
-        "cn",
-        "us"
-      ],
-      "itunesId": 6798309389,
-      "appType": "software",
-      "category": "商务",
-      "previousVersion": "1.0.12",
-      "change": "version"
-    },
-    {
-      "id": "signal-6793744610",
-      "name": "2AM CAM",
-      "version": "2.4.13",
-      "appStoreUrl": "https://apps.apple.com/us/app/2am-cam/id6793744610?uo=4",
-      "status": "unverified",
-      "storefront": "us",
-      "storefronts": [
-        "cn",
-        "us"
-      ],
-      "itunesId": 6793744610,
-      "appType": "software",
-      "category": "摄影与录像",
-      "previousVersion": "2.4.10",
-      "change": "version"
-    },
-    {
-      "id": "signal-6795639037",
-      "name": "Pocket Go",
-      "version": "1.2",
-      "appStoreUrl": "https://apps.apple.com/us/app/pocket-go/id6795639037?uo=4",
-      "status": "unverified",
-      "storefront": "us",
-      "storefronts": [
-        "us"
-      ],
-      "itunesId": 6795639037,
-      "appType": "game",
-      "category": "游戏",
-      "previousVersion": "1.1",
-      "change": "version"
-    },
-    {
-      "id": "signal-6819150080",
-      "name": "Duo Aquarium",
-      "version": "3.2.3",
-      "appStoreUrl": "https://apps.apple.com/cn/app/duo-aquarium/id6819150080?uo=4",
-      "status": "unverified",
-      "storefront": "cn",
-      "storefronts": [
-        "cn",
-        "us"
-      ],
-      "itunesId": 6819150080,
+      "itunesId": 1116905928,
       "appType": "software",
       "category": "娱乐",
-      "previousVersion": "3.2.1",
+      "previousVersion": "3.14.1",
       "change": "version"
     },
     {
-      "id": "signal-1342118033",
-      "name": "看理想-看见另一种可能",
-      "version": "4.20.0",
-      "appStoreUrl": "https://apps.apple.com/cn/app/%E7%9C%8B%E7%90%86%E6%83%B3-%E7%9C%8B%E8%A7%81%E5%8F%A6%E4%B8%80%E7%A7%8D%E5%8F%AF%E8%83%BD/id1342118033?uo=4",
+      "id": "signal-539397400",
+      "name": "nPlayer Plus",
+      "version": "3.14.2",
+      "appStoreUrl": "https://apps.apple.com/cn/app/nplayer-plus/id539397400?uo=4",
       "status": "unverified",
       "storefront": "cn",
       "storefronts": [
         "cn",
         "us"
       ],
-      "itunesId": 1342118033,
-      "appType": "software",
-      "category": "图书",
-      "previousVersion": "4.19.1",
-      "change": "version"
-    },
-    {
-      "id": "signal-835505449",
-      "name": "Metadata Pro: EXIF Editor",
-      "version": "12.1",
-      "appStoreUrl": "https://apps.apple.com/cn/app/metadata-pro-exif%E5%85%83%E6%95%B0%E6%8D%AE%E7%BC%96%E8%BE%91%E5%99%A8/id835505449?uo=4",
-      "status": "unverified",
-      "storefront": "cn",
-      "storefronts": [
-        "cn",
-        "us"
-      ],
-      "itunesId": 835505449,
-      "appType": "software",
-      "category": "摄影与录像",
-      "previousVersion": "12.0",
-      "change": "version"
-    },
-    {
-      "id": "signal-6790331904",
-      "name": "Headroom: 远程桌面",
-      "version": "1.5.8",
-      "appStoreUrl": "https://apps.apple.com/us/app/headroom-remote-desktop/id6790331904?uo=4",
-      "status": "unverified",
-      "storefront": "us",
-      "storefronts": [
-        "cn",
-        "us"
-      ],
-      "itunesId": 6790331904,
-      "appType": "software",
-      "category": "工具",
-      "previousVersion": "1.5.4",
-      "change": "version"
-    },
-    {
-      "id": "signal-6790977764",
-      "name": "Hermes Conduit",
-      "version": "2.7.1",
-      "appStoreUrl": "https://apps.apple.com/us/app/hermes-conduit/id6790977764?uo=4",
-      "status": "unverified",
-      "storefront": "us",
-      "storefronts": [
-        "cn",
-        "us"
-      ],
-      "itunesId": 6790977764,
-      "appType": "software",
-      "category": "软件开发工具",
-      "previousVersion": "2.5.1",
-      "change": "version"
-    },
-    {
-      "id": "signal-6795471961",
-      "name": "POK PS2 3DS 模拟器：支持 Delta 皮肤",
-      "version": "2.0.7",
-      "appStoreUrl": "https://apps.apple.com/us/app/pok-ps2-emulator-delta-skins/id6795471961?uo=4",
-      "status": "unverified",
-      "storefront": "us",
-      "storefronts": [
-        "cn",
-        "us"
-      ],
-      "itunesId": 6795471961,
+      "itunesId": 539397400,
       "appType": "software",
       "category": "娱乐",
-      "previousVersion": "2.0.5",
-      "change": "version"
-    },
-    {
-      "id": "signal-6800265075",
-      "name": "时光播放机",
-      "version": "2.3",
-      "appStoreUrl": "https://apps.apple.com/cn/app/%E6%97%B6%E5%85%89%E6%92%AD%E6%94%BE%E6%9C%BA/id6800265075?uo=4",
-      "status": "unverified",
-      "storefront": "cn",
-      "storefronts": [
-        "cn",
-        "us"
-      ],
-      "itunesId": 6800265075,
-      "appType": "software",
-      "category": "音乐",
-      "previousVersion": "2.1.11",
-      "change": "version"
-    },
-    {
-      "id": "signal-6800265075",
-      "name": "时光播放机",
-      "version": "2.3",
-      "appStoreUrl": "https://apps.apple.com/us/app/time-player-cassette/id6800265075?uo=4",
-      "status": "unverified",
-      "storefront": "us",
-      "storefronts": [
-        "cn",
-        "us"
-      ],
-      "itunesId": 6800265075,
-      "appType": "software",
-      "category": "音乐",
-      "previousVersion": "2.1.10",
+      "previousVersion": "3.14.1",
       "change": "version"
     },
     {
       "id": "signal-6809077779",
       "name": "LAB Cam Pro",
       "version": "1.0.5",
-      "appStoreUrl": "https://apps.apple.com/cn/app/lab-cam-pro/id6809077779?uo=4",
+      "appStoreUrl": "https://apps.apple.com/us/app/lab-cam-pro/id6809077779?uo=4",
       "status": "unverified",
-      "storefront": "cn",
+      "storefront": "us",
       "storefronts": [
         "cn",
         "us"
@@ -1055,385 +1437,569 @@
       "change": "version"
     },
     {
-      "id": "signal-6792045746",
-      "name": "WayPlayer",
-      "version": "5.4",
-      "appStoreUrl": "https://apps.apple.com/us/app/wayplayer/id6792045746?uo=4",
-      "status": "unverified",
-      "storefront": "us",
-      "storefronts": [
-        "cn",
-        "us"
-      ],
-      "itunesId": 6792045746,
-      "appType": "software",
-      "category": "音乐",
-      "previousVersion": "5.3",
-      "change": "version"
-    },
-    {
-      "id": "signal-6795088276",
-      "name": "yoi - ins风修图工具&实况动态照片&智能抠图",
-      "version": "1.27",
-      "appStoreUrl": "https://apps.apple.com/us/app/yoi-photo-editor-live-photo/id6795088276?uo=4",
-      "status": "unverified",
-      "storefront": "us",
-      "storefronts": [
-        "cn",
-        "us"
-      ],
-      "itunesId": 6795088276,
-      "appType": "software",
-      "category": "图形与设计",
-      "previousVersion": "1.19",
-      "change": "version"
-    },
-    {
-      "id": "signal-6798664773",
-      "name": "健身记录、锻炼计划与重量追踪：Repio",
-      "version": "1.4",
-      "appStoreUrl": "https://apps.apple.com/us/app/gym-workout-tracker-repio/id6798664773?uo=4",
-      "status": "unverified",
-      "storefront": "us",
-      "storefronts": [
-        "cn",
-        "us"
-      ],
-      "itunesId": 6798664773,
-      "appType": "software",
-      "category": "健康健美",
-      "previousVersion": "1.3",
-      "change": "version"
-    },
-    {
-      "id": "signal-1546150895",
-      "name": "Luma: Events & Invites",
-      "version": "2.19.1",
-      "appStoreUrl": "https://apps.apple.com/cn/app/luma-%E6%B4%BB%E5%8A%A8%E4%B8%8E%E9%82%80%E8%AF%B7/id1546150895?uo=4",
+      "id": "signal-6833870891",
+      "name": "P-Toolkit",
+      "version": "1.1.2",
+      "appStoreUrl": "https://apps.apple.com/cn/app/p-toolkit/id6833870891?uo=4",
       "status": "unverified",
       "storefront": "cn",
       "storefronts": [
         "cn",
         "us"
       ],
-      "itunesId": 1546150895,
+      "itunesId": 6833870891,
       "appType": "software",
-      "category": "生活",
-      "previousVersion": "2.19",
-      "change": "version"
-    },
-    {
-      "id": "signal-1581732727",
-      "name": "麻将经典版-单机四川指尖红中打麻将小游戏",
-      "version": "9.52",
-      "appStoreUrl": "https://apps.apple.com/cn/app/%E9%BA%BB%E5%B0%86%E7%BB%8F%E5%85%B8%E7%89%88-%E5%8D%95%E6%9C%BA%E5%9B%9B%E5%B7%9D%E6%8C%87%E5%B0%96%E7%BA%A2%E4%B8%AD%E6%89%93%E9%BA%BB%E5%B0%86%E5%B0%8F%E6%B8%B8%E6%88%8F/id1581732727?uo=4",
-      "status": "unverified",
-      "storefront": "cn",
-      "storefronts": [
-        "cn",
-        "us"
-      ],
-      "itunesId": 1581732727,
-      "appType": "game",
-      "category": "游戏",
-      "previousVersion": "9.51",
-      "change": "version"
-    },
-    {
-      "id": "signal-6796021857",
-      "name": "BBQ Buddy: Grill Log",
-      "version": "1.3.0",
-      "appStoreUrl": "https://apps.apple.com/us/app/bbq-buddy-grill-log/id6796021857?uo=4",
-      "status": "unverified",
-      "storefront": "us",
-      "storefronts": [
-        "cn",
-        "us"
-      ],
-      "itunesId": 6796021857,
-      "appType": "software",
-      "category": "美食佳饮",
-      "previousVersion": "1.1.0",
-      "change": "version"
-    },
-    {
-      "id": "signal-6790804117",
-      "name": "Feelca Pop",
-      "version": "1.1.2",
-      "appStoreUrl": "https://apps.apple.com/us/app/feelca-pop/id6790804117?uo=4",
-      "status": "unverified",
-      "storefront": "us",
-      "storefronts": [
-        "cn",
-        "us"
-      ],
-      "itunesId": 6790804117,
-      "appType": "software",
-      "category": "摄影与录像",
-      "previousVersion": "1.1.0",
-      "change": "version"
-    },
-    {
-      "id": "signal-6792072690",
-      "name": "班主任工作台",
-      "version": "3.8",
-      "appStoreUrl": "https://apps.apple.com/us/app/%E7%8F%AD%E4%B8%BB%E4%BB%BB%E5%B7%A5%E4%BD%9C%E5%8F%B0/id6792072690?uo=4",
-      "status": "unverified",
-      "storefront": "us",
-      "storefronts": [
-        "cn",
-        "us"
-      ],
-      "itunesId": 6792072690,
-      "appType": "software",
-      "category": "效率",
-      "previousVersion": "3.6",
-      "change": "version"
-    },
-    {
-      "id": "signal-6794249397",
-      "name": "胶片助手-胶片相机测光",
-      "version": "2.0.0",
-      "appStoreUrl": "https://apps.apple.com/us/app/filmmate-light-meter/id6794249397?uo=4",
-      "status": "unverified",
-      "storefront": "us",
-      "storefronts": [
-        "cn",
-        "us"
-      ],
-      "itunesId": 6794249397,
-      "appType": "software",
-      "category": "摄影与录像",
-      "previousVersion": "1.3.3",
-      "change": "version"
-    },
-    {
-      "id": "signal-6799736909",
-      "name": "Gravity Defied - Trial Racing",
-      "version": "1.1.2",
-      "appStoreUrl": "https://apps.apple.com/us/app/gravity-defied-trial-racing/id6799736909?uo=4",
-      "status": "unverified",
-      "storefront": "us",
-      "storefronts": [
-        "us"
-      ],
-      "itunesId": 6799736909,
-      "appType": "game",
-      "category": "游戏",
+      "category": "软件开发工具",
       "previousVersion": "1.1.1",
       "change": "version"
     },
     {
-      "id": "signal-6791019225",
-      "name": "DuoCamera - 2Camera MultiCam",
-      "version": "2.6.1",
-      "appStoreUrl": "https://apps.apple.com/us/app/duocamera-2camera-multicam/id6791019225?uo=4",
+      "id": "signal-6805923708",
+      "name": "如实相机",
+      "version": "1.3.0",
+      "appStoreUrl": "https://apps.apple.com/us/app/flect-true-mirror/id6805923708?uo=4",
       "status": "unverified",
       "storefront": "us",
       "storefronts": [
         "cn",
         "us"
       ],
-      "itunesId": 6791019225,
+      "itunesId": 6805923708,
       "appType": "software",
       "category": "摄影与录像",
-      "previousVersion": "2.4.0",
+      "previousVersion": "1.2.0",
       "change": "version"
     },
     {
-      "id": "signal-6794997442",
-      "name": "SOLO MUSE",
-      "version": "1.3.0",
-      "appStoreUrl": "https://apps.apple.com/us/app/solo-muse/id6794997442?uo=4",
-      "status": "unverified",
-      "storefront": "us",
-      "storefronts": [
-        "cn",
-        "us"
-      ],
-      "itunesId": 6794997442,
-      "appType": "software",
-      "category": "生活",
-      "previousVersion": "1.2.9",
-      "change": "version"
-    },
-    {
-      "id": "signal-6738896465",
-      "name": "CapWords: 拍照学英语·AI口语教练",
-      "version": "2.0.25",
-      "appStoreUrl": "https://apps.apple.com/cn/app/capwords-%E6%8B%8D%E7%85%A7%E5%AD%A6%E8%8B%B1%E8%AF%AD-ai%E5%8F%A3%E8%AF%AD%E6%95%99%E7%BB%83/id6738896465?uo=4",
+      "id": "signal-1420515755",
+      "name": "Teleprompter.com",
+      "version": "13.4.3",
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E6%8F%90%E8%AF%8D%E5%99%A8/id1420515755?uo=4",
       "status": "unverified",
       "storefront": "cn",
       "storefronts": [
         "cn",
         "us"
       ],
-      "itunesId": 6738896465,
+      "itunesId": 1420515755,
       "appType": "software",
-      "category": "教育",
-      "previousVersion": "2.0.24",
+      "category": "摄影与录像",
+      "previousVersion": "13.4.2",
       "change": "version"
     },
     {
-      "id": "signal-6791618022",
-      "name": "情绪碎碎碎",
+      "id": "signal-1616629991",
+      "name": "ThemePack: Widgets & Wallpaper",
+      "version": "3.1.7",
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E7%88%B1%E4%B8%BB%E9%A2%98-themepack-%E5%A3%81%E7%BA%B8%E5%9B%BE%E6%A0%87%E5%AE%9A%E5%88%B6-%E4%B8%87%E8%83%BD%E7%BB%84%E4%BB%B6/id1616629991?uo=4",
+      "status": "unverified",
+      "storefront": "cn",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 1616629991,
+      "appType": "software",
+      "category": "图形与设计",
+      "previousVersion": "3.1.6",
+      "change": "version"
+    },
+    {
+      "id": "signal-6742344212",
+      "name": "六爻起卦",
+      "version": "1.4.0",
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E5%85%AD%E7%88%BB%E8%B5%B7%E5%8D%A6-%E5%AF%BB%E7%8E%84-%E6%98%93%E7%BB%8F%E5%8D%A0%E5%8D%9C-%E5%85%AB%E5%AD%97%E6%8E%92%E7%9B%98%E4%B8%8E%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B0/id6742344212?uo=4",
+      "status": "unverified",
+      "storefront": "cn",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 6742344212,
+      "appType": "software",
+      "category": "参考资料",
+      "previousVersion": "1.3.0",
+      "change": "version"
+    },
+    {
+      "id": "signal-6832487834",
+      "name": "GTACity: Map & Guide for GTA 6",
+      "version": "1.4",
+      "appStoreUrl": "https://apps.apple.com/cn/app/gtacity-map-weapons-cars/id6832487834?uo=4",
+      "status": "unverified",
+      "storefront": "cn",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 6832487834,
+      "appType": "software",
+      "category": "参考资料",
+      "previousVersion": "1.3",
+      "change": "version"
+    },
+    {
+      "id": "signal-342548956",
+      "name": "TurboScan™ Pro: PDF scanner",
+      "version": "3.4.4",
+      "appStoreUrl": "https://apps.apple.com/cn/app/turboscan-pro/id342548956?uo=4",
+      "status": "unverified",
+      "storefront": "cn",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 342548956,
+      "appType": "software",
+      "category": "商务",
+      "previousVersion": "3.4.3",
+      "change": "version"
+    },
+    {
+      "id": "signal-948944368",
+      "name": "全屏浏览器 - 用得全屏才是好浏览器！",
+      "version": "10.18.0",
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E5%85%A8%E5%B1%8F%E6%B5%8F%E8%A7%88%E5%99%A8-%E7%94%A8%E5%BE%97%E5%85%A8%E5%B1%8F%E6%89%8D%E6%98%AF%E5%A5%BD%E6%B5%8F%E8%A7%88%E5%99%A8/id948944368?uo=4",
+      "status": "unverified",
+      "storefront": "cn",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 948944368,
+      "appType": "software",
+      "category": "工具",
+      "previousVersion": "10.17.0",
+      "change": "version"
+    },
+    {
+      "id": "signal-960672631",
+      "name": "友空间",
+      "version": "8.5.4",
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E5%8F%8B%E7%A9%BA%E9%97%B4/id960672631?uo=4",
+      "status": "unverified",
+      "storefront": "cn",
+      "storefronts": [
+        "cn"
+      ],
+      "itunesId": 960672631,
+      "appType": "software",
+      "category": "商务",
+      "previousVersion": "8.5.3",
+      "change": "version"
+    },
+    {
+      "id": "signal-740204574",
+      "name": "Ananda: Binaural Beats",
+      "version": "1.5.6",
+      "appStoreUrl": "https://apps.apple.com/cn/app/ananda-binaural-beats/id740204574?uo=4",
+      "status": "unverified",
+      "storefront": "cn",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 740204574,
+      "appType": "software",
+      "category": "生活",
+      "previousVersion": "1.5.5",
+      "change": "version"
+    },
+    {
+      "id": "signal-6446162922",
+      "name": "原迹笔记",
+      "version": "2.0.7",
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E5%8E%9F%E8%BF%B9%E7%AC%94%E8%AE%B0/id6446162922?uo=4",
+      "status": "unverified",
+      "storefront": "cn",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 6446162922,
+      "appType": "software",
+      "category": "效率",
+      "previousVersion": "2.0.6",
+      "change": "version"
+    },
+    {
+      "id": "signal-1465582821",
+      "name": "Coloring Watch",
+      "version": "7.5.1",
+      "appStoreUrl": "https://apps.apple.com/cn/app/coloring-watch/id1465582821?uo=4",
+      "status": "unverified",
+      "storefront": "cn",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 1465582821,
+      "appType": "software",
+      "category": "娱乐",
+      "previousVersion": "7.5.0",
+      "change": "version"
+    },
+    {
+      "id": "signal-6761716457",
+      "name": "喝点儿",
+      "version": "2.0.53",
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E5%96%9D%E7%82%B9%E5%84%BF/id6761716457?uo=4",
+      "status": "unverified",
+      "storefront": "cn",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 6761716457,
+      "appType": "software",
+      "category": "美食佳饮",
+      "previousVersion": "2.0.52",
+      "change": "version"
+    },
+    {
+      "id": "signal-6807280366",
+      "name": "DeviceBeat",
       "version": "1.2.1",
-      "appStoreUrl": "https://apps.apple.com/us/app/yellpop/id6791618022?uo=4",
+      "appStoreUrl": "https://apps.apple.com/us/app/devicebeat/id6807280366?uo=4",
       "status": "unverified",
       "storefront": "us",
       "storefronts": [
         "cn",
         "us"
       ],
-      "itunesId": 6791618022,
+      "itunesId": 6807280366,
+      "appType": "software",
+      "category": "工具",
+      "previousVersion": "1.1.0",
+      "change": "version"
+    },
+    {
+      "id": "signal-6807343245",
+      "name": "猪猪存钱-每日打卡攒钱储蓄计划小金库目标养成记账本",
+      "version": "1.1.1",
+      "appStoreUrl": "https://apps.apple.com/us/app/piggy-challenge-save-daily/id6807343245?uo=4",
+      "status": "unverified",
+      "storefront": "us",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 6807343245,
+      "appType": "software",
+      "category": "财务",
+      "previousVersion": "1.1",
+      "change": "version"
+    },
+    {
+      "id": "signal-6808991663",
+      "name": "Foma：触控排版设计",
+      "version": "1.2.4",
+      "appStoreUrl": "https://apps.apple.com/us/app/foma/id6808991663?uo=4",
+      "status": "unverified",
+      "storefront": "us",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 6808991663,
+      "appType": "software",
+      "category": "图形与设计",
+      "previousVersion": "1.2.3",
+      "change": "version"
+    },
+    {
+      "id": "signal-6810070410",
+      "name": "市场魔方-A股美日韩股黄金暗盘行情",
+      "version": "1.3.3",
+      "appStoreUrl": "https://apps.apple.com/us/app/%E5%B8%82%E5%9C%BA%E9%AD%94%E6%96%B9-a%E8%82%A1%E7%BE%8E%E6%97%A5%E9%9F%A9%E8%82%A1%E9%BB%84%E9%87%91%E6%9A%97%E7%9B%98%E8%A1%8C%E6%83%85/id6810070410?uo=4",
+      "status": "unverified",
+      "storefront": "us",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 6810070410,
+      "appType": "software",
+      "category": "工具",
+      "previousVersion": "1.3.2",
+      "change": "version"
+    },
+    {
+      "id": "signal-361964929",
+      "name": "中国国航-凤凰知音会员的行程管家",
+      "version": "7.54.3",
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E4%B8%AD%E5%9B%BD%E5%9B%BD%E8%88%AA-%E5%87%A4%E5%87%B0%E7%9F%A5%E9%9F%B3%E4%BC%9A%E5%91%98%E7%9A%84%E8%A1%8C%E7%A8%8B%E7%AE%A1%E5%AE%B6/id361964929?uo=4",
+      "status": "unverified",
+      "storefront": "cn",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 361964929,
+      "appType": "software",
+      "category": "旅游",
+      "previousVersion": "7.54.2",
+      "change": "version"
+    },
+    {
+      "id": "signal-6746699177",
+      "name": "Lysoniq",
+      "version": "2.0.0",
+      "appStoreUrl": "https://apps.apple.com/cn/app/lysoniq/id6746699177?uo=4",
+      "status": "unverified",
+      "storefront": "cn",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 6746699177,
+      "appType": "software",
+      "category": "音乐",
+      "previousVersion": "1.3.7",
+      "change": "version"
+    },
+    {
+      "id": "signal-6801713774",
+      "name": "专注花园：番茄钟与计时器",
+      "version": "1.4",
+      "appStoreUrl": "https://apps.apple.com/us/app/daily-blossom-focus-timer/id6801713774?uo=4",
+      "status": "unverified",
+      "storefront": "us",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 6801713774,
+      "appType": "software",
+      "category": "效率",
+      "previousVersion": "",
+      "change": "first_seen"
+    },
+    {
+      "id": "signal-6803774393",
+      "name": "我有事",
+      "version": "1.4",
+      "appStoreUrl": "https://apps.apple.com/us/app/imbusy-local-scenario-calls/id6803774393?uo=4",
+      "status": "unverified",
+      "storefront": "us",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 6803774393,
+      "appType": "software",
+      "category": "工具",
+      "previousVersion": "",
+      "change": "first_seen"
+    },
+    {
+      "id": "signal-6806151832",
+      "name": "MiniCheck",
+      "version": "1.4.0",
+      "appStoreUrl": "https://apps.apple.com/us/app/minicheck-habit-calendar/id6806151832?uo=4",
+      "status": "unverified",
+      "storefront": "us",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 6806151832,
+      "appType": "software",
+      "category": "效率",
+      "previousVersion": "",
+      "change": "first_seen"
+    },
+    {
+      "id": "signal-419805549",
+      "name": "万年历-日历天气黄历农历查询工具",
+      "version": "7.6.2",
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E4%B8%87%E5%B9%B4%E5%8E%86-%E6%97%A5%E5%8E%86%E5%A4%A9%E6%B0%94%E9%BB%84%E5%8E%86%E5%86%9C%E5%8E%86%E6%9F%A5%E8%AF%A2%E5%B7%A5%E5%85%B7/id419805549?uo=4",
+      "status": "unverified",
+      "storefront": "cn",
+      "storefronts": [
+        "cn"
+      ],
+      "itunesId": 419805549,
+      "appType": "software",
+      "category": "工具",
+      "previousVersion": "7.6.1",
+      "change": "version"
+    },
+    {
+      "id": "signal-477793710",
+      "name": "Virtual Scoreboard: 记分器",
+      "version": "5.0.3",
+      "appStoreUrl": "https://apps.apple.com/cn/app/virtual-scoreboard-%E8%AE%B0%E5%88%86%E5%99%A8/id477793710?uo=4",
+      "status": "unverified",
+      "storefront": "cn",
+      "storefronts": [
+        "cn"
+      ],
+      "itunesId": 477793710,
+      "appType": "software",
+      "category": "体育",
+      "previousVersion": "5.0.2",
+      "change": "version"
+    },
+    {
+      "id": "signal-1354910662",
+      "name": "PDF Editor ,PDF Book Reader ®",
+      "version": "17.6",
+      "appStoreUrl": "https://apps.apple.com/cn/app/pdf%E7%BC%96%E8%BE%91%E5%99%A8-pdf%E5%9B%BE%E4%B9%A6%E9%98%85%E8%AF%BB%E5%99%A8/id1354910662?uo=4",
+      "status": "unverified",
+      "storefront": "cn",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 1354910662,
+      "appType": "software",
+      "category": "工具",
+      "previousVersion": "",
+      "change": "first_seen"
+    },
+    {
+      "id": "signal-6779474668",
+      "name": "SpeedZip解压缩：ZIP、RAR、7Z",
+      "version": "1.6.9",
+      "appStoreUrl": "https://apps.apple.com/cn/app/speedzip%E8%A7%A3%E5%8E%8B%E7%BC%A9-zip-rar-7z/id6779474668?uo=4",
+      "status": "unverified",
+      "storefront": "cn",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 6779474668,
+      "appType": "software",
+      "category": "工具",
+      "previousVersion": "1.6.8",
+      "change": "version"
+    },
+    {
+      "id": "signal-6807807280",
+      "name": "CAD画图-CAD制图绘图编辑器",
+      "version": "1.1.6",
+      "appStoreUrl": "https://apps.apple.com/us/app/cad-studio-dwg-viewer-editor/id6807807280?uo=4",
+      "status": "unverified",
+      "storefront": "us",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 6807807280,
+      "appType": "software",
+      "category": "图形与设计",
+      "previousVersion": "",
+      "change": "first_seen"
+    },
+    {
+      "id": "signal-6811341919",
+      "name": "Decalcomanie - 对折绘画",
+      "version": "1.0.2",
+      "appStoreUrl": "https://apps.apple.com/us/app/decalcomanie-paint-fold/id6811341919?uo=4",
+      "status": "unverified",
+      "storefront": "us",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 6811341919,
+      "appType": "software",
+      "category": "图形与设计",
+      "previousVersion": "",
+      "change": "first_seen"
+    },
+    {
+      "id": "signal-6813760931",
+      "name": "通胜 2027",
+      "version": "12.0.1",
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E9%80%9A%E8%83%9C-2027/id6813760931?uo=4",
+      "status": "unverified",
+      "storefront": "cn",
+      "storefronts": [
+        "cn"
+      ],
+      "itunesId": 6813760931,
+      "appType": "software",
+      "category": "参考资料",
+      "previousVersion": "12.0",
+      "change": "version"
+    },
+    {
+      "id": "signal-6791312094",
+      "name": "Color My Pictures",
+      "version": "1.0.1",
+      "appStoreUrl": "https://apps.apple.com/cn/app/color-my-pictures/id6791312094?uo=4",
+      "status": "unverified",
+      "storefront": "cn",
+      "storefronts": [
+        "cn",
+        "us"
+      ],
+      "itunesId": 6791312094,
       "appType": "software",
       "category": "娱乐",
       "previousVersion": "",
       "change": "first_seen"
     },
     {
-      "id": "signal-6796633872",
-      "name": "任务岛：专注每一项任务",
-      "version": "1.1.4",
-      "appStoreUrl": "https://apps.apple.com/us/app/taskisland-tasks-focus/id6796633872?uo=4",
+      "id": "signal-6799457926",
+      "name": "Canopyplot: Canopy Cover",
+      "version": "4.0",
+      "appStoreUrl": "https://apps.apple.com/cn/app/canopyplot-canopy-cover/id6799457926?uo=4",
       "status": "unverified",
-      "storefront": "us",
+      "storefront": "cn",
       "storefronts": [
         "cn",
         "us"
       ],
-      "itunesId": 6796633872,
+      "itunesId": 6799457926,
       "appType": "software",
       "category": "效率",
-      "previousVersion": "",
-      "change": "first_seen"
-    },
-    {
-      "id": "signal-1313192037",
-      "name": "Home Workout - No Equipments",
-      "version": "1.57.0",
-      "appStoreUrl": "https://apps.apple.com/cn/app/%E7%A7%81%E4%BA%BA%E5%81%A5%E8%BA%AB%E6%95%99%E7%BB%83-%E6%97%A0%E9%9C%80%E5%99%A8%E6%A2%B0/id1313192037?uo=4",
-      "status": "unverified",
-      "storefront": "cn",
-      "storefronts": [
-        "cn",
-        "us"
-      ],
-      "itunesId": 1313192037,
-      "appType": "software",
-      "category": "健康健美",
-      "previousVersion": "1.56.0",
-      "change": "version"
-    },
-    {
-      "id": "signal-643351983",
-      "name": "Slopes: Ski & Snowboard",
-      "version": "2026.25",
-      "appStoreUrl": "https://apps.apple.com/cn/app/slopes-ski-snowboard/id643351983?uo=4",
-      "status": "unverified",
-      "storefront": "cn",
-      "storefronts": [
-        "cn",
-        "us"
-      ],
-      "itunesId": 643351983,
-      "appType": "software",
-      "category": "体育",
-      "previousVersion": "2026.24",
-      "change": "version"
-    },
-    {
-      "id": "signal-6758337443",
-      "name": "Plastic: Vinyl, CD for Discogs",
-      "version": "2.33.1",
-      "appStoreUrl": "https://apps.apple.com/cn/app/plastic-%E9%BB%91%E8%83%B6%E4%B8%8E-cd-%E7%AE%A1%E7%90%86-%E6%94%AF%E6%8C%81-discogs/id6758337443?uo=4",
-      "status": "unverified",
-      "storefront": "cn",
-      "storefronts": [
-        "cn",
-        "us"
-      ],
-      "itunesId": 6758337443,
-      "appType": "software",
-      "category": "音乐",
-      "previousVersion": "2.33",
-      "change": "version"
-    },
-    {
-      "id": "signal-6761806680",
-      "name": "AlbumX：照片清理、相册整理与幻灯片",
-      "version": "2.7.0",
-      "appStoreUrl": "https://apps.apple.com/cn/app/albumx-%E7%85%A7%E7%89%87%E6%B8%85%E7%90%86-%E7%9B%B8%E5%86%8C%E6%95%B4%E7%90%86%E4%B8%8E%E5%B9%BB%E7%81%AF%E7%89%87/id6761806680?uo=4",
-      "status": "unverified",
-      "storefront": "cn",
-      "storefronts": [
-        "cn",
-        "us"
-      ],
-      "itunesId": 6761806680,
-      "appType": "software",
-      "category": "摄影与录像",
-      "previousVersion": "2.6.0",
-      "change": "version"
-    },
-    {
-      "id": "signal-6781260591",
-      "name": "HR & SpO2 - Companion App",
-      "version": "4.2",
-      "appStoreUrl": "https://apps.apple.com/cn/app/%E5%BF%83%E7%8E%87%E8%A1%80%E6%B0%A7-%E4%BC%B4%E4%BE%A3%E5%BA%94%E7%94%A8/id6781260591?uo=4",
-      "status": "unverified",
-      "storefront": "cn",
-      "storefronts": [
-        "cn",
-        "us"
-      ],
-      "itunesId": 6781260591,
-      "appType": "software",
-      "category": "健康健美",
       "previousVersion": "",
       "change": "first_seen"
     }
   ],
   "addedCounts": {
-    "software": 9,
-    "game": 1,
+    "software": 8,
+    "game": 0,
     "unknown": 0
   },
   "coverageCN": {
-    "poolSize": 14748,
+    "poolSize": 14769,
     "lookupScheduled": 605,
     "priorityScheduled": 5,
-    "lookupReturned": 527,
+    "lookupReturned": 468,
     "categoryFeedsSucceeded": 28,
     "categoryFeedsAttempted": 28,
     "gameFeedsSucceeded": 12,
     "gameFeedsAttempted": 12,
     "gameGenreIds": [
-      7014,
-      7015,
-      7016,
-      7017,
-      7018,
-      7019
+      7001,
+      7002,
+      7003,
+      7004,
+      7005,
+      7006
     ],
     "genreIds": [
-      6016,
-      6017,
-      6018,
-      6020,
-      6021,
-      6022,
-      6023,
-      6024
+      6026,
+      6027,
+      6000,
+      6001,
+      6002,
+      6003,
+      6004,
+      6005
     ],
-    "time": "2026-12-23T02:38:57+00:00"
+    "time": "2026-12-23T10:31:02+00:00"
   },
   "coverageUS": {
-    "time": "2026-12-23T02:43:07+00:00",
-    "poolSize": 23158,
+    "time": "2026-12-23T10:35:16+00:00",
+    "poolSize": 23210,
     "lookupScheduled": 600,
     "lookupAttempted": 600,
-    "lookupReturned": 582,
+    "lookupReturned": 574,
     "lookupRequestsSucceeded": 20,
     "categoryFeedsAttempted": 28,
     "categoryFeedsSucceeded": 28,
@@ -1448,7 +2014,7 @@
     "status": "partial"
   },
   "scanOutcomes": {
-    "time": "2026-12-23T02:46:26+00:00",
+    "time": "2026-12-23T10:38:55+00:00",
     "storefronts": {
       "cn": "completed",
       "us": "partial"
