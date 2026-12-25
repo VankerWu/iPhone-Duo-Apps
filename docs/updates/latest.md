@@ -1,127 +1,193 @@
 # 本轮抓取报告
-2026-12-24T23:46:13+00:00
+2026-12-25T06:40:27+00:00
 
 新增收录、版本更新和适配线索分开统计；不代表本站实测。
 
 ## 国区扫描范围
-候选池 14955 个 ID；本轮计划检查 605 个；分类榜单成功 28/28。
+候选池 14981 个 ID；本轮计划检查 605 个；分类榜单成功 28/28。
 候选池不等于适配数量，未完成的部分后续轮询。
 其中游戏子分类榜单成功 12/12。
 
 ## 美区扫描范围
-候选池 23616 个 ID；本轮计划检查 600 个；分类榜单成功 28/28。
+候选池 23692 个 ID；本轮计划检查 600 个；分类榜单成功 28/28。
 候选池不等于适配数量，未完成的部分后续轮询。
 其中游戏子分类榜单成功 12/12。
-Lookup 返回 592/600 个条目；网页解析 28/30。
+Lookup 返回 591/600 个条目；网页解析 29/30。
 各地区的版本说明独立保存；美区声明不代表国区已适配。
 本轮部分计划目标未返回资料或来源未完成；保留候选继续轮询，不据此推断已下架或已适配。
 
-## 新增 App（8）
-- 潮自拍〔国区〕｜5.2.0
-- Pet Monitor VIGI〔国区〕｜26.3
-- Everypay〔国区〕｜1.2.1
-- ProMovie 专业摄像机〔国区〕｜1.11.15
-- RECalc Pro〔美区〕｜4.0
-- Tic Tac Toe Pro〔美区〕｜3.10
-- Deep Green〔美区〕｜2.1.2
-- PressReader: News & Magazines〔美区〕｜8.5
+## 新增 App（6）
+- 快扫二维码〔国区〕｜1.0.22
+- Hearts Premium〔美区〕｜2.30
+- Hangman Pro〔美区〕｜1.60
+- Backgammon Pro〔美区〕｜2.30
+- Japanese Birds〔美区〕｜1.5.2
+- BarkeepApp〔美区〕｜8.4
 
-## 已有 App 版本更新（11）
-- iReal Pro〔美区〕｜2026.11 → 2026.12.2
-- 手表播放器〔国区〕｜6.4.0 → 6.5.0
-- Blackjack 21 Pro Multi-Hand〔美区〕｜11.0.1 → 11.0.4
-- The Weather Channel - Radar〔美区〕｜16.33.0 → 16.35
-- Acrobits: VoIP SIP Softphone〔美区〕｜26.1.21 → 26.1.33
-- FOX Sports: Watch Live Games〔美区〕｜5.163.1 → 5.163.2
-- Phrase Party! Pro — catch it〔美区〕｜13.4.1 → 14.1.0
-- Yahoo News: Daily News For You〔美区〕｜102.0.0 → 103.0.0
-- eBay online shopping & selling〔美区〕｜6.285.0 → 6.287.0
-- AeroWeather Lite〔美区〕｜3.16.4 → 3.16.5
-- CalenGoo Calendar〔美区〕｜1.5.107 → 1.5.108
+## 已有 App 版本更新（32）
+- Netflix〔美区〕｜26.9.0 → 26.10.0
+- 小红书〔国区〕｜9.60.1 → 9.61
+- KakaoTalk〔美区〕｜26.10.3 → 26.11.2
+- iSpazio〔美区〕｜5.16.2 → 5.17.4
+- 德语助手 Dehelper德语词典翻译工具〔国区〕｜26.11.2 → 26.12.0
+- 斗鱼〔国区〕｜8.270 → 8.271
+- 三眼监控 - 远程看家与宝宝监护〔国区〕｜1.1.6 → 1.1.7
+- AirBuild: AI App Teammates〔国区〕｜1.8.6 → 1.8.8
+- Spendi: 记账本〔国区〕｜2.0.0 → 2.1.0
+- Yahoo Fantasy Sports: NFL, MLB〔美区〕｜12.14.1 → 12.15.1
+- Priceline - Hotel, Car, Flight〔美区〕｜37.5.1 → 37.7
+- Blackjack 21 Multi-Hand (Pro)〔美区〕｜11.0.0 → 11.0.4
+- Quran Majeed – القران الكريم〔美区〕｜12.1.1 → 12.2.1
+- iTanpura〔美区〕｜9.7.1 → 9.7.8
+- 虎嗅-科技头条财经新闻热点资讯〔国区〕｜9.13.7 → 9.14.0
+- 宝宝生活记录〔国区〕｜6.10.1 → 6.11
+- 宝宝生活记录 Pro〔国区〕｜6.10 → 6.11
+- Flipboard: The Social Magazine〔美区〕｜4.3.76 → 4.3.77
+- Pythona - Python 3 IDE〔国区〕｜2.10.0 → 2.10.1
+- Hipstamatic 相机〔国区〕｜378 → 379
+- 百度-AI智能搜索〔国区〕｜15.89.0 → 15.90.0
+- 悬浮时钟-抢购秒杀助手〔国区〕｜5.4.0 → 5.4.1
+- Quran Majeed Pro القرآن المجيد〔美区〕｜12.1.1 → 12.2.1
+- Logos Bible〔美区〕｜55.0.0 → 56.0.1
+- TurboScan™ Pro: PDF scanner〔美区〕｜3.4.3 → 3.4.4
+- GALAXIA 银河战机〔国区〕｜7.5 → 8.1
+- Ananda: Binaural Beats〔美区〕｜1.5.5 → 1.5.6
+- 同花顺期货通-期货行情资讯投资平台〔国区〕｜4.24.02 → 4.25.01
+- 原迹笔记〔国区〕｜2.0.7 → 2.0.8
+- Glow Hockey 2 Premium〔美区〕｜2.2.12 → 2.2.17
+- Glow Hockey 2〔美区〕｜2.2.15 → 2.2.17
+- 通胜 2027〔国区〕｜12.0.1 → 12.0.2
 
-## 新增或变化的适配线索（17）
-- 日历 - Family organizer planner〔国区〕｜5.2.6
-  证据版本：5.2.6；v5.2.5: • 支持以实时活动自动显示事件倒计时。 ----------------------------------- Timepage 现已支持 iPhone Duo。 合上时，它就是你熟悉又喜爱的那款日历。打开后，你的日程会在更大的屏幕上展开。全新的竖向导航专为 iPhone Duo 设计，界面也会随你的使用方式自动适配。 而且不只是 iPhone Duo：Timepage 现在也支持在 iPad 上使用多个窗口。将两个 Timepage 窗口并排打开，一边显示今天精确到分钟的日程，另一边显示整个月，或者按你喜欢的方式自由安排。 我们是一支由真实的人组成的小团队，非常期待听到你的反馈。欢迎发送邮件至 timepage@bonobolabs.com 和我们打个招呼。
-  https://apps.apple.com/cn/app/%E6%97%A5%E5%8E%86-family-organizer-planner/id989178902?uo=4
-- 我的天气 · MyWeather - 十五日天气预报〔国区〕｜3.5.2
-  证据版本：3.5.2；- 现已适配 iPhone Duo，展开手机，预见未来
-  https://apps.apple.com/cn/app/%E6%88%91%E7%9A%84%E5%A4%A9%E6%B0%94-myweather-%E5%8D%81%E4%BA%94%E6%97%A5%E5%A4%A9%E6%B0%94%E9%A2%84%E6%8A%A5/id1003715695?uo=4
-- 同花顺-炒股、股票〔美区〕｜12.19.00
-  证据版本：12.19.00；1、适配iPhone Duo 2、优化产品性能，股票看盘更流畅
-  https://apps.apple.com/us/app/%E5%90%8C%E8%8A%B1%E9%A1%BA-%E7%82%92%E8%82%A1-%E8%82%A1%E7%A5%A8/id303191318?uo=4
-- Oz Weather Plus〔美区〕｜4.8.3
-  证据版本：4.8；v4.8 * IMPROVED - App has been modernised and optimised for Liquid Glass and iPhone Duo in all poses. Dark mode has a less intrusive background color appearance. * IMPROVED - iPad screen layout has been refined and now provides three columns of information in landscape mode * IMPROVED - Auto setting for Overlay Tinting which automatically switches with de…
-  https://apps.apple.com/us/app/id731781859
-- eBay online shopping & selling〔美区〕｜6.287.0
-  证据版本：6.287.0；The eBay app you love, now supporting iPhone Duo! Bug fixes and performance improvements. We are listening! Shake your phone if you experience a problem with the app or want to send us feedback about your experience on eBay.
-  https://apps.apple.com/us/app/ebay-online-shopping-selling/id282614216?uo=4
-- CalenGoo Calendar〔美区〕｜1.5.108
-  证据版本：1.5.108；…ch complication with all-day events - Flat and glass toolbar design options on iOS 27 - Half-open layouts for iPhone Duo - Bug fixes
-  https://apps.apple.com/us/app/calengoo-calendar/id300370871?uo=4
-- 短信王者-极速连发，群发模板+专属动画沉浸式体验〔国区〕｜1.3.0
-  证据版本：1.3.0；打磨界面，亦打磨年味。 【优化】UI 优化、Bug 修复。 【优化】羊年来了，马年的节日卡片、动画替换成羊年 【适配】适配 iPhone、iPad、iPhone Duo
-  https://apps.apple.com/cn/app/id6758457401
-- Plastic: Vinyl, CD for Discogs〔国区〕｜2.32.3
-  证据版本：2.32.3；…以选择显示哪些项目，自定义排列顺序。 • 按曲名或参与录制的乐手搜索，结果中会直接显示匹配的曲目或署名。 • “相似氛围”每天从你的收藏中推荐唱片，带你重温旧爱。 • 离线也能浏览已同步的资料库。 • 折叠、展开或旋转 iPhone Duo 时，界面布局会随之调整。 • 新增简体中文、德语、法语、西班牙语、意大利语、葡萄牙语（巴西）、韩语、日语、土耳其语和希腊语。 修复了一些问题并提升了性能。
-  https://apps.apple.com/cn/app/id6758337443
-- Sunday First〔国区〕｜2.2
-  证据版本：2.2；我们精简了日历设计，让整体看起来更协调统一。同时，我们也针对 iPhone Duo 的所有屏幕、方向和铰链位置进行了优化。快来逐一体验吧！
-  https://apps.apple.com/cn/app/id6758530388
-- 潮自拍〔国区〕｜5.2.0
-  证据版本：5.2.0；- 适配 iOS 27，全新液态玻璃界面，操作更顺手。 - 适配 iPhone Duo，支持双屏预览及外屏自选视频。 - 新增长按锁定对焦与曝光，构图更自由。 - 新增自动微距开关，近拍随心掌控。 - 优化实况拍摄与保存体验，提升拍摄流畅度。
-  https://apps.apple.com/cn/app/%E6%BD%AE%E8%87%AA%E6%8B%8D/id1014277964?uo=4
-- Pet Monitor VIGI〔国区〕｜26.3
-  证据版本：26.3；New in this release: • Optimized for iPhone Duo. • Updated for Liquid Glass. • Added live monitoring from the Apple Watch. • Bug fixes and stability improvements.
-  https://apps.apple.com/cn/app/pet-monitor-vigi/id1035127285?uo=4
-- Everypay〔国区〕｜1.2.1
-  证据版本：1.2.1；Support for iPhone Duo
-  https://apps.apple.com/cn/app/everypay/id1054646951?uo=4
-- ProMovie 专业摄像机〔国区〕｜1.11.15
-  证据版本：1.11.15；• 新增 1:1（方形）视频格式。 • 支持 iPhone Duo、iPhone 18 Pro 和 iPhone 18 Pro Max。 • 问题修复（音频录制、外接显示器、Apple Watch 等）。
-  https://apps.apple.com/cn/app/promovie-%E4%B8%93%E4%B8%9A%E6%91%84%E5%83%8F%E6%9C%BA/id1076481548?uo=4
-- RECalc Pro〔美区〕｜4.0
-  证据版本：4.0；- Modernized app architecture with native iPhone Duo support. - Added recurring Extra Payments (monthly or yearly) via long press on Dn Pmt, showing interest savings and early payoff across loan summaries and amortization schedules. - Added compact PDF export and AirPrint support for loan summaries and amortization sched…
-  https://apps.apple.com/us/app/recalc-pro/id291821697?uo=4
-- Tic Tac Toe Pro〔美区〕｜3.10
-  证据版本：3.10；• Optimized for iPhone Duo • Minor bug fixes
-  https://apps.apple.com/us/app/tic-tac-toe-pro/id294293446?uo=4
-- Deep Green〔美区〕｜2.1.2
-  证据版本：2.1.2；Deep Green 2.1.2 is made for iPhone Duo and gives the board more room everywhere. - MADE FOR IPHONE DUO: Deep Green adapts to both displays and every pose. The board keeps to the upper half in laptop pose, centers on the fold in book pose – like a folding chess board – and spans the fold when open flat. The …
-  https://apps.apple.com/us/app/deep-green/id299471086?uo=4
-- PressReader: News & Magazines〔美区〕｜8.5
-  证据版本：8.5；Thank you for using PressReader. This update contains bug fixes and performance improvements. • Native iPhone Duo support: PressReader now runs natively on both the outer and inner screens in every pose, so no more resized or letterboxed views. Every screen has been redesigned for the iPhone Duo layout, with the top bar moved to the side. Your newspapers and magazines finally get …
-  https://apps.apple.com/us/app/pressreader-news-magazines/id313904711?uo=4
+## 新增或变化的适配线索（22）
+- 法语助手〔美区〕｜26.12.0
+  证据版本：26.12.0；… 【近期更新】 - 全新 可以在Apple Watch上使用单词播放、AI口语对话和背单词 - 新增 文件阅读支持导出笔记，可自定义排版，并提供多种导出格式 - 新增 背单词顶部进度条，支持撤回上个单词 - 新增 适配 iPhone Duo 界面 - 新增「短视频学单词」可以查看所有点赞的视频 - 优化 查词自动发音支持复读，需要在发音设置中开启复读模式 - 新增 iPad单词列表支持显示到右侧 - 新增 词汇量测试支持「单词PK」 - 新增 AI解释问答新增丰富模板，支持自定义提示词
+  https://apps.apple.com/us/app/%E6%B3%95%E8%AF%AD%E5%8A%A9%E6%89%8B/id327432856?uo=4
+- 德语助手 Dehelper德语词典翻译工具〔美区〕｜26.12.0
+  证据版本：26.12.0；… 【近期更新】 - 全新 可以在Apple Watch上使用单词播放、AI口语对话和背单词 - 新增 文件阅读支持导出笔记，可自定义排版，并提供多种导出格式 - 新增 背单词顶部进度条，支持撤回上个单词 - 新增 适配 iPhone Duo 界面 - 新增「短视频学单词」可以查看所有点赞的视频 - 优化 查词自动发音支持复读，需要在发音设置中开启复读模式 - 新增 iPad单词列表支持显示到右侧 - 新增 词汇量测试支持「单词PK」 - 新增 AI解释问答新增丰富模板，支持自定义提示词
+  https://apps.apple.com/us/app/%E5%BE%B7%E8%AF%AD%E5%8A%A9%E6%89%8B-dehelper%E5%BE%B7%E8%AF%AD%E8%AF%8D%E5%85%B8%E7%BF%BB%E8%AF%91%E5%B7%A5%E5%85%B7/id340820736?uo=4
+- 欧路词典〔美区〕｜26.12.0
+  证据版本：26.12.0；… 【近期更新】 - 全新 可以在Apple Watch上使用单词播放、AI口语对话和背单词 - 新增 文件阅读支持导出笔记，可自定义排版，并提供多种导出格式 - 新增 背单词顶部进度条，支持撤回上个单词 - 新增 适配 iPhone Duo 界面 - 新增「短视频学单词」可以查看所有点赞的视频 - 优化 查词自动发音支持复读，需要在发音设置中开启复读模式 - 新增 iPad单词列表支持显示到右侧 - 新增 词汇量测试支持「单词PK」 - 新增 AI解释问答新增丰富模板，支持自定义提示词
+  https://apps.apple.com/us/app/%E6%AC%A7%E8%B7%AF%E8%AF%8D%E5%85%B8/id367278030?uo=4
+- 斗地主经典版-单机游戏欢乐版棋牌残局闯关〔国区〕｜9.0.15
+  证据版本：9.0.15；斗地主经典版，完美单机！ 强力AI随时开局，支持单机无网络！ 多人对战，海量玩法！ 适配 iphone duo，横竖屏切换！ 优化iWatch玩法，新增手表新玩法！ 修复已知问题，优化性能！
+  https://apps.apple.com/cn/app/%E6%96%97%E5%9C%B0%E4%B8%BB%E7%BB%8F%E5%85%B8%E7%89%88-%E5%8D%95%E6%9C%BA%E6%B8%B8%E6%88%8F%E6%AC%A2%E4%B9%90%E7%89%88%E6%A3%8B%E7%89%8C%E6%AE%8B%E5%B1%80%E9%97%AF%E5%85%B3/id1102002812?uo=4
+- iLehra〔美区〕｜10.3.0
+  证据版本：10.3.0；…e natural sounding instrument play - UI Refresh for colors, flatter look on buttons, etc. - Added support for iPhone Duo: the app now adapts to its wide, foldable screen as well as the smaller outside screen - Updated for iOS 26 and iOS 27, including the new Liquid Glass look for the tab bar, toolbars and buttons - Improved iPad layout for split view, etc. When the window is resized smal…
+  https://apps.apple.com/us/app/ilehra/id333183750?uo=4
+- iTablaPro〔美区〕｜12.4.3
+  证据版本：12.4.3；…rt Mode button icon changed - Minor enhancements & fixes New in version 12: ============= - Added support for iPhone Duo: the app now adapts to its wide, foldable screen as well as the smaller outside screen - UI Refresh for colors, flatter look on buttons, etc. - Updated for iOS 26 and iOS 27, including the new Liquid Glass look for the tab bar, toolbars and buttons - Improved iPad layo…
+  https://apps.apple.com/us/app/itablapro/id337350026?uo=4
+- iTanpura〔美区〕｜9.7.8
+  证据版本：9.7.8；…- Improved tuner with better accuracy that ignores instrument sound via echo cancellation - Added support for iPhone Duo & iOS 27 - Added Presets for Raag Gavati & Raag Ahir-Lalit. To get the new presets tap the menu button at the top right of the presets screen and choose “Reload Original Presets” from the menu.
+  https://apps.apple.com/us/app/itanpura/id326115058?uo=4
+- Prolost Watches〔国区〕｜1.5
+  证据版本：1.5；…f new features, refined designs, and bug fixes. Literally too many to list, but I’ll still try: - Support for iPhone Duo - Recently Worn and Wrist Share complications now feature chart previews. - There’s also an optional Chart display mode for the Collection complication (formerly All Watches). - And a new design for the Events complication. - Brands can now have “Short Names,” which ar…
+  https://apps.apple.com/cn/app/id6758811451
+- RoxWatch: Hybrid Race Timer〔国区〕｜1.0.7
+  证据版本：1.0.7；- 新功能：用 Garmin 完成的训练结束后自动进入 iPhone 历史记录，另有按钮可导入手表的全部历史 - 针对 iPhone Duo 优化：展开后，App 同时利用屏幕左右两侧 - 全新图标与启动动画 - 新增德语、西班牙语和葡萄牙语 - 启动更流畅，并包含多项修复与改进
+  https://apps.apple.com/cn/app/id6758763578
+- FileBrowser - Document Manager〔美区〕｜26.10
+  证据版本：26.10；Just a few bug fixes in this update. * Fixed iPhone Duo layout issues for some popup windows. * Fixed playing videos via AirPlay. * Fixed some SRT files not being processed. Thank you for helping to make our apps better. If you would like to rate or leave a review on the App Store, we look forward to hearing your feedback. …
+  https://apps.apple.com/us/app/filebrowser-documents-manager/id364738545?uo=4
+- Ananda: Binaural Beats〔美区〕｜1.5.6
+  证据版本：1.5.4；Ananda now supports iPhone Duo, with layouts adapted to its screens. Also includes stability improvements and bug fixes.
+  https://apps.apple.com/us/app/id740204574
+- 酒便利〔美区〕｜3.12.45
+  证据版本：3.12.45；- 适配iPhone Duo, 修复已知问题
+  https://apps.apple.com/us/app/id741897886
+- ProBox Plus〔国区〕｜3.1.0
+  证据版本：3.1.0；iPhone Duo support, optional service notices as notifications, accessibility and playback improvements, and stability fixes.
+  https://apps.apple.com/cn/app/id6758825720
+- 替你记 · 体重与用药记录〔国区〕｜1.0.7
+  证据版本：1.0.7；适配 iPhone Duo 的内屏与外屏，优化展开与合上时的页面布局。
+  https://apps.apple.com/cn/app/id6758604940
+- MD on Call〔美区〕｜7.3.1
+  证据版本：7.3.1；Added support for iPhone Duo, fixes and improvements.
+  https://apps.apple.com/us/app/md-on-call/id333195169?uo=4
+- Newsday〔美区〕｜7.1.0
+  证据版本：7.1.0；This update adds support for iPhone Duo and Liquid Glass navigation. We’ve also upgraded your video experience, you can now watch NewsdayTV in Picture-in-Picture right from Top Stories.
+  https://apps.apple.com/us/app/newsday/id358571317?uo=4
+- 快扫二维码〔国区〕｜1.0.22
+  证据版本：1.0.17；· 适配 iPhone Duo 折叠屏：展开后首页、历史、设置左右分栏，半折叠时二维码与内容自动避开折痕 · 新增繁体中文与英文界面 · 修复多码播放页二维码遮挡控件、输入文本时内容被键盘挤出的问题
+  https://apps.apple.com/cn/app/id6758579304
+- Hearts Premium〔美区〕｜2.30
+  证据版本：2.30；• Optimized layout for iPhone Duo • Minor bug fixes
+  https://apps.apple.com/us/app/hearts-premium/id326299607?uo=4
+- Hangman Pro〔美区〕｜1.60
+  证据版本：1.60；• Optimized for iPhone Duo • Minor bug fixes
+  https://apps.apple.com/us/app/hangman-pro/id327456838?uo=4
+- Backgammon Pro〔美区〕｜2.30
+  证据版本：2.30；• Optimized layout for iPhone Duo • Minor bug fixes
+  https://apps.apple.com/us/app/backgammon-pro/id335445693?uo=4
+- Japanese Birds〔美区〕｜1.5.2
+  证据版本：1.5.2；- Added support for iPhone Duo and other devices whose screen can be widened. On a wide screen, the menu or list appears on the left and the details on the right. - Fixed an issue where some text could not be read when the device was in Dark Mode. - Fixed an issue where shuffle play and quiz in Cont…
+  https://apps.apple.com/us/app/japanese-birds/id342467754?uo=4
+- BarkeepApp〔美区〕｜8.4
+  证据版本：8.4；Added support for iPhone Duo and iOS 27. Various UI and productivity enhancements. bug fixes.
+  https://apps.apple.com/us/app/barkeepapp/id360376453?uo=4
 
 ## 地区商店资料变化（不等于新增 App 或已适配）
-- iReal Pro〔美区〕：2026.11 → 2026.12.2
-- 手表播放器〔国区〕：6.4.0 → 6.5.0
-- Shazam 音乐神搜〔美区〕：27.4 → 27.4.1
-- 同花顺-炒股、股票〔美区〕：12.18.00 → 12.19.00
-- Le Monde, Actualités en direct〔美区〕：9.31 → 9.31.1
-- Blackjack 21 Pro Multi-Hand〔美区〕：11.0.1 → 11.0.4
-- The Weather Channel - Radar〔美区〕：16.33.0 → 16.35
-- Acrobits: VoIP SIP Softphone〔美区〕：26.1.21 → 26.1.33
-- FOX Sports: Watch Live Games〔美区〕：5.163.1 → 5.163.2
-- Phrase Party! Pro — catch it〔美区〕：13.4.1 → 14.1.0
-- Yahoo News: Daily News For You〔美区〕：102.0.0 → 103.0.0
-- eBay online shopping & selling〔美区〕：6.285.0 → 6.287.0
-- Dive Log〔美区〕：4.3 → 4.3.1
-- AeroWeather Lite〔美区〕：3.16.4 → 3.16.5
-- CalenGoo Calendar〔美区〕：1.5.107 → 1.5.108
-- NAVER Maps, Navigation〔美区〕：6.13.1 → 6.14.1
-- Forecast - Another Weather App〔国区〕：首次获取该地区资料
+- Netflix〔美区〕：26.9.0 → 26.10.0
+- Notewise〔国区〕：4.3.0 → 4.3.1
+- 微博〔美区〕：16.12.1 → 16.12.3
+- 小红书〔国区〕：9.60.1 → 9.61
+- KakaoTalk〔美区〕：26.10.3 → 26.11.2
+- 支付宝〔美区〕：12.12.62 → 12.12.68
+- iSpazio〔美区〕：5.16.2 → 5.17.4
+- 法语助手〔美区〕：26.11.2 → 26.12.0
+- 德语助手 Dehelper德语词典翻译工具〔国区〕：26.11.2 → 26.12.0
+- 德语助手 Dehelper德语词典翻译工具〔美区〕：26.11.2 → 26.12.0
+- 欧路词典〔美区〕：26.11.2 → 26.12.0
+- 斗鱼〔国区〕：8.270 → 8.271
+- 三眼监控 - 远程看家与宝宝监护〔国区〕：1.1.6 → 1.1.7
+- AirBuild: AI App Teammates〔国区〕：1.8.6 → 1.8.8
+- Spendi: 记账本〔国区〕：2.0.0 → 2.1.0
+- iLehra〔美区〕：10.2.4 → 10.3.0
+- iTablaPro〔美区〕：12.3.6 → 12.4.3
+- Yahoo Fantasy Sports: NFL, MLB〔美区〕：12.14.1 → 12.15.1
+- Priceline - Hotel, Car, Flight〔美区〕：37.5.1 → 37.7
+- Blackjack 21 Multi-Hand (Pro)〔美区〕：11.0.0 → 11.0.4
+- Quran Majeed – القران الكريم〔美区〕：12.1.1 → 12.2.1
+- WidgetClub:Widget, Theme, Icon〔国区〕：4.17.49 → 4.17.50
+- iTanpura〔美区〕：9.7.1 → 9.7.8
+- 虎嗅-科技头条财经新闻热点资讯〔国区〕：9.13.7 → 9.14.0
+- 宝宝生活记录〔国区〕：6.10.1 → 6.11
+- 宝宝生活记录 Pro〔国区〕：6.10 → 6.11
+- Flipboard: The Social Magazine〔美区〕：4.3.76 → 4.3.77
+- Pythona - Python 3 IDE〔国区〕：2.10.0 → 2.10.1
+- Hipstamatic 相机〔国区〕：378 → 379
+- Hipstamatic 相机〔美区〕：378 → 379
+- 百度-AI智能搜索〔国区〕：15.89.0 → 15.90.0
+- Alarmate: Date Alarm Clock〔国区〕：3.8 → 3.9
+- 悬浮时钟-抢购秒杀助手〔国区〕：5.4.0 → 5.4.1
+- Quran Majeed Pro القرآن المجيد〔美区〕：12.1.1 → 12.2.1
+- FileBrowser - Document Manager〔美区〕：26.9 → 26.10
+- Logos Bible〔美区〕：55.0.0 → 56.0.1
+- TurboScan™ Pro: PDF scanner〔美区〕：3.4.3 → 3.4.4
+- GALAXIA 银河战机〔国区〕：7.5 → 8.1
+- Ananda: Binaural Beats〔美区〕：1.5.5 → 1.5.6
+- 同花顺期货通-期货行情资讯投资平台〔国区〕：4.24.02 → 4.25.01
+- 原迹笔记〔国区〕：2.0.7 → 2.0.8
+- Hours Tracker: Time Tracking〔美区〕：8.4.2 → 9.0.0
+- 大众点评 - 吃喝玩乐指南〔美区〕：11.77.3 → 11.78.2
+- 中国国航-凤凰知音会员的行程管家〔美区〕：7.54.1 → 7.54.3
+- Glow Hockey 2 Premium〔美区〕：2.2.12 → 2.2.17
+- Glow Hockey 2〔美区〕：2.2.15 → 2.2.17
+- 通胜 2027〔国区〕：12.0.1 → 12.0.2
+- MD on Call〔美区〕：首次获取该地区资料
+- Newsday〔美区〕：首次获取该地区资料
+- RECalc Pro〔国区〕：首次获取该地区资料
+- Deep Green〔国区〕：首次获取该地区资料
 
-## 新增软件（6）
-- 潮自拍｜摄影与录像
-- Pet Monitor VIGI｜生活
-- Everypay｜购物
-- ProMovie 专业摄像机｜摄影与录像
-- RECalc Pro｜财务
-- PressReader: News & Magazines｜新闻
+## 新增软件（3）
+- 快扫二维码｜工具
+- Japanese Birds｜参考资料
+- BarkeepApp｜商务
 
-## 新增游戏（2）
-- Tic Tac Toe Pro｜游戏
-- Deep Green｜游戏
+## 新增游戏（3）
+- Hearts Premium｜游戏
+- Hangman Pro｜游戏
+- Backgammon Pro｜游戏
 
 ## 新增类型待同步（0）
 无。
