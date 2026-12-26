@@ -1,158 +1,140 @@
 # 本轮抓取报告
-2026-12-26T20:22:15+00:00
+2026-12-26T23:56:58+00:00
 
 新增收录、版本更新和适配线索分开统计；不代表本站实测。
 
 ## 国区扫描范围
-候选池 15144 个 ID；本轮计划检查 604 个；分类榜单成功 28/28。
+候选池 15164 个 ID；本轮计划检查 605 个；分类榜单成功 28/28。
 候选池不等于适配数量，未完成的部分后续轮询。
 其中游戏子分类榜单成功 12/12。
 
 ## 美区扫描范围
-候选池 24231 个 ID；本轮计划检查 600 个；分类榜单成功 28/28。
+候选池 24271 个 ID；本轮计划检查 600 个；分类榜单成功 28/28。
 候选池不等于适配数量，未完成的部分后续轮询。
 其中游戏子分类榜单成功 12/12。
-Lookup 返回 592/600 个条目；网页解析 28/30。
+Lookup 返回 589/600 个条目；网页解析 30/30。
 各地区的版本说明独立保存；美区声明不代表国区已适配。
 本轮部分计划目标未返回资料或来源未完成；保留候选继续轮询，不据此推断已下架或已适配。
 
-## 新增 App（4）
-- 有好天气〔国区〕｜1.3.17
-- 般若心灯〔国区〕｜3.0.0
-- 轨迹封面〔国区〕｜2.24
-- 遗忘曲线提醒器〔国区〕｜1.1.9
+## 新增 App（9）
+- 极简指南针-海拔测量仪与实时高度表〔国区〕｜2.0.8
+- MT - Mosh Terminal〔国区〕｜1.8.0
+- TX Penal Code 2026 - Texas Law〔美区〕｜26.50
+- TX Transportation Code 2026〔美区〕｜26.50
+- Soccer Save the Dog〔美区〕｜4.0
+- InBody〔美区〕｜2.9.48
+- Goalkeeper Soccer Pro〔美区〕｜4.0
+- Keyplan 3D - Home design〔美区〕｜1.9.13
+- Spectrum Eye RTA〔美区〕｜2.3
 
-## 已有 App 版本更新（14）
-- Grow - 你的健康贴心好伙伴〔国区〕｜2.7.3 → 2.7.4
-- Asphalt Legends - Racing Game〔美区〕｜54.0.5 → 54.1.0
-- 极光预报〔国区〕｜6.7.0 → 6.8.0
-- 咖啡人 · 每日咖啡记录〔国区〕｜1.4.5 → 1.4.6
-- 奶茶人-奶茶记录与饮品统计〔国区〕｜1.2.0 → 1.2.1
-- 体重小本-超好用的AI减肥打卡饮食记录瘦身轻断食管理软件社区〔国区〕｜7.7.5 → 7.7.6
-- Hermes Conduit〔国区〕｜2.7.1 → 2.8.0
-- 悬浮时钟-抢购秒杀助手〔国区〕｜5.4.1 → 5.4.2
-- Hiro for 寿司郎〔国区〕｜1.5 → 1.6
-- 坛子〔国区〕｜3.9 → 5.0
-- Chess-Studio〔美区〕｜4.9.3 → 4.9.4
-- Regula：睡眠、HRV 与生理年龄〔国区〕｜1.5 → 1.6
-- Trip.com: Book Flights, Hotels〔美区〕｜8.63.0 → 8.63.2
-- LiveToFrame: 实况照片拼接、视频提帧与GIF转换〔国区〕｜5.1.1 → 5.1.2
+## 已有 App 版本更新（10）
+- Things〔美区〕｜3.25.3 → 3.26
+- WEBTOON〔美区〕｜26.121.0 → 26.122.0
+- SmartGym〔美区〕｜8.2 → 8.2.1
+- Webex〔美区〕｜46.12.0 → 46.12.2
+- Narwhal for Reddit〔美区〕｜2026.10 → 2026.11
+- 2048+#〔美区〕｜2.4.4 → 2.4.5
+- Signal - Private Messenger〔美区〕｜8.40 → 8.41.1
+- Metadata Pro: EXIF Editor〔美区〕｜11.9 → 12.1
+- Quotie Pro〔美区〕｜3.0.0 → 3.2.0
+- 般若心灯〔国区〕｜3.0.0 → 3.0.1
 
-## 新增或变化的适配线索（25）
-- OrangeTable - 你的智能课表〔国区〕｜2.2
-  证据版本：2.2；What's New in v2.2 iPhone Duo 折叠屏适配 摊开内屏：左侧课表总览与右侧课程列表并排，一次看全，不用来回翻页 半折叠立起：上半课表、下半今日课程两栏并排，折痕处自动断开，课程不会被折痕压住 合上外屏：内容自动变成窄栏单栏，日常照用；折页处的摄像头与折痕区域都做了避让 三种形态来回折，状态不丢：你在看第几周、滚到哪儿，都还在 系统把工具栏与标签栏竖排到屏幕侧边时，内容会相应留出间距，不再被栏压住 新增功能 粘贴文本导入：把教务系统的课程列表整段复制进来就能生成课表；规则识别不出时可由 AI 兜底解析 搜索：课程名、教师、教室都能搜，列表与图形课表下都可以用 分享课表…
-  https://apps.apple.com/cn/app/id6760576895
-- NightCap 相机：长曝光〔美区〕｜10.2
-  证据版本：10.2；10.2 adds support for iPhone Duo. - NightCap adapts to iPhone Duo open or closed, with a layout built for each. - Improved color at high ISO: shots taken with ISO Boost keep their natural color. - A more reliable focus system. - Improved performance with large photo libraries. - Other fixes and improv…
-  https://apps.apple.com/us/app/nightcap-camera-long-exposure/id754105884?uo=4
-- 音剪 - 音乐剪辑 & 音乐创作工具〔国区〕｜4.4.5
-  证据版本：4.4.5；适配了iPhone Duo。修复了已知问题，提升了 App 稳定性。
-  https://apps.apple.com/cn/app/%E9%9F%B3%E5%89%AA-%E9%9F%B3%E4%B9%90%E5%89%AA%E8%BE%91%E4%B8%8E%E9%9F%B3%E9%A2%91%E7%BC%96%E8%BE%91/id1607451929?uo=4
+## 新增或变化的适配线索（20）
+- StressWatch: AI压力监测 & 健康习惯养成〔国区〕｜3.4.13
+  证据版本：3.4.13；…铃铛为你的 Apple Watch 添一份冬日惊喜。 - 优化了 Apple Watch App 中 HRV 图表的显示效果。 - 修复了部分主题显示异常的问题。 StressWatch 现已支持 iPad，并全面适配 iPhone Duo。我们针对 iPhone Duo 独特的屏幕形态重新设计了界面，让健康数据一目了然，查看分析结果也更流畅、更方便。 注意：部分早期 iOS 27 测试版存在已知问题，可能导致 App 闪退。建议更新至最新版本的 iOS 27。 如果遇到任何问题，欢迎通过 App 内的“设置”向我们反馈，或发送邮件至 hi@stresswatch.app。
+  https://apps.apple.com/cn/app/stresswatch-ai%E5%8E%8B%E5%8A%9B%E7%9B%91%E6%B5%8B-%E5%81%A5%E5%BA%B7%E4%B9%A0%E6%83%AF%E5%85%BB%E6%88%90/id6444737095?uo=4
+- 塞勒涅 月相日历〔国区〕｜2.0.3
+  证据版本：2.0.3；2.0.3: 补充了 App Store 中的年龄分级信息。 2.0.2: 小幅优化操作体验并修复错误。 2.0.1: 适用于 iPhone Duo 的新构建版本。 2.0: 新增：支持 iPhone Duo。 1.9.9: iPhone 和 iPad：双指缩放 1–4×，单指移动放大区域，长按使用放大镜；双击或重置按钮恢复原始大小。宽屏视图左侧显示月球，右侧显示控件。Watch 月球全屏视图提供放大镜，从 watchOS 11 起还支持双指缩放 1–4×；Digital Crown 仍控制时间。 1.9.8: 自然：NASA/LROC 4K影像。地形：以NASA/LOLA高程色彩展现地势。iPhone上选择的月球样式现可同步至Apple Watch。 1.9.7: 调整时间时，…
+  https://apps.apple.com/cn/app/id6760661273
+- Oldi - Phone Camera〔国区〕｜3.0.0
+  证据版本：1.6.3；现已支持 iPhone Duo。
+  https://apps.apple.com/cn/app/id6760838876
 - Cadrage Director's Viewfinder〔美区〕｜6.1.5
   证据版本：6.1.5；- Added support for iPhone Duo - New level indicator: turn it on in Settings to keep your shots aligned with the horizon - Bug fixes and improvements
-  https://apps.apple.com/us/app/cadrage-directors-viewfinder/id793232740?uo=4
-- Spendi: 记账本〔国区〕｜2.1.0
-  证据版本：2.0.0；…程碑 • 账户：将银行卡、现金和银行账户分开管理，并在它们之间转账 • 从 CSV 文件或银行账单导入历史记录 • 支出显示商家名称，订阅显示标志 • 计算器式键盘：直接在金额栏中计算 • 自选每月从哪一天开始 • 为 iPhone Duo 带来新布局，以及大量改进
-  https://apps.apple.com/cn/app/id6760630364
-- Michigan Offroad Trail Map〔美区〕｜5.4.0
-  证据版本：5.4.0；Support for iPhone Duo and iOS/iPadOS 27.1
-  https://apps.apple.com/us/app/michigan-offroad-trail-map/id720210650?uo=4
-- 译点通〔国区〕｜1.9.8
-  证据版本：1.9.1；…享说明与发送前同意流程 -完善隐私政策与备案信息展示 -修复若干问题。 -图片标注 -证件照 -添加deepseek1017模型 -图文拼图 -多种文档音视频格式转换 - AI OCR识别 -唐诗宋词 -课程表 -针对 iPhone Duo做了适度适配 -可创建A4规格的PDF试卷 -可创建定格动画 -添加AI面试功能 -添加字帖生成功能 -添加番茄时钟 -添加从视频提取音频功能 -添加复古音频播放器 -添加生成双人播客功能
-  https://apps.apple.com/cn/app/id6760606355
-- Dula Auto Clip〔国区〕｜3.06
-  证据版本：3.06；更新如下：时间线视频轨道上限扩展10条，字幕无限轨道，特效扭曲/震动开放自定义，iphone duo灰度适配，更多优化更新体验。 2026年11月1日起凡在抖音发布能突出剪辑软件能力的作品带上#毒辣剪辑（包括软件录屏教学，AI剪辑作品）并获得自然流点赞达到1万赞的，可获得现金红包1200元。5000点赞500元。截止日期2026年11月30日，每天都可参加，不限作品数量哦。如果你在使用App过程中遇到问题，可以通过软件内部的官方渠道联系开发者提供技术支持和解决问题。
-  https://apps.apple.com/cn/app/id6760530112
-- Handy - Live Widget Wallpaper〔国区〕｜2.4.2
-  证据版本：2.4.3；修复了一些已知的bug Add support for iPhone Duo
-  https://apps.apple.com/cn/app/handy-%E8%B6%85%E7%82%AB%E9%85%B7%E7%9A%84%E4%BA%92%E5%8A%A8%E6%A1%8C%E9%9D%A2%E9%94%81%E5%B1%8F%E5%B0%8F%E7%BB%84%E4%BB%B6%E5%92%8C%E5%8E%9F%E5%88%9B%E4%B8%BB%E9%A2%98%E5%8C%85/id1595736086?uo=4
-- Quest of Dungeons〔美区〕｜4.0.1
-  证据版本：4.0.1；=version 4.0.1= -Added support for iPhone Duo folded/unfolded viewing modes with expanded viewing area. -Added optional virtual DPAD for movement only (activate on Pause Menu) -Added GameCenter button to check leaderboards and achievements. -Added new Abyss Mansion for DLC (Revenge of Jelly King) -"Skull Key" is n…
-  https://apps.apple.com/us/app/quest-of-dungeons/id698726956?uo=4
-- OpenSnow〔美区〕｜8.5.0
-  证据版本：8.5.0；Thanks for using OpenSnow! This update includes: iPhone Duo Support OpenSnow is optimized for the new iPhone Duo. View the compact interface when the Duo is folded, or open the Duo to view a larger full-screen experience. Favorite Map Overlays Quickly add any map overlay to a list of favorites. With 41 map overlays now availabl…
-  https://apps.apple.com/us/app/opensnow/id780890907?uo=4
-- Neutron Music Player〔美区〕｜2.30.1
-  证据版本：2.30.1；…tials in Connections and Controls → Scrobble) - Reverberator DSP: I3DL2 compliant, with presets - Support for iPhone Duo - Support for Neutron widget * Improved quality of Pitch Shifter DSP * Show volume changes on mini-display in Controls screen * Add A-Z lookup for group entries on CarPlay display when list >20 entries ! Fix: - #EXT lines loaded as tracks from M3U playlists - UI slider…
-  https://apps.apple.com/us/app/neutron-music-player/id766858884?uo=4
-- 麻将经典版-单机四川指尖红中打麻将小游戏〔国区〕｜9.52
-  证据版本：9.52；不花一分钱，一样玩的四川麻将！ 【大众推倒胡】全新上线：地道的麻将规则！ 经典的十三幺，吃碰杠胡痛快自摸！ 专为iPhone Duo适配！ 优化大屏布局操作！ Apple Watch小游戏上线！ iMessage麻将表情上新！ 纯正四川麻将，红中血流战到底！
-  https://apps.apple.com/cn/app/%E9%BA%BB%E5%B0%86%E7%BB%8F%E5%85%B8%E7%89%88-%E5%8D%95%E6%9C%BA%E5%9B%9B%E5%B7%9D%E6%8C%87%E5%B0%96%E7%BA%A2%E4%B8%AD%E6%89%93%E9%BA%BB%E5%B0%86%E5%B0%8F%E6%B8%B8%E6%88%8F/id1581732727?uo=4
-- 酒便利〔美区〕｜3.12.45
-  证据版本：3.12.45；- 适配iPhone Duo, 修复已知问题
-  https://apps.apple.com/us/app/%E9%85%92%E4%BE%BF%E5%88%A9/id741897886?uo=4
-- Craft Addons for MCPE〔国区〕｜2.43.4
-  证据版本：2.43.4；• 适配 iPhone Duo • 问题修复和性能优化
-  https://apps.apple.com/cn/app/craft-addons-for-mcpe/id1615405964?uo=4
-- Chess-Studio〔美区〕｜4.9.4
-  证据版本：4.9.4；… CBH and 2CBH databases can be used directly or fully converted to PGN format. • Improved support for the new iPhone Duo. • Fixed an issue that prevented Lichess Studies from being displayed correctly. • Minor bug fixes, general improvements and optimizations. - MAIN FEATURES INTRODUCED IN THE LATEST RELEASES • The new Stockfish 19 engine has been integrated, featuring the new Neural Net…
-  https://apps.apple.com/us/app/chess-studio/id684224545?uo=4
-- GoodReader PDF Editor & Viewer〔美区〕｜6.1.1242
-  证据版本：6.1.1242；… playing. • Fixed the bug that caused longer opening times for very large collections of files. New in 6.1: • iPhone Duo compatibility, including Split Screen in unfolded mode. • Independent File Tabs for separate windows. Other Improvements and Bug Fixes: • PDF Reflow - page previews can now be disabled. • Read Out Loud ("Speak") can now read PDF and TXT files on a locked device. • Bett…
-  https://apps.apple.com/us/app/goodreader-pdf-editor-viewer/id777310222?uo=4
-- Solitaire Pro〔美区〕｜1.50
-  证据版本：1.50；• Optimized for iPhone Duo • Significant bug fixes
-  https://apps.apple.com/us/app/id785437112
-- 台风来了-PRO〔美区〕｜6.4.0
-  证据版本：6.4.0；Compatible with iPhone Duo
-  https://apps.apple.com/us/app/typhooncoming-pro/id825463991?uo=4
-- Trip.com: Book Flights, Hotels〔美区〕｜8.63.2
-  证据版本：8.63.2；Trip.com is now fully optimized for iPhone Duo. Folded or unfolded, booking your next trip is seamless. Try it today!
-  https://apps.apple.com/us/app/trip-com-book-flights-hotels/id681752345?uo=4
-- Stamp Analyser〔美区〕｜21.4
-  证据版本：21.4；The main changes are: * Supports iPhone Duo. * Uses the built-in wide-angle camera on all iOS devices. * Supports high-resolution images with DPI up to 1200. * Displays the camera input image in high resolution in the main view. * Generates image certificates in high resolution. * Includes various other bug fixe…
-  https://apps.apple.com/us/app/stamp-analyser/id777226676?uo=4
-- 有好天气〔国区〕｜1.3.17
-  证据版本：1.3.1；好天气 LOG 1.3.1 「优化」 → 地点搜索与地图预览：补充更多城市搜索结果，地图同步标出搜索地点，并增加缩放和上下切换按钮，方便查找与逐个查看地点。 → iPhone Duo 与 iPad：调整横竖屏下的搜索面板、菜单和按钮布局，操作更顺手；双栏显示时，地点列表与天气详情共用连贯的天空背景，并修复 Duo 开合屏幕后列表背景遮挡的问题。
-  https://apps.apple.com/cn/app/id6760397085
-- 般若心灯〔国区〕｜3.0.0
-  证据版本：3.0.0；… 经藏：新增《金光明最胜王经》十卷拼音试读；搜经支持简繁、全称和卷品编号；多部经书可一同发愿回向。 阅读：宋体诵经排版更紧凑，收录十小咒；听经时自动切到“仅经文”；修正「目揵连」等读音及大忏悔文「三障」。 iOS：适配 iPhone Duo 展开与半折叠的佛乐界面。
-  https://apps.apple.com/cn/app/id6760446039
-- 轨迹封面〔国区〕｜2.24
-  证据版本：2.24；- 新增户外工具集：海拔仪、指南针、日出日落、面积测量、节拍器、码表等，总有你需要的 - 新增工具集桌面组件 - iPhone Duo支持全屏 - 优化了整体细节体验
-  https://apps.apple.com/cn/app/id6760618915
-- 遗忘曲线提醒器〔国区〕｜1.1.9
-  证据版本：1.1.7；支持可折叠的 iPhone Duo ・展开时，列表和项目详情并排显示 ・历史记录将统计与记录并排显示，设置页面以易读的宽度显示 ・展开或合上手机时，打开的项目和正在输入的内容都会保留 ・一些细节改进
-  https://apps.apple.com/cn/app/id6760619904
+  https://apps.apple.com/us/app/id793232740
+- 2048+#〔美区〕｜2.4.5
+  证据版本：2.4.5；iPhone Duo support: more stable fold split and landscape layouts;
+  https://apps.apple.com/us/app/2048/id858525203?uo=4
+- Kruger Nav〔国区〕｜8.1
+  证据版本：7.0；…nd you can switch it off in Settings. - Heritage sites – 54 historic sites on the map, each with its story. - iPhone Duo – layouts for both the open and closed screens. IMPROVED - Animal pins from earlier versions are now sightings. Any pin that wasn't linked to an animal stays as a saved place. - The SA National Tree List has moved into the field guide. - The Guides have a new library p…
+  https://apps.apple.com/cn/app/id6760788554
+- 烟火小店 - 你的本地美食人脉〔国区〕｜1.3.2
+  证据版本：1.3.1；- 适配 iPhone Duo：展开后首页一屏两家 Top 10，好店两列排开，地图和小店详情铺满大屏 - 首页改版：Top 10 做成手写点菜单，名次、推荐人、人均、地区一眼看到 - 好店发现换成单列大卡，推荐语写在串起来的便签上，有几位推荐者就翻几页 - 小店详情页改版：推荐者卡片、菜品和推荐度看得更清楚 - 推荐者页、「我的」页和会员页重新设计 - 换上有手写感的新字体，底部标签栏改用系统原生样式 - 新的欢迎页和启动页 - 地图打开更快：一进来就落在你身边，直接看附近的小店
+  https://apps.apple.com/cn/app/id6760651192
+- FileBrowser Professional〔美区〕｜26.10
+  证据版本：26.10；Just a few bug fixes in this update. * Fixed iPhone Duo layout issues for some popup windows. * Fixed playing videos via AirPlay. * Fixed some SRT files not being processed. Thank you for helping to make our apps better. If you would like to rate or leave a review on the App Store, we look forward to hearing your feedback. …
+  https://apps.apple.com/us/app/filebrowser-professional/id854618029?uo=4
+- 金十数据-一个交易工具〔美区〕｜6.55.1
+  证据版本：6.55.1；1. 优化用户体验 近期更新： 1. 适配 iPhone Duo 2. 适配 iOS 27，支持液态玻璃（Liquid Glass）设计 3. 快讯列表直接展示评论数，信息一目了然 4. 行情详情页主副图高度可自由调节，看盘更顺手 5. 评论区支持屏蔽用户，打造清净浏览环境 使用中有任何问题或建议，请前往【侧滑页】-【意见与反馈】中告诉我们
+  https://apps.apple.com/us/app/%E9%87%91%E5%8D%81%E6%95%B0%E6%8D%AE-%E4%B8%80%E4%B8%AA%E4%BA%A4%E6%98%93%E5%B7%A5%E5%85%B7/id901284508?uo=4
+- 网易邮箱大师-AI智能邮件助理〔美区〕｜7.27.6
+  证据版本：7.27.6；1. Compatible with iPhone Duo; 2. Fixed other known issues to improve stability.
+  https://apps.apple.com/us/app/mail-master-by-netease/id897003024?uo=4
+- Someday〔国区〕｜1.1
+  证据版本：1.1；Adapt for iPhone Duo
+  https://apps.apple.com/cn/app/id6760704051
+- 极简指南针-海拔测量仪与实时高度表〔国区〕｜2.0.8
+  证据版本：2.0.8；1、适配 iPhone Duo，优化不同设备上的界面显示效果。 2、优化海拔测量，提升数据稳定性。 3、优化水印相机，提升拍摄与变焦体验。
+  https://apps.apple.com/cn/app/%E6%9E%81%E7%AE%80%E6%8C%87%E5%8D%97%E9%92%88-%E6%B5%B7%E6%8B%94%E6%B5%8B%E9%87%8F%E4%BB%AA%E4%B8%8E%E5%AE%9E%E6%97%B6%E9%AB%98%E5%BA%A6%E8%A1%A8/id6446232128?uo=4
+- MT - Mosh Terminal〔国区〕｜1.8.0
+  证据版本：1.6.5；本次更新增强了 iPhone Duo 支持，并新增更多外接键盘快捷键。 • 展开 iPhone Duo 时保留终端画面，随后将重新绘制的终端与侧边栏一起显示。Duo 合拢时，可通过“Hide Clock for Full Screen”设置扩大终端显示空间。 • 新增外接键盘快捷键：Command-[ / ] 在窗口或代理之间切换，Shift-Command-[ / ] 或 Option-Command-1–9 切换 Herdr Space，Command-J 跳转到等待输入的代理，Command-I 显示或隐藏命令输入框，Command-O 打开导航列表。 • 新建连…
+  https://apps.apple.com/cn/app/id6760889044
+- TX Penal Code 2026 - Texas Law〔美区〕｜26.50
+  证据版本：26.50；…ing with email and printing Changing font size affects contents, search, and statutes Adds native support for iPhone Duo Adds support for dark vs light mode Other user interface improvements
+  https://apps.apple.com/us/app/tx-penal-code-2026-texas-law/id849956499?uo=4
+- TX Transportation Code 2026〔美区〕｜26.50
+  证据版本：26.50；…ing with email and printing Changing font size affects contents, search, and statutes Adds native support for iPhone Duo Adds support for dark vs light mode Other user interface improvements
+  https://apps.apple.com/us/app/tx-transportation-code-2026/id850057085?uo=4
+- Soccer Save the Dog〔美区〕｜4.0
+  证据版本：4.0；• Added support for iPhone Duo
+  https://apps.apple.com/us/app/soccer-save-the-dog/id881532735?uo=4
+- InBody〔美区〕｜2.9.48
+  证据版本：2.9.48；…ted Hi features into the app - Unified standard range calculation logic across iOS modules - Further improved iPhone Duo support, including Detail screens - Updated the Health Report's Detail, Changes, and Ranking tabs to support split view mode - Fixed UI issues when navigating to the left side in landscape mode - Updated the bottom tab bar layout for iPhone Duo - Implemented automatic …
+  https://apps.apple.com/us/app/inbody/id884923678?uo=4
+- Goalkeeper Soccer Pro〔美区〕｜4.0
+  证据版本：4.0；• Added support for iPhone Duo
+  https://apps.apple.com/us/app/goalkeeper-soccer-pro/id887207985?uo=4
+- Keyplan 3D - Home design〔美区〕｜1.9.13
+  证据版本：1.9.13；…creens, mashrabiyas, large glass doors and much more • High-quality models, each one custom sculpted Made for iPhone Duo • The entire app has been adapted for iPhone Duo Fix • Fixed an issue with shadows when sharing the 3D view Thank you for using Keyplan 3D! Your feedback helps us keep improving.
+  https://apps.apple.com/us/app/keyplan-3d-home-design/id903019028?uo=4
+- Spectrum Eye RTA〔美区〕｜2.3
+  证据版本：2.1；…ttering when opening the app * Improved UI layout, readability and clarity. * Implemented steps nessesary for iPhone Duo support
+  https://apps.apple.com/us/app/id794366989
 
 ## 地区商店资料变化（不等于新增 App 或已适配）
-- 小红书〔美区〕：9.59.1 → 9.61
-- PDF 点睛  - 文件编辑器、阅读器和转换器〔美区〕：7.26.5 → 7.26.6
-- Grow - 你的健康贴心好伙伴〔国区〕：2.7.3 → 2.7.4
-- Gymaholic: Workout Tracker〔国区〕：17.3.0 → 17.4
-- Asphalt Legends - Racing Game〔美区〕：54.0.5 → 54.1.0
-- 极光预报〔国区〕：6.7.0 → 6.8.0
-- 咖啡人 · 每日咖啡记录〔国区〕：1.4.5 → 1.4.6
-- Cadrage Director's Viewfinder〔美区〕：6.1.4 → 6.1.5
-- 奶茶人-奶茶记录与饮品统计〔国区〕：1.2.0 → 1.2.1
-- Accounts 3 Checkbook〔国区〕：3.23 → 3.24
-- 体重小本-超好用的AI减肥打卡饮食记录瘦身轻断食管理软件社区〔国区〕：7.7.5 → 7.7.6
-- Hermes Conduit〔国区〕：2.7.1 → 2.8.0
-- 超级手机管家- 系统电池分析,清理助手,手机安全卫士〔美区〕：10.2 → 10.3
-- 悬浮时钟-抢购秒杀助手〔国区〕：5.4.1 → 5.4.2
-- Hiro for 寿司郎〔国区〕：1.5 → 1.6
-- OptoReflex: Eye Tests〔国区〕：2.2.1 → 2.3.0
-- 坛子〔国区〕：3.9 → 5.0
-- Chess-Studio〔美区〕：4.9.3 → 4.9.4
-- Regula：睡眠、HRV 与生理年龄〔国区〕：1.5 → 1.6
-- 台风来了-PRO〔美区〕：首次获取该地区资料
-- Bookmory - reading tracker〔国区〕：1.4.40 → 1.4.41
-- Plastic: Vinyl, CD for Discogs〔国区〕：2.33.1 → 2.33.2
-- Trip.com: Book Flights, Hotels〔美区〕：8.63.0 → 8.63.2
-- LiveToFrame: 实况照片拼接、视频提帧与GIF转换〔国区〕：5.1.1 → 5.1.2
-- Silent Touch Timer〔国区〕：首次获取该地区资料
-- Shake! - Outdoor Companion〔国区〕：首次获取该地区资料
-- Writing Challenge〔国区〕：首次获取该地区资料
-- SnoreClock - Do you snore?〔国区〕：首次获取该地区资料
+- Things〔美区〕：3.25.3 → 3.26
+- WEBTOON〔美区〕：26.121.0 → 26.122.0
+- SmartGym〔美区〕：8.2 → 8.2.1
+- 斗鱼〔美区〕：8.263 → 8.271
+- Prêt à Template〔美区〕：4.6.10 → 4.6.11
+- Webex〔美区〕：46.12.0 → 46.12.2
+- Narwhal for Reddit〔美区〕：2026.10 → 2026.11
+- 2048+#〔美区〕：2.4.4 → 2.4.5
+- Signal - Private Messenger〔美区〕：8.40 → 8.41.1
+- 宝宝生活记录 Pro〔美区〕：6.10 → 6.11
+- Metadata Pro: EXIF Editor〔美区〕：11.9 → 12.1
+- Translate AI - Live Translate〔国区〕：2.7.1 → 2.7.2
+- 百度输入法-语音手写拼音打字皮肤〔美区〕：13.3.25 → 13.4.2
+- LAB Cam Pro〔国区〕：1.0.5 → 1.0.6
+- FileBrowser Professional〔美区〕：26.9 → 26.10
+- 金十数据-一个交易工具〔美区〕：6.55.0 → 6.55.1
+- Quotie Pro〔美区〕：3.0.0 → 3.2.0
+- 网易邮箱大师-AI智能邮件助理〔美区〕：首次获取该地区资料
+- ChineseSkill - Learn Chinese〔国区〕：9.8.1 → 9.8.2
+- 般若心灯〔国区〕：3.0.0 → 3.0.1
 
-## 新增软件（4）
-- 有好天气｜天气
-- 般若心灯｜参考资料
-- 轨迹封面｜体育
-- 遗忘曲线提醒器｜教育
+## 新增软件（7）
+- 极简指南针-海拔测量仪与实时高度表｜导航
+- MT - Mosh Terminal｜软件开发工具
+- TX Penal Code 2026 - Texas Law｜参考资料
+- TX Transportation Code 2026｜参考资料
+- InBody｜健康健美
+- Keyplan 3D - Home design｜效率
+- Spectrum Eye RTA｜音乐
 
-## 新增游戏（0）
-无。
+## 新增游戏（2）
+- Soccer Save the Dog｜游戏
+- Goalkeeper Soccer Pro｜游戏
 
 ## 新增类型待同步（0）
 无。
