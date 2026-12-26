@@ -1,171 +1,150 @@
 # 本轮抓取报告
-2026-12-26T01:32:48+00:00
+2026-12-26T08:58:23+00:00
 
 新增收录、版本更新和适配线索分开统计；不代表本站实测。
 
 ## 国区扫描范围
-候选池 15072 个 ID；本轮计划检查 605 个；分类榜单成功 28/28。
+候选池 15101 个 ID；本轮计划检查 605 个；分类榜单成功 28/28。
 候选池不等于适配数量，未完成的部分后续轮询。
 其中游戏子分类榜单成功 12/12。
 
 ## 美区扫描范围
-候选池 23981 个 ID；本轮计划检查 600 个；分类榜单成功 28/28。
+候选池 24104 个 ID；本轮计划检查 600 个；分类榜单成功 28/28。
 候选池不等于适配数量，未完成的部分后续轮询。
 其中游戏子分类榜单成功 12/12。
-Lookup 返回 596/600 个条目；网页解析 28/30。
+Lookup 返回 598/600 个条目；网页解析 28/30。
 各地区的版本说明独立保存；美区声明不代表国区已适配。
 本轮部分计划目标未返回资料或来源未完成；保留候选继续轮询，不据此推断已下架或已适配。
 
-## 新增 App（4）
-- Go Tip Calculator〔美区〕｜5.4.2
-- iCalendar〔美区〕｜5.6.0
-- OHMs Law Calc〔美区〕｜3.6.1
-- HP 15c Calculator〔美区〕｜3.2.2
+## 新增 App（7）
+- iCost记账-快速简洁好用的记账理财助手&记账软件〔国区〕｜4.8.0
+- 计算器键盘 - 快人一步〔国区〕｜1.6.0
+- 包元——海量正版期刊图书〔国区〕｜0.0.29
+- 墨池 InkPond〔国区〕｜1.2.1
+- Quick Fav Dial - Smart Dialer〔美区〕｜7.00
+- ChineseSkill - Learn Chinese〔美区〕｜9.8.1
+- Stamp Analyser〔美区〕｜21.4
 
-## 已有 App 版本更新（27）
-- MLB〔美区〕｜26.23.0 → 26.24.1
-- PGA Tour〔美区〕｜2026.4.7 → 2026.4.9
-- 京东〔国区〕｜16.2.72 → 16.2.73
-- BookBuddy Pro: 书库管理器〔国区〕｜10.4.4 → 10.4.5
-- PicSlicer〔国区〕｜7.16.0 → 7.17.0
-- 力扣 LeetCode〔国区〕｜2.19.8 → 2.19.9
-- 全民找茬 - 正版唯美画风〔国区〕｜2.3.2 → 2.3.3
-- Mono Lab〔国区〕｜5.6 → 5.7
-- Taco Bell Fast Food & Delivery〔美区〕｜10.8.0 → 10.8.1
-- Infinite Flight Simulator〔美区〕｜26.5.2 → 26.6
-- Transit • Subway & Bus Times〔美区〕｜6.4.0 → 6.4.1
-- 极限任务-AI规划｜NFC实景任务｜EVM量化进度〔国区〕｜7.2.8 → 7.2.9
-- 畅译 - 录音转文字·手表录音笔·会议纪要〔国区〕｜2.3.0 → 2.5.0
-- MusicBuddy Pro〔国区〕｜10.4.1 → 10.4.2
-- Reminders with Voice Reminder〔美区〕｜10.3 → 10.4
-- 遥光 - 阿西西 PS串流〔国区〕｜1.3.3 → 1.3.4
-- yoi - ins风修图工具&实况动态照片&智能抠图〔国区〕｜1.27 → 1.28
-- QQ邮箱〔国区〕｜7.2.3 → 7.2.4
-- Police Scanner Radio & Fire〔美区〕｜2.10.0 → 2.10.1
-- Burner: Second Phone Number〔美区〕｜7.24.0 → 7.25.0
-- 幕布 - AI大纲笔记&思维导图〔国区〕｜5.0.0 → 5.0.1
-- WallPics-动态壁纸·4K高清主题·锁屏小组件〔国区〕｜4.3.1 → 4.3.2
-- Alon Dictaphone-Voice Recorder〔美区〕｜2.6.1 → 2.6.2
-- Memory Game Retro Puzzle〔美区〕｜5.2 → 5.4
-- 足迹-时光轨迹·每日轨迹·记录一生轨迹·GPS〔国区〕｜1.19.0 → 1.20.0
-- 通胜 2027〔国区〕｜12.0.2 → 12.0.3
-- Calzy〔国区〕｜4.1.1 → 4.1.2
+## 已有 App 版本更新（20）
+- Prime Video〔美区〕｜10.161 → 10.162
+- Zoom〔美区〕｜7.2.6 → 7.3.0
+- 高德地图〔国区〕｜17.7.0 → 17.7.1
+- BAND〔美区〕｜32.0.1 → 32.1.0
+- Valens - 健康小组件〔国区〕｜26.12.23 → 26.12.25
+- 精灵壁纸-折叠屏壁纸上线〔国区〕｜2.5 → 2.6
+- Flipin - 3分钟做成一本zine〔国区〕｜1.3.4 → 1.3.5
+- Little Things™ Forever〔美区〕｜3.0.5 → 3.0.6
+- Zangi - Private Messenger〔美区〕｜6.1.4 → 6.1.5
+- Voicepaper 文字转语音 AI 学习简易语音阅读器〔国区〕｜3.9.55 → 3.9.56
+- NWS Weather: Deep Weather〔美区〕｜6.1 → 6.4
+- 火烧云 晚霞 日落 日出 Sunset 落日 Solora〔国区〕｜2.1 → 2.2
+- 极影相机 - 口袋中的专业相机〔国区〕｜5.5.1 → 5.5.2
+- Occasions 3 - Reminders〔美区〕｜3.5.4 → 3.5.5
+- Foreca Weather & Radar〔美区〕｜3.0.0 → 3.1.0
+- 同程旅行-订酒店机票火车票,低价打车〔国区〕｜11.5.5 → 11.5.6
+- GoodReader PDF Editor & Viewer〔美区〕｜6.1.1240 → 6.1.1242
+- iFocus Stacking〔国区〕｜11.0.1 → 11.0.4
+- SpeedZip解压缩：ZIP、RAR、7Z〔国区〕｜1.6.9 → 1.7.0
+- Tweed 浏览器 - 侧边栏、去广告、分屏与插件〔国区〕｜1.1.1 → 1.1.2
 
-## 新增或变化的适配线索（19）
-- 易剪多轨版-音频编辑器：多轨混音制作大师〔国区〕｜2.3.2
-  证据版本：2.3.2；• 新增应用内语言设置，可独立选择界面语言。 • 优化音频预览页面，波形显示更清晰，音频信息更直观，播放与手势操作更便捷。 • 优化 iPad、横屏及小窗口下的布局，改善菜单显示和滚动体验。 • 改善 iPhone Duo 与 iOS 27 系列的界面适配，优化编辑器的摄像头区域避让。 • 统一音频预览和中置声道提取页面的深色外观，优化列表与分割线样式。 • 改进波形文件的生成与清理，提升波形显示的可靠性。 • 修复录音结束、页面返回及标记插入等场景中的问题，提升编辑稳定性。
-  https://apps.apple.com/cn/app/%E6%98%93%E5%89%AA%E5%A4%9A%E8%BD%A8%E7%89%88-%E9%9F%B3%E9%A2%91%E7%BC%96%E8%BE%91%E5%99%A8-%E5%A4%9A%E8%BD%A8%E6%B7%B7%E9%9F%B3%E5%88%B6%E4%BD%9C%E5%A4%A7%E5%B8%88/id1450142833?uo=4
-- 世界迷雾〔美区〕｜3.8.13
-  证据版本：3.8.13；… map movement while recording tracks. • Territory detection now has 16× finer resolution. • Added support for iPhone Duo and adaptive window resizing on iPad. • Rebuild your databases about 4× faster. Version 3.8.13 • Added WebDAV support. • Improved Auto Sync. • Refreshed the interface and improved usability. • Reduced app size and memory usage. • Fixed UI issues and improved stability.…
-  https://apps.apple.com/us/app/fog-of-world/id505367096?uo=4
-- CodeMan - VSCode〔国区〕｜1.8
-  证据版本：1.7；iPhone Duo support
-  https://apps.apple.com/cn/app/id6759809062
-- Citymapper〔美区〕｜11.57
-  证据版本：11.57；Now supporting iPhone Duo.
-  https://apps.apple.com/us/app/citymapper-all-live-transit/id469463298?uo=4
-- HRV Watch · 压力监测&实时压力提醒〔国区〕｜5.4
-  证据版本：5.0；1. 新增对比页面，支持按日/按周/按月进行对比，更好的了解压力情况 2. 新增对iPhone Duo的适配 3. 优化压力提示触发算法
-  https://apps.apple.com/cn/app/id6759614107
-- iDaily · 每日环球视野 -5分钟了解地球今天发生什么〔美区〕｜7.0.3
-  证据版本：7.0.3；全新支持 iPhone Duo 折叠屏，更震撼的视觉体验 - 展开模式可获得更广阔视野 - 支持 Liquid Glass 玻璃界面
-  https://apps.apple.com/us/app/idaily-%E6%AF%8F%E6%97%A5%E7%8E%AF%E7%90%83%E8%A7%86%E9%87%8E-5%E5%88%86%E9%92%9F%E4%BA%86%E8%A7%A3%E5%9C%B0%E7%90%83%E4%BB%8A%E5%A4%A9%E5%8F%91%E7%94%9F%E4%BB%80%E4%B9%88/id506081667?uo=4
-- Fisheye lens camera〔国区〕｜4.1
-  证据版本：4.1；What’s New: • Retro Film Grain Filter • Quick Actions from Home Screen • iPhone DUO support • Faster Processing & Export Speeds + Fixing bugs
-  https://apps.apple.com/cn/app/id6759607384
-- Victory Bowling〔国区〕｜2.6
-  证据版本：2.6；Version 2.6 New • Full-screen support for iPhone Duo — the app now fills both the outer and inner screens, in any position. • Spare attempts now show your all-time record for that exact leave — makes, attempts, and conversion %. • League lists are sorted newest to oldest. • The lane swap button now moves your per-lane ta…
-  https://apps.apple.com/cn/app/id6759615643
-- KeepFit - 管住嘴迈开腿〔国区〕｜2.0.0
-  证据版本：2.0.0；…新的进度环和营养卡片查看每日摄入与运动目标 • 内置超过 23,000 条食物记录和 135 项锻炼，直接在 App 内搜索 • 食物与锻炼选择页加入原创立体图标，浏览和辨认更方便 • 完善 iPhone、iPad 与 iPhone Duo 的布局，展开横屏可并排查看进度和记录 • 饮食改用本机数据库和手动录入，旧版云端饮食识别已移除
-  https://apps.apple.com/cn/app/id6759662867
-- ALL Accor 雅高 - 全球旅行住宿与酒店预订〔美区〕｜13.101.2
-  证据版本：13.101.2；Fold, unfold, travel. ALL Accor is now optimized for iPhone Duo, with more hotels on screen and easier trip management than ever before. This update also includes: Points Summary: Every trip at a glance Transactions related to the same trip are now grouped together. You can instantly see how much each trip has earned you. ALL Conci…
-  https://apps.apple.com/us/app/all-accor-hotel-booking/id489472613?uo=4
-- Neutron Music Player〔美区〕｜2.30.1
-  证据版本：2.30.1；…tials in Connections and Controls → Scrobble) - Reverberator DSP: I3DL2 compliant, with presets - Support for iPhone Duo - Support for Neutron widget * Improved quality of Pitch Shifter DSP * Show volume changes on mini-display in Controls screen * Add A-Z lookup for group entries on CarPlay display when list >20 entries ! Fix: - #EXT lines loaded as tracks from M3U playlists - UI slider…
-  https://apps.apple.com/us/app/id766858884
-- 同花顺期货通-期货行情资讯投资平台〔国区〕｜4.25.01
-  证据版本：4.25.01；优化iPad和iPhone Duo设备适配效果。
-  https://apps.apple.com/cn/app/%E5%90%8C%E8%8A%B1%E9%A1%BA%E6%9C%9F%E8%B4%A7%E9%80%9A-%E6%9C%9F%E8%B4%A7%E8%A1%8C%E6%83%85%E8%B5%84%E8%AE%AF%E6%8A%95%E8%B5%84%E5%B9%B3%E5%8F%B0/id1453355116?uo=4
-- 围棋大师专业版〔美区〕｜1.9.13
-  证据版本：1.9.13；• Improved compatibility with iOS 26 and iOS 27, and added support for Liquid Glass and iPhone Duo. • Added Traditional Chinese localization for the app and help documents, and clarified the Japanese wording for switching sides during problem practice. • You can now carry over your Pro access to New EasyGo. • Improved SGF and ZIP imports with automatic encoding dete…
-  https://apps.apple.com/us/app/easygo-pro-tsumego-sgf-editor/id492566615?uo=4
-- GoodReader Pro PDF Editor〔国区〕｜6.1.1241
-  证据版本：6.1.1243；… playing. • Fixed the bug that caused longer opening times for very large collections of files. New in 6.1: • iPhone Duo compatibility, including Split Screen in unfolded mode. • Independent File Tabs for separate windows. Other Improvements and Bug Fixes: • PDF Reflow - page previews can now be disabled. • Read Out Loud ("Speak") can now read PDF and TXT files on a locked device. • Bett…
-  https://apps.apple.com/cn/app/goodreader-pro-pdf-editor/id1451012117?uo=4
-- steps2MATH〔美区〕｜2.2.2
-  证据版本：2.2.2；Support for the iPhone Duo and improvements to text fields
-  https://apps.apple.com/us/app/steps2math/id513571235?uo=4
-- Go Tip Calculator〔美区〕｜5.4.2
-  证据版本：5.4.2；Go Tip has been updated for the iPhone Duo screen, and includes support for more orientations. 2 more holiday color themes were added
-  https://apps.apple.com/us/app/go-tip-calculator/id478652543?uo=4
-- iCalendar〔美区〕｜5.6.0
-  证据版本：5.6.0；What's New ... - Added support for iPhone Duo. - General improvements and enhancements for a smoother experience. Thank you for using iCalendar! We would really appreciate it if you could take a moment to review our app on the App Store. Your suggestions and feedback help us keep improving. Please don’t hesitate t…
-  https://apps.apple.com/us/app/icalendar/id492076105?uo=4
-- OHMs Law Calc〔美区〕｜3.6.1
-  证据版本：3.6.1；iPhone Duo support added!
-  https://apps.apple.com/us/app/ohms-law-calc/id497274523?uo=4
-- HP 15c Calculator〔美区〕｜3.2.2
-  证据版本：3.2.2；• iPhone Duo Support: The calculator now adapts to iPhone Duo, folded or unfolded, so the full keyboard is always at hand. • f & g Key Highlight: While the f or g key is active, every key brings forward the function your next press will use and dims the rest. • See Your Last Keystr…
-  https://apps.apple.com/us/app/hp-15c-calculator/id503720774?uo=4
+## 新增或变化的适配线索（15）
+- Structured: Daily Planner Todo〔国区〕｜5.0.2
+  证据版本：5.0.3；…le. Send the same link to the whole group. - We’ve refined the side-by-side timeline layout on iPad, Mac, and iPhone Duo. - Clearer notifications and Sharing Log entries make it easier to see what changed on a shared task. Sharing is rolling out gradually and will be available to everyone on January 6. Until then, join the waitlist in Settings or get started with an invite link.
+  https://apps.apple.com/cn/app/structured-%E6%97%A5%E7%A8%8B%E8%A7%84%E5%88%92/id1499198946?uo=4
+- 万能变声器-游戏开黑聊天变音器语音包〔国区〕｜3.1.7
+  证据版本：3.1.7；AI键盘功能优化 iPhone Duo 适配
+  https://apps.apple.com/cn/app/%E5%8F%98%E5%A3%B0%E5%99%A8%E9%94%AE%E7%9B%98-%E8%81%8A%E5%A4%A9%E5%9B%9E%E5%A4%8D%E7%A5%9E%E5%99%A8-%E6%B8%B8%E6%88%8F%E5%8F%98%E9%9F%B3%E8%AF%AD%E9%9F%B3%E5%8C%85/id1532870147?uo=4
+- 宠物照护与用药管理〔国区〕｜2.7
+  证据版本：2.4.1；…比开始用药前后的好日子。 如厕训练 正在训练幼犬、幼猫或兔子？在如厕记录里打开训练并选择间隔。到了下次如厕时间，所有照顾它的人都会收到提醒；每次如厕后重新计时，失误次数也会被记下，还能直接在提醒里记录小便或大便。 支持 iPhone Duo。 感谢使用 PetPill！ 需要帮助？petpillsupport@gmail.com
+  https://apps.apple.com/cn/app/id6760020801
+- Foreca Weather & Radar〔美区〕｜3.1.0
+  证据版本：3.1.0；…nd reliability. The app interface stays just like it was, with minor tweaks. In 3.1: • Fixed layout issues on iPhone Duo. • Fixed a bug that caused the app to get stuck on the launch screen. • Fixed a bug where the app did not automatically update weather forecast when it was resumed from background. • Fixed a bug that caused the map view to show the wrong background on initial load. • H…
+  https://apps.apple.com/us/app/foreca-weather-radar/id525994479?uo=4
+- 录屏-屏幕录制直播视频录制&小熊游戏变声手机录屏软件〔国区〕｜3.7.4.2
+  证据版本：3.7.4.2；感谢您选择 V Recorder！本次更新包括： - 新增对 iPhone Duo 的支持。 - 优化了整体使用体验。 如有任何疑问，欢迎随时通过应用内的「设置 > 帮助与反馈」联系我们。我们很乐意为您提供帮助。
+  https://apps.apple.com/cn/app/%E5%BD%95%E5%B1%8F-%E5%B1%8F%E5%B9%95%E5%BD%95%E5%88%B6%E7%9B%B4%E6%92%AD%E8%A7%86%E9%A2%91%E5%BD%95%E5%88%B6-%E5%B0%8F%E7%86%8A%E6%B8%B8%E6%88%8F%E5%8F%98%E5%A3%B0%E6%89%8B%E6%9C%BA%E5%BD%95%E5%B1%8F%E8%BD%AF%E4%BB%B6/id1489145709?uo=4
+- GoodReader PDF Editor & Viewer〔美区〕｜6.1.1242
+  证据版本：6.1.1242；… playing. • Fixed the bug that caused longer opening times for very large collections of files. New in 6.1: • iPhone Duo compatibility, including Split Screen in unfolded mode. • Independent File Tabs for separate windows. Other Improvements and Bug Fixes: • PDF Reflow - page previews can now be disabled. • Read Out Loud ("Speak") can now read PDF and TXT files on a locked device. • Bett…
+  https://apps.apple.com/us/app/id777310222
+- 可可英语-英语听力口语训练神器〔美区〕｜4.28.6
+  证据版本：4.28.6；1、新增 iPhone Duo 机型的适配 2、新增意见反馈功能 3、学习记录新增训练营统计 4、优化节目和精品课评论功能
+  https://apps.apple.com/us/app/%E5%8F%AF%E5%8F%AF%E8%8B%B1%E8%AF%AD-%E8%8B%B1%E8%AF%AD%E5%90%AC%E5%8A%9B%E5%8F%A3%E8%AF%AD%E8%AE%AD%E7%BB%83%E7%A5%9E%E5%99%A8/id557537604?uo=4
+- 懒人听书-有声小说评书相声音乐全畅听〔美区〕｜8.8.45
+  证据版本：8.8.45；- 适配iPhone Duo，大屏体验更丝滑 - 道友速来！《剑来》广播剧第10季、8082Audio《宿命之环》爆款上新！ - 《穿进赛博游戏后干掉BOSS成功上位》《我在无限游戏里封神》等晋江神作上线！ - 《三千庇护》《魏家首辅》《神序001，参见！》等爆款漫剧原著火热来袭 - 《两京十五日》《火旺》《灵境行者》热播影视原著抢先听，来懒人听书直达精彩大结局; - 《三体》《盗墓笔记》《明朝那些事儿》《白夜行》《诡秘之主》《一剑独尊》经典神作随心听； - 《道士不好惹》《蛊真人》《麻衣神算子》《烧花园》《无敌天命》《太荒吞天诀》全网爆款书荒必听。
+  https://apps.apple.com/us/app/%E6%87%92%E4%BA%BA%E5%90%AC%E4%B9%A6-%E7%83%AD%E9%97%A8%E6%9C%89%E5%A3%B0%E5%B0%8F%E8%AF%B4%E5%90%AC%E7%9B%B8%E5%A3%B0%E5%B9%BF%E6%92%ADfm/id559977766?uo=4
+- iCost记账-快速简洁好用的记账理财助手&记账软件〔国区〕｜4.8.0
+  证据版本：4.8.0；感谢大家一直以来对 iCost 的支持~ 如果使用过程中出现任何问题，或者有任何建议，都可以联系我们。 新增: 1. 适配 iPhone Duo。 优化： 1. 统计页底部新增「图表排序」入口，方便调整图表的显示顺序； 2. 优化账单列表、搜索结果和统计页面的加载速度。 修复： 1. 修复修改转账账户后，关联的手续费和优惠账单未及时更新的问题； 2. 修复通过桌面或锁屏小组件记账时，偶现无法记录位置信息的问题； 3. 修复点击每日记账提醒后无法打开记账页面的问题； 4. 修复开启系统粗体文字后，账本首页账本名称偶现文本被截断的问题； 5. 修复打开存钱详情时，导航栏偶现显示异常的问题； 6. 修复直接在小组件上记账时，分类/账户的切换按钮偶现点击失效的问题。
+  https://apps.apple.com/cn/app/icost%E8%AE%B0%E8%B4%A6-%E5%BF%AB%E9%80%9F%E7%AE%80%E6%B4%81%E5%A5%BD%E7%94%A8%E7%9A%84%E8%AE%B0%E8%B4%A6%E7%90%86%E8%B4%A2%E5%8A%A9%E6%89%8B-%E8%AE%B0%E8%B4%A6%E8%BD%AF%E4%BB%B6/id1484262528?uo=4
+- 计算器键盘 - 快人一步〔国区〕｜1.6.0
+  证据版本：1.6.0；修复部分大数和小数计算的精度问题。 改进算式重新计算，减少对其他文字的影响。 优化 iPad 和 iPhone Duo 的键盘布局与切换体验。 改进深色模式、安装引导和设置体验。
+  https://apps.apple.com/cn/app/%E8%AE%A1%E7%AE%97%E5%99%A8%E9%94%AE%E7%9B%98-%E5%BF%AB%E4%BA%BA%E4%B8%80%E6%AD%A5/id1513814705?uo=4
+- 包元——海量正版期刊图书〔国区〕｜0.0.29
+  证据版本：0.0.17；1.全面适配iPhone Duo
+  https://apps.apple.com/cn/app/id6759899630
+- 墨池 InkPond〔国区〕｜1.2.1
+  证据版本：1.2.0；内置 Typst 引擎升级至 0.15.1。 改进 iPhone Duo 上的编辑与预览布局，文件标签和工具栏可随可用空间调整。
+  https://apps.apple.com/cn/app/id6760032537
+- Quick Fav Dial - Smart Dialer〔美区〕｜7.00
+  证据版本：7.00；- Support for iPhone Duo - Completely rebuilt for current iPhones and iOS (faster, sharper, supports all screen sizes) - Landscape support - Signal support + freely configurable tap actions - NEW: Assign Single Action — one position, exactly one action - NEW: "Call via WhatsApp" per contact - …
+  https://apps.apple.com/us/app/quick-fav-dial-smart-dialer/id525474193?uo=4
+- ChineseSkill - Learn Chinese〔美区〕｜9.8.1
+  证据版本：9.7.1；…EE Pronunciation guide • Built-in Spaced Repetition System and more! P.S. ChineseSkill is now compatible with iPhone Duo
+  https://apps.apple.com/us/app/id777111034
+- Stamp Analyser〔美区〕｜21.4
+  证据版本：21.4；The main changes are: * Supports iPhone Duo. * Uses the built-in wide-angle camera on all iOS devices. * Supports high-resolution images with DPI up to 1200. * Displays the camera input image in high resolution in the main view. * Generates image certificates in high resolution. * Includes various other bug fixe…
+  https://apps.apple.com/us/app/id777226676
 
 ## 地区商店资料变化（不等于新增 App 或已适配）
-- MLB〔美区〕：26.23.0 → 26.24.1
-- PGA Tour〔美区〕：2026.4.7 → 2026.4.9
-- 京东〔国区〕：16.2.72 → 16.2.73
-- 星空 - 让您不再迷失〔美区〕：27.3 → 27.4
-- Menstrual Period Tracker〔美区〕：6.7.1 → 6.7.2
-- Doc Scan Pro - PDF Fax 文档扫描仪〔美区〕：19.9.3 → 19.9.6
-- 世界迷雾〔美区〕：3.8.12 → 3.8.13
-- BookBuddy Pro: 书库管理器〔国区〕：10.4.4 → 10.4.5
-- 什么值得买〔美区〕：11.2.7 → 11.2.10
-- Citymapper〔美区〕：11.56 → 11.57
-- PicSlicer〔国区〕：7.16.0 → 7.17.0
-- iDaily · 每日环球视野 -5分钟了解地球今天发生什么〔美区〕：7.0.2 → 7.0.3
-- 力扣 LeetCode〔国区〕：2.19.8 → 2.19.9
-- 全民找茬 - 正版唯美画风〔国区〕：2.3.2 → 2.3.3
-- Mono Lab〔国区〕：5.6 → 5.7
-- Taco Bell Fast Food & Delivery〔美区〕：10.8.0 → 10.8.1
-- Infinite Flight Simulator〔美区〕：26.5.2 → 26.6
-- Transit • Subway & Bus Times〔美区〕：6.4.0 → 6.4.1
-- 极限任务-AI规划｜NFC实景任务｜EVM量化进度〔国区〕：7.2.8 → 7.2.9
-- 畅译 - 录音转文字·手表录音笔·会议纪要〔国区〕：2.3.0 → 2.5.0
-- Fisheye lens camera〔国区〕：4.1 → 4.2
-- MusicBuddy Pro〔国区〕：10.4.1 → 10.4.2
-- ALL Accor 雅高 - 全球旅行住宿与酒店预订〔美区〕：13.101.1 → 13.101.2
-- Simple Heart Rate Monitor〔国区〕：1.2.0 → 1.3.0
-- Reminders with Voice Reminder〔美区〕：10.3 → 10.4
-- 遥光 - 阿西西 PS串流〔国区〕：1.3.3 → 1.3.4
-- yoi - ins风修图工具&实况动态照片&智能抠图〔国区〕：1.27 → 1.28
-- QQ阅读〔美区〕：8.5.82 → 9.0.01
-- MagmaSync: Volcano Tracker〔国区〕：2.3 → 2.3.1
-- QQ邮箱〔国区〕：7.2.3 → 7.2.4
-- QQ邮箱〔美区〕：7.2.3 → 7.2.4
-- 乐天免税店 (Global Ver.)〔美区〕：8.3.87 → 8.3.89
-- Police Scanner Radio & Fire〔美区〕：2.10.0 → 2.10.1
-- CD Check - Mobile Calculator〔国区〕：3.0.1 → 3.1.0
-- Burner: Second Phone Number〔美区〕：7.24.0 → 7.25.0
-- 幕布 - AI大纲笔记&思维导图〔国区〕：5.0.0 → 5.0.1
-- WallPics-动态壁纸·4K高清主题·锁屏小组件〔国区〕：4.3.1 → 4.3.2
-- 围棋大师专业版〔美区〕：1.9.12 → 1.9.13
-- Alon Dictaphone-Voice Recorder〔美区〕：2.6.1 → 2.6.2
-- Memory Game Retro Puzzle〔美区〕：5.2 → 5.4
-- Virtual Scoreboard: 记分器〔美区〕：首次获取该地区资料
-- 足迹-时光轨迹·每日轨迹·记录一生轨迹·GPS〔国区〕：1.19.0 → 1.20.0
-- 通胜 2027〔国区〕：12.0.2 → 12.0.3
-- Yarn: Podcast Player〔国区〕：1.1 → 1.2
-- steps2MATH〔美区〕：首次获取该地区资料
-- Calzy〔国区〕：4.1.1 → 4.1.2
-- Meet Mobile: Swim〔国区〕：首次获取该地区资料
-- Tikun Korim - תקון קוראים〔国区〕：首次获取该地区资料
-- Splitwise〔国区〕：首次获取该地区资料
+- Prime Video〔美区〕：10.161 → 10.162
+- Zoom〔美区〕：7.2.6 → 7.3.0
+- 高德地图〔国区〕：17.7.0 → 17.7.1
+- BAND〔美区〕：32.0.1 → 32.1.0
+- 百度网盘〔美区〕：13.39.5 → 13.40.5
+- 滴滴出行〔美区〕：8.1.2 → 8.1.4
+- 起点读书-看小说听书的阅读神器〔美区〕：5.9.488 → 5.9.490
+- Sky Guide - 3D星座星图指南〔美区〕：13.1.2 → 13.2
+- Valens - 健康小组件〔国区〕：26.12.23 → 26.12.25
+- 精灵壁纸-折叠屏壁纸上线〔国区〕：2.5 → 2.6
+- Termius - Modern SSH Client〔美区〕：8.2.0 → 8.3.0
+- 时光小屋® -宝宝成长相册〔美区〕：8.7.6 → 8.7.8
+- Flipin - 3分钟做成一本zine〔国区〕：1.3.4 → 1.3.5
+- Little Things™ Forever〔美区〕：3.0.5 → 3.0.6
+- Zangi - Private Messenger〔美区〕：6.1.4 → 6.1.5
+- 东方财富领先版-财经资讯&股票开户〔美区〕：11.6.2 → 11.6.4
+- 虎嗅-科技头条财经新闻热点资讯〔美区〕：9.13.6 → 9.14.0
+- 腾讯体育〔美区〕：8.1.20 → 8.1.30
+- Voicepaper 文字转语音 AI 学习简易语音阅读器〔国区〕：3.9.55 → 3.9.56
+- NWS Weather: Deep Weather〔美区〕：6.1 → 6.4
+- 火烧云 晚霞 日落 日出 Sunset 落日 Solora〔国区〕：2.1 → 2.2
+- 极影相机 - 口袋中的专业相机〔国区〕：5.5.1 → 5.5.2
+- nPlayer Plus〔美区〕：3.14.1 → 3.14.2
+- Legislation HK 香港法例〔美区〕：4.2.39 → 4.2.40
+- Occasions 3 - Reminders〔美区〕：3.5.4 → 3.5.5
+- 鼾声分析器 : 记录你的鼾声 (SnoreLab)〔美区〕：6.6.3 → 6.6.4
+- 用药助手 - 丁香园出品〔美区〕：16.10.1 → 17.0
+- Foreca Weather & Radar〔美区〕：3.0.0 → 3.1.0
+- 同程旅行-订酒店机票火车票,低价打车〔国区〕：11.5.5 → 11.5.6
+- GoodReader PDF Editor & Viewer〔美区〕：6.1.1240 → 6.1.1242
+- 可可英语-英语听力口语训练神器〔美区〕：首次获取该地区资料
+- 24me 智能个人助理〔美区〕：首次获取该地区资料
+- 懒人听书-有声小说评书相声音乐全畅听〔美区〕：首次获取该地区资料
+- iFocus Stacking〔国区〕：11.0.1 → 11.0.4
+- SpeedZip解压缩：ZIP、RAR、7Z〔国区〕：1.6.9 → 1.7.0
+- Tweed 浏览器 - 侧边栏、去广告、分屏与插件〔国区〕：1.1.1 → 1.1.2
+- Guarantee: Musician Invoicing〔国区〕：1.4 → 1.4.1
+- Go Tip Calculator〔国区〕：首次获取该地区资料
+- iCalendar〔国区〕：首次获取该地区资料
+- OHMs Law Calc〔国区〕：首次获取该地区资料
+- HP 15c Calculator〔国区〕：首次获取该地区资料
 
-## 新增软件（4）
-- Go Tip Calculator｜美食佳饮
-- iCalendar｜效率
-- OHMs Law Calc｜参考资料
-- HP 15c Calculator｜工具
+## 新增软件（7）
+- iCost记账-快速简洁好用的记账理财助手&记账软件｜财务
+- 计算器键盘 - 快人一步｜效率
+- 包元——海量正版期刊图书｜报刊杂志
+- 墨池 InkPond｜效率
+- Quick Fav Dial - Smart Dialer｜工具
+- ChineseSkill - Learn Chinese｜教育
+- Stamp Analyser｜参考资料
 
 ## 新增游戏（0）
 无。
